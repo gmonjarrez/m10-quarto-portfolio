@@ -7,6 +7,7 @@ project:
     - analytics.qmd
     - resume.qmd
     - certificates.qmd
+    - submission.qmd
     - presentation.qmd
     - traffic.qmd
     - codebook.qmd
@@ -15,7 +16,7 @@ project:
     - listings.qmd
     - projects/*.qmd
     - talks/*.qmd
-  resources: [assets/**, data/*]
+  resources: [assets/**, data/*, .nojekyll]
 website:
   site-url: "https://gmonjarrez.github.io/m10-quarto-portfolio/"
   google-analytics: "G-MD29TLFZGT"

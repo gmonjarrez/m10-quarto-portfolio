@@ -1,0 +1,40 @@
+---
+title: "Certificates"
+subtitle: "Professional development in digital marketing, analytics, and business tools"
+---
+
+My coursework has included professional certifications and courses from Google, HubSpot Academy, and LinkedIn Learning. The documents below show the credential or course title and its completion details.
+
+## Google
+
+| Credential | Issued | Expires | Certificate |
+|---|---|---|---|
+| Google Ads Search Certification | May 5, 2026 | May 5, 2027 | [View certificate](assets/certificates/google-ads-search.png) |
+| Google Analytics Certification (2026) | September 12, 2026 | September 12, 2027 | [View certificate](assets/certificates/google-analytics.png) |
+| AI-Powered Shopping ads Certification | July 28, 2026 | July 28, 2027 | [View certificate](assets/certificates/google-shopping-ads.png) |
+
+These credentials complement my work in search marketing, ecommerce, and website measurement.
+
+## HubSpot Academy
+
+### Digital Advertising
+
+**Valid December 7, 2026–January 5, 2029**
+
+Professional certification in digital advertising, supporting my understanding of advertising content and campaign practices.
+
+[View HubSpot certificate](assets/certificates/hubspot-digital-advertising.png){.btn .btn-outline-primary}
+
+## LinkedIn Learning
+
+The following documents are **course-completion certificates**.
+
+| Course | Completion date shown on certificate | Areas of learning | Certificate |
+|---|---|---|---|
+| Excel PivotTables: Mastering PivotTables and PivotCharts | September 11, 2026 | Summarizing and exploring data with PivotTables and PivotCharts | [View certificate](assets/certificates/linkedin-excel-pivottables.pdf) |
+| Data Analytics with Google Cloud BigQuery and Looker Studio | November 25, 2026 | SQL-based analysis and communicating data through reports | [View certificate](assets/certificates/linkedin-bigquery-looker.pdf) |
+| Everyday AI Concepts | September 29, 2026 | AI literacy and responsible use of AI | [View certificate](assets/certificates/linkedin-everyday-ai.pdf) |
+
+## Applying the learning
+
+These courses and credentials support the work shown in my [digital marketing projects](digital-marketing.qmd) and [marketing analytics projects](analytics.qmd). Together, they reflect continued development in campaign strategy, measurement, and communication.

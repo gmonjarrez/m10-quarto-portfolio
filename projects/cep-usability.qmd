@@ -1,24 +1,43 @@
 ---
-title: "Make dining information easier to find"
-description: "A CEP measurement plan for menus, hours, and the reservation journey."
-date: 2026-10-24
+title: "Kellogg Ranch: an ongoing digital customer journey project"
+description: "An ongoing team project connecting restaurant marketing with website content, navigation, and usability."
+date: 2026-12-10
 categories: [CEP, Customer research]
 ---
 
-## The question
+## Project context
 
-Can prospective guests find The Restaurant at Kellogg Ranch's menu, identify its operating hours, and reach the reservation interface without help?
+My Culminating Experience Project is an ongoing team engagement focused on The Restaurant at Kellogg Ranch at Cal Poly Pomona. The broader project examines how digital marketing and the guest experience can support awareness, reservation activity, and repeat visits while reflecting the restaurant's educational mission.
+
+The team considers newsletter communication, guest satisfaction, Facebook content, website usability, and Instagram engagement. My primary contribution is **AO4: website content, navigation, and usability**.
 
 ## My contribution
 
-In the Group 9 CEP report, I am responsible for AO4, website content, navigation, and usability. The plan combines unassisted task-completion rates, median successful completion times, five-point ease ratings, and qualitative observations. Each task is compared with a proposed 80% completion target.
+I focus on the point where someone interested in the restaurant needs practical information to plan a visit. My work connects the restaurant's digital communication with three specific tasks: finding the relevant menu, identifying operating hours, and reaching the reservation interface.
 
-## What this demonstrates
+I contribute to the research design and measurement plan, defining what successful task completion means and how to capture difficulties consistently. The work includes planning objective task measures alongside participants' perceptions of the experience, so a successful click does not automatically become evidence that a task felt easy.
 
-The work links an operational question to observable behavior and defined measures. It also separates reaching the reservation interface from making a reservation, keeping recommendations within the evidence the study can provide.
+## Research and measurement plan
 
-## Current evidence
+| Question | Planned measure | How it supports a decision |
+|---|---|---|
+| Can prospective guests find the information without help? | Unassisted completion count and rate by task | Identify where the journey breaks down |
+| How much effort does successful navigation require? | Median successful completion time and its spread | Identify slow or indirect routes |
+| How easy does the experience feel? | Distribution of five-point ease ratings | Explain friction that success alone may miss |
+| Which issues recur? | Observed barriers and participant comments | Connect recommendations to specific labels, content, or navigation choices |
 
-The portfolio includes the documented plan and structured task definitions. Participant-level results were not supplied, so the dashboard does not present performance estimates.
+The proposed completion benchmark is 80% for each task. It is a project target. Planned reporting includes task denominators, missing values, and uncertainty around completion rates. Device type and prior familiarity provide context for descriptive comparisons.
 
-[Open the CEP dashboard](../dashboard.qmd){.btn .btn-primary}
+## Ongoing development
+
+The project continues as the team refines its research, evaluates data access, and develops recommendations. The available report describes a plan for de-identified task observations and post-task ratings. Direct RKR GA4 access remains a separate data-access question, and secondary dashboard context cannot substitute for observed usability tasks.
+
+The dashboard in this portfolio currently summarizes the research design. It does not present participant-performance estimates. As appropriate data become available, the next stage is to analyze task outcomes, identify recurring barriers, and prioritize changes for evaluation.
+
+## Marketing relevance
+
+A promotional message can generate interest, but the website still needs to help a guest find the details required to act. This project is developing my ability to connect customer research with practical content and navigation decisions, document the reasoning behind recommendations, and collaborate within a broader marketing strategy.
+
+The reservation task ends at the interface for beginning a booking. Completed reservations and business impact require their own evidence.
+
+[Explore the CEP planning dashboard](../dashboard.qmd){.btn .btn-primary}

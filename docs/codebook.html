@@ -148,6 +148,7 @@ gtag('config', 'G-MD29TLFZGT', { 'anonymize_ip': true});
   <li><a href="#portfolio-traffic" id="toc-portfolio-traffic" class="nav-link active" data-scroll-target="#portfolio-traffic">Portfolio traffic</a></li>
   <li><a href="#existing-cep-planning-inputs" id="toc-existing-cep-planning-inputs" class="nav-link" data-scroll-target="#existing-cep-planning-inputs">Existing CEP planning inputs</a></li>
   <li><a href="#project-evidence" id="toc-project-evidence" class="nav-link" data-scroll-target="#project-evidence">Project evidence</a></li>
+  <li><a href="#installation-check-snapshot" id="toc-installation-check-snapshot" class="nav-link" data-scroll-target="#installation-check-snapshot">Installation-check snapshot</a></li>
   </ul>
 </nav>
     </div>
@@ -176,7 +177,7 @@ gtag('config', 'G-MD29TLFZGT', { 'anonymize_ip': true});
 
 <section id="portfolio-traffic" class="level2">
 <h2 class="anchored" data-anchor-id="portfolio-traffic">Portfolio traffic</h2>
-<p>No observed portfolio traffic values are included in this version. The fields below define the intended analysis inputs rather than asserting that each field is already collected.</p>
+<p>The current version includes a small Realtime installation-check snapshot. Broader audience analysis still requires a defined collection period. The fields below define the intended analysis inputs rather than asserting that every field is already available.</p>
 <table class="caption-top table">
 <colgroup>
 <col style="width: 33%">
@@ -252,6 +253,10 @@ gtag('config', 'G-MD29TLFZGT', { 'anonymize_ip': true});
 <section id="project-evidence" class="level2">
 <h2 class="anchored" data-anchor-id="project-evidence">Project evidence</h2>
 <p>The Lagree screenshots document completed coursework design. Resume experience summaries come from the resume available for this portfolio build. The GA4 mart project documents SQL design with pending data access. Those sources support different claims and do not substitute for portfolio traffic observations.</p>
+</section>
+<section id="installation-check-snapshot" class="level2">
+<h2 class="anchored" data-anchor-id="installation-check-snapshot">Installation-check snapshot</h2>
+<p><code>ga4-installation-check.csv</code> transcribes the event counts visible in the dedicated portfolio property Realtime report on December 10, 2026. Its window is the preceding 30 minutes at observation. It records <code>observed_date</code>, <code>window</code>, <code>event_name</code>, and <code>event_count</code>. Counts are a point-in-time collection check and may include preview activity or self-visits. They do not describe a complete day or a representative audience sample.</p>
 
 
 </section>

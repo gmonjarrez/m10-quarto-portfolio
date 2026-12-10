@@ -1,0 +1,5 @@
+observed_date,window,event_name,event_count
+2026-12-10,Realtime last 30 minutes,page_view,2
+2026-12-10,Realtime last 30 minutes,session_start,2
+2026-12-10,Realtime last 30 minutes,first_visit,1
+2026-12-10,Realtime last 30 minutes,user_engagement,1

@@ -5,7 +5,7 @@ subtitle: "Portfolio traffic and project evidence"
 
 ## Portfolio traffic
 
-No observed portfolio traffic values are included in this version. The fields below define the intended analysis inputs rather than asserting that each field is already collected.
+The current version includes a small Realtime installation-check snapshot. Broader audience analysis still requires a defined collection period. The fields below define the intended analysis inputs rather than asserting that every field is already available.
 
 | Field | Unit or type | Definition |
 |---|---|---|
@@ -29,3 +29,7 @@ Missing values remain missing. A zero requires a valid observed zero. Rates with
 ## Project evidence
 
 The Lagree screenshots document completed coursework design. Resume experience summaries come from the resume available for this portfolio build. The GA4 mart project documents SQL design with pending data access. Those sources support different claims and do not substitute for portfolio traffic observations.
+
+## Installation-check snapshot
+
+`ga4-installation-check.csv` transcribes the event counts visible in the dedicated portfolio property Realtime report on December 10, 2026. Its window is the preceding 30 minutes at observation. It records `observed_date`, `window`, `event_name`, and `event_count`. Counts are a point-in-time collection check and may include preview activity or self-visits. They do not describe a complete day or a representative audience sample.

@@ -9,6 +9,21 @@ Portfolio tracking begins with the December 10, 2026 website update. The new pro
 
 Standard traffic reports need time to populate. Audience totals, acquisition comparisons, and engagement rates remain unreported until a usable reporting period is available. Installation tests will be identified separately from audience visits.
 
+## Installation check
+
+The portfolio property's Realtime report received page views and engagement events on December 10, 2026. The snapshot below documents the installation-check window. Preview activity and self-visits can affect these counts, so this small window cannot support conclusions about audience size, acquisition effectiveness, or hiring interest.
+
+```{r}
+#| echo: false
+check <- read.csv("data/ga4-installation-check.csv", stringsAsFactors = FALSE)
+knitr::kable(check[c("event_name", "event_count")],
+             col.names = c("Recorded event", "Count in snapshot"))
+```
+
+The presence of `page_view` confirms that the property received website activity. Event counts describe occurrences and do not equal unique people or completed conversions. This snapshot is a collection check rather than a complete audience-performance report.
+
+[Download the installation-check snapshot](data/ga4-installation-check.csv)
+
 ## Questions for the analysis
 
 - Which sources bring visitors to the portfolio?

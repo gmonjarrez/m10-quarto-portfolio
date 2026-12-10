@@ -305,14 +305,14 @@
     "href": "codebook.html",
     "title": "Measurement Codebook",
     "section": "",
-    "text": "No observed portfolio traffic values are included in this version. The fields below define the intended analysis inputs rather than asserting that each field is already collected.\n\n\n\n\n\n\n\n\nField\nUnit or type\nDefinition\n\n\n\n\nreporting_start / reporting_end\nDate\nInclusive reporting window shown in the export\n\n\npage_path\nText\nPortfolio path, with query strings handled consistently\n\n\nsource / medium\nText\nAcquisition labels with session or user scope stated\n\n\ndevice_category\nCategory\nDevice grouping supplied by GA4\n\n\nusers\nCount\nUser metric exactly as labeled in the export\n\n\nsessions\nCount\nSessions within the specified scope and period\n\n\nviews\nCount\nRecorded page or screen views, according to the export\n\n\nengaged_sessions\nCount\nSessions meeting the property’s engagement definition\n\n\nengagement_rate\nProportion\nEngaged sessions divided by sessions, where compatible\n\n\nevent_name / event_count\nText / count\nVerified event and its recorded occurrences\n\n\n\nMissing values remain missing. A zero requires a valid observed zero. Rates with a zero denominator remain undefined. User metrics are not summed across pages as if people were mutually exclusive."
+    "text": "The current version includes a small Realtime installation-check snapshot. Broader audience analysis still requires a defined collection period. The fields below define the intended analysis inputs rather than asserting that every field is already available.\n\n\n\n\n\n\n\n\nField\nUnit or type\nDefinition\n\n\n\n\nreporting_start / reporting_end\nDate\nInclusive reporting window shown in the export\n\n\npage_path\nText\nPortfolio path, with query strings handled consistently\n\n\nsource / medium\nText\nAcquisition labels with session or user scope stated\n\n\ndevice_category\nCategory\nDevice grouping supplied by GA4\n\n\nusers\nCount\nUser metric exactly as labeled in the export\n\n\nsessions\nCount\nSessions within the specified scope and period\n\n\nviews\nCount\nRecorded page or screen views, according to the export\n\n\nengaged_sessions\nCount\nSessions meeting the property’s engagement definition\n\n\nengagement_rate\nProportion\nEngaged sessions divided by sessions, where compatible\n\n\nevent_name / event_count\nText / count\nVerified event and its recorded occurrences\n\n\n\nMissing values remain missing. A zero requires a valid observed zero. Rates with a zero denominator remain undefined. User metrics are not summed across pages as if people were mutually exclusive."
   },
   {
     "objectID": "codebook.html#portfolio-traffic",
     "href": "codebook.html#portfolio-traffic",
     "title": "Measurement Codebook",
     "section": "",
-    "text": "No observed portfolio traffic values are included in this version. The fields below define the intended analysis inputs rather than asserting that each field is already collected.\n\n\n\n\n\n\n\n\nField\nUnit or type\nDefinition\n\n\n\n\nreporting_start / reporting_end\nDate\nInclusive reporting window shown in the export\n\n\npage_path\nText\nPortfolio path, with query strings handled consistently\n\n\nsource / medium\nText\nAcquisition labels with session or user scope stated\n\n\ndevice_category\nCategory\nDevice grouping supplied by GA4\n\n\nusers\nCount\nUser metric exactly as labeled in the export\n\n\nsessions\nCount\nSessions within the specified scope and period\n\n\nviews\nCount\nRecorded page or screen views, according to the export\n\n\nengaged_sessions\nCount\nSessions meeting the property’s engagement definition\n\n\nengagement_rate\nProportion\nEngaged sessions divided by sessions, where compatible\n\n\nevent_name / event_count\nText / count\nVerified event and its recorded occurrences\n\n\n\nMissing values remain missing. A zero requires a valid observed zero. Rates with a zero denominator remain undefined. User metrics are not summed across pages as if people were mutually exclusive."
+    "text": "The current version includes a small Realtime installation-check snapshot. Broader audience analysis still requires a defined collection period. The fields below define the intended analysis inputs rather than asserting that every field is already available.\n\n\n\n\n\n\n\n\nField\nUnit or type\nDefinition\n\n\n\n\nreporting_start / reporting_end\nDate\nInclusive reporting window shown in the export\n\n\npage_path\nText\nPortfolio path, with query strings handled consistently\n\n\nsource / medium\nText\nAcquisition labels with session or user scope stated\n\n\ndevice_category\nCategory\nDevice grouping supplied by GA4\n\n\nusers\nCount\nUser metric exactly as labeled in the export\n\n\nsessions\nCount\nSessions within the specified scope and period\n\n\nviews\nCount\nRecorded page or screen views, according to the export\n\n\nengaged_sessions\nCount\nSessions meeting the property’s engagement definition\n\n\nengagement_rate\nProportion\nEngaged sessions divided by sessions, where compatible\n\n\nevent_name / event_count\nText / count\nVerified event and its recorded occurrences\n\n\n\nMissing values remain missing. A zero requires a valid observed zero. Rates with a zero denominator remain undefined. User metrics are not summed across pages as if people were mutually exclusive."
   },
   {
     "objectID": "codebook.html#existing-cep-planning-inputs",
@@ -488,5 +488,19 @@
     "title": "Turn customer questions into database queries",
     "section": "Explore the source",
     "text": "Explore the source\nSQL and BigQuery learning repository"
+  },
+  {
+    "objectID": "traffic.html#installation-check",
+    "href": "traffic.html#installation-check",
+    "title": "Website Traffic Analytics",
+    "section": "Installation check",
+    "text": "Installation check\nThe portfolio property’s Realtime report received page views and engagement events on December 10, 2026. The snapshot below documents the installation-check window. Preview activity and self-visits can affect these counts, so this small window cannot support conclusions about audience size, acquisition effectiveness, or hiring interest.\n\n\n\n\n\nRecorded event\nCount in snapshot\n\n\n\n\npage_view\n2\n\n\nsession_start\n2\n\n\nfirst_visit\n1\n\n\nuser_engagement\n1\n\n\n\n\n\nThe presence of page_view confirms that the property received website activity. Event counts describe occurrences and do not equal unique people or completed conversions. This snapshot is a collection check rather than a complete audience-performance report.\nDownload the installation-check snapshot"
+  },
+  {
+    "objectID": "codebook.html#installation-check-snapshot",
+    "href": "codebook.html#installation-check-snapshot",
+    "title": "Measurement Codebook",
+    "section": "Installation-check snapshot",
+    "text": "Installation-check snapshot\nga4-installation-check.csv transcribes the event counts visible in the dedicated portfolio property Realtime report on December 10, 2026. Its window is the preceding 30 minutes at observation. It records observed_date, window, event_name, and event_count. Counts are a point-in-time collection check and may include preview activity or self-visits. They do not describe a complete day or a representative audience sample."
   }
 ]

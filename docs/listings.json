@@ -2,8 +2,28 @@
   {
     "listing": "/listings.html",
     "items": [
+      "/projects/analytics-mart.html",
+      "/projects/cloud-analytics.html",
+      "/projects/lagree-storefront.html",
+      "/projects/seo.html",
       "/projects/cep-usability.html",
       "/projects/quarto-communication.html",
+      "/projects/sql-bigquery.html"
+    ]
+  },
+  {
+    "listing": "/digital-marketing.html",
+    "items": [
+      "/projects/cep-usability.html",
+      "/projects/lagree-storefront.html",
+      "/projects/seo.html"
+    ]
+  },
+  {
+    "listing": "/analytics.html",
+    "items": [
+      "/projects/cloud-analytics.html",
+      "/projects/analytics-mart.html",
       "/projects/sql-bigquery.html"
     ]
   }

@@ -1,0 +1,34 @@
+---
+title: "The Lagree Edit: ecommerce customer experience"
+description: "A Shopify coursework project connecting storefront design to product discovery."
+categories: [Ecommerce, Digital marketing]
+image: ../assets/lagree-homepage.png
+---
+
+## The customer problem
+
+A visitor needs to understand what the store offers and find relevant products without unnecessary searching. The Lagree Edit is my fitness retail coursework concept, built around apparel and accessories for studio workouts.
+
+## My work
+
+I developed homepage messaging, organized products into collections, and improved product descriptions and imagery. A prominent Shop Apparel action and recognizable navigation give customers a clear starting point.
+
+![The Lagree Edit homepage, showing the store purpose and shopping navigation.](../assets/lagree-homepage.png)
+
+## Product information that supports a decision
+
+The Studio Grip Socks page brings the product image, price, benefits, and purchase controls together. Collection pages group related items so customers can compare products before opening an individual page.
+
+![Studio Grip Socks product page with product details and purchase controls.](../assets/lagree-product-grip-socks.png)
+
+![The Apparel collection with product imagery, pricing, and filters.](../assets/lagree-collection-apparel.png)
+
+## What the evidence establishes
+
+The screenshots document the storefront design and customer journey. They do not establish a sales lift or conversion improvement. A future evaluation could compare product discovery and purchase actions over a defined period, with consistent tracking and clear denominators.
+
+## What I would evaluate next
+
+I would examine whether visitors can locate suitable products, understand the descriptions, and use the purchase controls on mobile. Observed difficulties would guide revisions to content and navigation.
+
+[View the presentation](../presentation.qmd)

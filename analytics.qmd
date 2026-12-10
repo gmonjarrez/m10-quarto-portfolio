@@ -1,0 +1,13 @@
+---
+title: "Marketing Analytics"
+subtitle: "Measurement that supports marketing decisions"
+listing:
+  contents: [projects/sql-bigquery.qmd, projects/analytics-mart.qmd, projects/cloud-analytics.qmd]
+  type: grid
+  fields: [title, description, categories]
+  categories: true
+  filter-ui: true
+toc: false
+---
+
+These projects show how I organize business questions, define metrics, and use analytical tools. [Website traffic analytics](traffic.qmd) and the [Kellogg Ranch research dashboard](dashboard.qmd) provide additional measurement context.

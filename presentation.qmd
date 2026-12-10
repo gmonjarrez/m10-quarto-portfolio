@@ -1,0 +1,11 @@
+---
+title: "A Clearer Path to Product Discovery"
+subtitle: "The Lagree Edit storefront case"
+toc: false
+---
+
+This presentation examines the customer journey in my Shopify coursework, from first impression to product evaluation. It brings the storefront evidence together with a measurement plan for assessing the experience.
+
+[Open Revealjs presentation](talks/lagree.qmd){.btn .btn-primary}
+
+The slides use a custom theme, a storefront image, a comparison table, and speaker notes. The project distinguishes completed design work from outcomes that require further measurement.

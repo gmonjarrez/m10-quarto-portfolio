@@ -1,6 +1,6 @@
 ---
 title: "Home"
-pagetitle: "Georgia Monjarrez | Marketing Analytics Portfolio"
+pagetitle: "Georgia Monjarrez | Digital Marketing Portfolio"
 title-block-banner: false
 title-block-style: none
 toc: false
@@ -8,32 +8,35 @@ toc: false
 
 ::: {.hero}
 ::: {.eyebrow}
-Marketing analytics · Customer insights
+Digital marketing · Content & customer experience
 :::
 
-# Turning questions into useful evidence {.unnumbered}
+# Marketing that connects with people {.unnumbered}
 
 ::: {.lede}
-I’m Georgia Monjarrez. My coursework connects customer research, digital marketing, and data analysis, with an emphasis on communicating findings clearly enough to support practical decisions.
+I’m Georgia Monjarrez, a digital marketing professional with experience in social media strategy, content development, and audience engagement. I connect creative communication with customer research and analytics.
 :::
 
-[Explore my CEP dashboard](dashboard.qmd){.btn .btn-primary} [Browse my projects](listings.qmd){.btn .btn-outline-primary}
+[Explore my marketing work](digital-marketing.qmd){.btn .btn-primary} [View my experience](resume.qmd){.btn .btn-outline-primary}
 :::
 
 ::: {.columns}
 ::: {.column width="72%"}
 ## About me
 
-Through my work at Cal Poly Pomona, I am developing a foundation in survey research, SQL, BigQuery, R, and reproducible reporting with Quarto. In my Culminating Experience Project (CEP), I contribute to a digital marketing strategy for The Restaurant at Kellogg Ranch. My focus is website content, navigation, and usability: helping prospective guests find dining information and reach the reservation interface.
+I support digital communications for community programs and public events through my work with the City of Los Angeles Department of Recreation and Parks. My experience includes content planning, email campaigns, and collaboration across teams. An SEO micro-internship with Wellness Ranch Therapy also strengthened my approach to search visibility and competitor research.
 
 ## Career direction
 
-My current project work points toward customer insights and digital marketing analytics, especially using research to improve online customer experiences. I want to translate business questions into measurable objectives and communicate the evidence behind recommendations.
+I am pursuing digital marketing opportunities where I can develop relevant content, strengthen audience engagement, and use evidence to improve the customer journey. My portfolio is designed for marketing managers and recruiters evaluating my communication, ecommerce, and analytical skills.
 
-## Education & applied learning
+## Education
 
-**Cal Poly Pomona — current coursework**  
-Customer Insight Methods and Survey Research (IBM 6500), digital marketing analytics, and the MSDM Culminating Experience Project.
+**Master of Science in Digital Marketing, in progress**  
+California State Polytechnic University, Pomona · Expected Fall 2027
+
+**Bachelor of Science in Business Administration, Marketing**  
+California State University, Los Angeles · May 2023
 :::
 ::: {.column width="28%"}
 ![Portrait of Georgia Monjarrez](assets/georgia-monjarrez.jpg){.profile-photo}
@@ -42,23 +45,23 @@ Customer Insight Methods and Survey Research (IBM 6500), digital marketing analy
 
 ## Skills in practice
 
-[SQL & BigQuery]{.skill} [Survey design]{.skill} [R & visualization]{.skill} [Quarto]{.skill} [Research planning]{.skill} [Digital marketing]{.skill}
+[Social media strategy]{.skill} [Content development]{.skill} [SEO & SEMrush]{.skill} [Email marketing]{.skill} [Canva & Adobe]{.skill} [Marketing analytics]{.skill}
 
 ::: {.feature-grid}
 ::: {.feature}
-### Research
-Translate customer questions into objectives, survey items, and usability tasks.
+### Content & engagement
+Develop social media content and email communications around audience needs.
 :::
 ::: {.feature}
-### Analysis
-Use structured queries and reproducible code to prepare and summarize evidence.
+### Customer experience
+Connect website messaging, product information, and navigation to the customer journey.
 :::
 ::: {.feature}
-### Communication
-Make findings accessible through clear tables, dashboards, and organized reports.
+### Evidence & insight
+Use research and analytical tools to explain what the available data can support.
 :::
 :::
 
-## What you can explore
+## Selected work
 
-This portfolio brings together a CEP planning dashboard, an applied guide to CSS and SCSS, and a searchable project listing. The dashboard presents the Kellogg Ranch research plan and proposed usability measures.
+Explore my [digital marketing projects](digital-marketing.qmd), [analytics work](analytics.qmd), and [storefront presentation](presentation.qmd). Each project describes my contribution and the evidence available, with coursework distinguished from professional experience.

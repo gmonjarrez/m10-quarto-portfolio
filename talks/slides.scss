@@ -1,0 +1,17 @@
+/*-- scss:defaults --*/
+$body-bg: #f8faf9;
+$body-color: #233633;
+$link-color: #12645c;
+$presentation-heading-color: #164a46;
+$font-family-sans-serif: Arial, sans-serif;
+$presentation-font-size-root: 30px;
+$presentation-h1-font-size: 2em;
+$presentation-h2-font-size: 1.4em;
+/*-- scss:rules --*/
+.reveal h1, .reveal h2 { text-transform: none; }
+.reveal h2 { margin-bottom: 1.1em; }
+.reveal p { line-height: 1.4; }
+.reveal table { font-size: .82em; }
+.reveal .slide-logo { max-height: 2rem; }
+.reveal img { max-height: 470px; object-fit: contain; }
+.reveal .footer { font-size: 15px; }

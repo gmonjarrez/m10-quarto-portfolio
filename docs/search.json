@@ -1,136 +1,122 @@
 [
   {
-    "objectID": "submission.html",
-    "href": "submission.html",
-    "title": "M10 — Sharing Outputs with the Audience",
+    "objectID": "talks/lagree.html#help-visitors-understand-the-store",
+    "href": "talks/lagree.html#help-visitors-understand-the-store",
+    "title": "A Clearer Path to Product Discovery",
+    "section": "Help visitors understand the store",
+    "text": "Help visitors understand the store\nThe audience is a retail marketing manager evaluating an online shopping experience.\nThe customer needs to understand the offer, find relevant products, and evaluate an item before choosing a purchase action.\n\nIntroduce this as a coursework storefront case. The screenshots document design decisions. Explain that no conversion lift has been established."
+  },
+  {
+    "objectID": "talks/lagree.html#give-customers-a-clear-starting-point",
+    "href": "talks/lagree.html#give-customers-a-clear-starting-point",
+    "title": "A Clearer Path to Product Discovery",
+    "section": "Give customers a clear starting point",
+    "text": "Give customers a clear starting point\n\n\n\n\nThe headline identifies the fitness focus.\nShop Apparel gives visitors a next step.\nCollection navigation supports continued browsing.\n\n\nUse the screenshot to point to the headline and primary shopping action. Source: Storefront Design and Customer Experience, Georgia Monjarrez, Assignment 5, July 18, 2026."
+  },
+  {
+    "objectID": "talks/lagree.html#make-product-evaluation-easier",
+    "href": "talks/lagree.html#make-product-evaluation-easier",
+    "title": "A Clearer Path to Product Discovery",
+    "section": "Make product evaluation easier",
+    "text": "Make product evaluation easier\n\n\n\n\nProduct imagery shows the item.\nBenefits and details explain its use.\nVisible purchase controls support the next action.\n\n\nExplain how content supports product evaluation. Keep any performance statement tied to measured evidence. Source: Assignment 5 product-page screenshot."
+  },
+  {
+    "objectID": "talks/lagree.html#evaluate-design-with-observable-behavior",
+    "href": "talks/lagree.html#evaluate-design-with-observable-behavior",
+    "title": "A Clearer Path to Product Discovery",
+    "section": "Evaluate design with observable behavior",
+    "text": "Evaluate design with observable behavior\n\n\n\n\n\n\n\nQuestion\nEvidence to collect\n\n\n\n\nCan visitors find a suitable product?\nUnassisted task success and navigation barriers\n\n\nDo descriptions answer their questions?\nTask feedback and recurring information gaps\n\n\nDo visitors reach purchase actions?\nVerified events and clearly defined denominators\n\n\n\n\nThese measures are proposed. No user test or conversion analysis appears in the current coursework evidence. Distinguish a product click from a completed purchase."
+  },
+  {
+    "objectID": "talks/lagree.html#keep-design-evidence-and-outcomes-separate",
+    "href": "talks/lagree.html#keep-design-evidence-and-outcomes-separate",
+    "title": "A Clearer Path to Product Discovery",
+    "section": "Keep design evidence and outcomes separate",
+    "text": "Keep design evidence and outcomes separate\nEstablished: the screenshots show consistent imagery, organized collections, and a defined shopping path.\nStill to measure: task completion, visitor behavior, and any change in purchase outcomes.\n\nDescribe the limit directly. Design rationale is useful, but actual effects require observed data and an appropriate comparison."
+  },
+  {
+    "objectID": "talks/lagree.html#prioritize-the-next-customer-test",
+    "href": "talks/lagree.html#prioritize-the-next-customer-test",
+    "title": "A Clearer Path to Product Discovery",
+    "section": "Prioritize the next customer test",
+    "text": "Prioritize the next customer test\nEvaluate mobile product discovery and the clarity of product information.\nUse observed barriers to choose specific revisions.\nCompare the same tasks after changes, with a consistent method.\n\nClose with the next decision for the marketing manager. Prioritize changes from observed barriers instead of assuming that aesthetic improvements produce revenue."
+  },
+  {
+    "objectID": "projects/seo.html",
+    "href": "projects/seo.html",
+    "title": "Wellness Ranch Therapy: off-page SEO",
     "section": "",
-    "text": "Published portfolio: View the published website.\nGitHub repository: View the source repository."
+    "text": "During my Spring 2026 SEO and Digital Marketing micro-internship with Wellness Ranch Therapy, I examined the site’s backlink profile and opportunities to improve search visibility."
   },
   {
-    "objectID": "submission.html#assignment-links",
-    "href": "submission.html#assignment-links",
-    "title": "M10 — Sharing Outputs with the Audience",
+    "objectID": "projects/seo.html#search-visibility-and-credibility",
+    "href": "projects/seo.html#search-visibility-and-credibility",
+    "title": "Wellness Ranch Therapy: off-page SEO",
     "section": "",
-    "text": "Published portfolio: View the published website.\nGitHub repository: View the source repository."
+    "text": "During my Spring 2026 SEO and Digital Marketing micro-internship with Wellness Ranch Therapy, I examined the site’s backlink profile and opportunities to improve search visibility."
   },
   {
-    "objectID": "submission.html#portfolio-contents",
-    "href": "submission.html#portfolio-contents",
-    "title": "M10 — Sharing Outputs with the Audience",
-    "section": "Portfolio contents",
-    "text": "Portfolio contents\nThe website contains a home page, a Quarto CEP dashboard, a CSS/SCSS explanation with applied examples, and a working Quarto project listing. QMD source, configuration, styles, and planning data are included in the repository.\nThe CEP dashboard summarizes the Kellogg Ranch research plan and my website-usability objective. It distinguishes planning targets from observed results; no participant data or performance results were supplied."
+    "objectID": "projects/seo.html#my-contribution",
+    "href": "projects/seo.html#my-contribution",
+    "title": "Wellness Ranch Therapy: off-page SEO",
+    "section": "My contribution",
+    "text": "My contribution\nI used SEMrush to research backlink quality, referring domains, and competitor backlink profiles. I evaluated profile health and developed recommendations for link building and off-page optimization. I communicated findings through a client-focused marketing report and presentation."
   },
   {
-    "objectID": "projects/quarto-communication.html",
-    "href": "projects/quarto-communication.html",
-    "title": "Share analysis through a Quarto portfolio",
+    "objectID": "projects/seo.html#marketing-value",
+    "href": "projects/seo.html#marketing-value",
+    "title": "Wellness Ranch Therapy: off-page SEO",
+    "section": "Marketing value",
+    "text": "Marketing value\nThis work developed my ability to connect search research to recommendations a client can assess. Evaluating relevance and quality alongside backlink counts helps keep the focus on credible opportunities rather than volume alone."
+  },
+  {
+    "objectID": "projects/seo.html#evidence-and-scope",
+    "href": "projects/seo.html#evidence-and-scope",
+    "title": "Wellness Ranch Therapy: off-page SEO",
+    "section": "Evidence and scope",
+    "text": "Evidence and scope\nThis summary reflects the responsibilities documented in my resume. Client audit figures and confidential materials are not included here, and no ranking or traffic improvement is claimed."
+  },
+  {
+    "objectID": "projects/lagree-storefront.html",
+    "href": "projects/lagree-storefront.html",
+    "title": "The Lagree Edit: ecommerce customer experience",
     "section": "",
-    "text": "How can an audience find the purpose, methods, and limitations of a project without reading raw code first?"
+    "text": "A visitor needs to understand what the store offers and find relevant products without unnecessary searching. The Lagree Edit is my fitness retail coursework concept, built around apparel and accessories for studio workouts."
   },
   {
-    "objectID": "projects/quarto-communication.html#the-question",
-    "href": "projects/quarto-communication.html#the-question",
-    "title": "Share analysis through a Quarto portfolio",
+    "objectID": "projects/lagree-storefront.html#the-customer-problem",
+    "href": "projects/lagree-storefront.html#the-customer-problem",
+    "title": "The Lagree Edit: ecommerce customer experience",
     "section": "",
-    "text": "How can an audience find the purpose, methods, and limitations of a project without reading raw code first?"
+    "text": "A visitor needs to understand what the store offers and find relevant products without unnecessary searching. The Lagree Edit is my fitness retail coursework concept, built around apparel and accessories for studio workouts."
   },
   {
-    "objectID": "projects/quarto-communication.html#approach",
-    "href": "projects/quarto-communication.html#approach",
-    "title": "Share analysis through a Quarto portfolio",
-    "section": "Approach",
-    "text": "Approach\nThis M10 project combines a shared website configuration, QMD source documents, a static R-powered dashboard, a reusable SCSS theme, responsive CSS, and generated project listings. The main navigation offers four clear destinations. Downloadable CSV files make the dashboard’s planning inputs inspectable."
+    "objectID": "projects/lagree-storefront.html#my-work",
+    "href": "projects/lagree-storefront.html#my-work",
+    "title": "The Lagree Edit: ecommerce customer experience",
+    "section": "My work",
+    "text": "My work\nI developed homepage messaging, organized products into collections, and improved product descriptions and imagery. A prominent Shop Apparel action and recognizable navigation give customers a clear starting point.\n\n\n\nThe Lagree Edit homepage, showing the store purpose and shopping navigation."
   },
   {
-    "objectID": "projects/quarto-communication.html#what-this-demonstrates",
-    "href": "projects/quarto-communication.html#what-this-demonstrates",
-    "title": "Share analysis through a Quarto portfolio",
-    "section": "What this demonstrates",
-    "text": "What this demonstrates\nA single source of truth reduces inconsistent numbers and duplicated presentation work. The dashboard derives its counts from local data, while the listing derives cards from document metadata. Readers can navigate the rendered output; source files remain available for review and reuse."
+    "objectID": "projects/lagree-storefront.html#product-information-that-supports-a-decision",
+    "href": "projects/lagree-storefront.html#product-information-that-supports-a-decision",
+    "title": "The Lagree Edit: ecommerce customer experience",
+    "section": "Product information that supports a decision",
+    "text": "Product information that supports a decision\nThe Studio Grip Socks page brings the product image, price, benefits, and purchase controls together. Collection pages group related items so customers can compare products before opening an individual page.\n\n\n\nStudio Grip Socks product page with product details and purchase controls.\n\n\n\n\n\nThe Apparel collection with product imagery, pricing, and filters."
   },
   {
-    "objectID": "projects/quarto-communication.html#explore-the-implementation",
-    "href": "projects/quarto-communication.html#explore-the-implementation",
-    "title": "Share analysis through a Quarto portfolio",
-    "section": "Explore the implementation",
-    "text": "Explore the implementation\nHow the styling works · How the listing works"
+    "objectID": "projects/lagree-storefront.html#what-the-evidence-establishes",
+    "href": "projects/lagree-storefront.html#what-the-evidence-establishes",
+    "title": "The Lagree Edit: ecommerce customer experience",
+    "section": "What the evidence establishes",
+    "text": "What the evidence establishes\nThe screenshots document the storefront design and customer journey. They do not establish a sales lift or conversion improvement. A future evaluation could compare product discovery and purchase actions over a defined period, with consistent tracking and clear denominators."
   },
   {
-    "objectID": "listings.html",
-    "href": "listings.html",
-    "title": "Find a project",
-    "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\nCEP\n\nCustomer research\n\n\n\nA CEP measurement plan for menus, hours, and the reservation journey.\n\n\n\nOct 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nQuarto\n\nCommunication\n\n\n\nA reproducible website with a dashboard, custom theme, and automatic listings.\n\n\n\nOct 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nSQL\n\nAnalytics\n\n\n\nSQL and BigQuery coursework focused on preparing useful evidence.\n\n\n\nOct 21, 2026\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "listings.html#quarto-listings-in-this-portfolio",
-    "href": "listings.html#quarto-listings-in-this-portfolio",
-    "title": "Find a project",
-    "section": "Quarto listings in this portfolio",
-    "text": "Quarto listings in this portfolio\nA Quarto listing automatically organizes documents into a collection of cards, a table, or a list. This page uses a grid to bring together my CEP, analytics, and communication projects.\nEach card draws its title, description, date, and categories from the project document’s metadata. Search, category filters, and sorting help readers find relevant work. When project documents are added or updated, the collection reflects those changes after the website is rendered.\nThe listing is connected to the projects/ folder:\nlisting:\n  contents: projects\n  type: grid\n  categories: true\n  filter-ui: true\n  sort-ui: true\nThis approach keeps the portfolio organized without manually maintaining every project link.\nReference: Quarto document listings"
-  },
-  {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Home",
-    "section": "About me",
-    "text": "About me\nThrough my work at Cal Poly Pomona, I am developing a foundation in survey research, SQL, BigQuery, R, and reproducible reporting with Quarto. In my Culminating Experience Project (CEP), I contribute to a digital marketing strategy for The Restaurant at Kellogg Ranch. My focus is website content, navigation, and usability: helping prospective guests find dining information and reach the reservation interface."
-  },
-  {
-    "objectID": "index.html#career-direction",
-    "href": "index.html#career-direction",
-    "title": "Home",
-    "section": "Career direction",
-    "text": "Career direction\nMy current project work points toward customer insights and digital marketing analytics, especially using research to improve online customer experiences. I want to translate business questions into measurable objectives and communicate the evidence behind recommendations."
-  },
-  {
-    "objectID": "index.html#education-applied-learning",
-    "href": "index.html#education-applied-learning",
-    "title": "Home",
-    "section": "Education & applied learning",
-    "text": "Education & applied learning\nCal Poly Pomona — current coursework\nCustomer Insight Methods and Survey Research (IBM 6500), digital marketing analytics, and the MSDM Culminating Experience Project."
-  },
-  {
-    "objectID": "index.html#skills-in-practice",
-    "href": "index.html#skills-in-practice",
-    "title": "Home",
-    "section": "Skills in practice",
-    "text": "Skills in practice\nSQL & BigQuery Survey design R & visualization Quarto Research planning Digital marketing\n\n\nResearch\nTranslate customer questions into objectives, survey items, and usability tasks.\n\n\nAnalysis\nUse structured queries and reproducible code to prepare and summarize evidence.\n\n\nCommunication\nMake findings accessible through clear tables, dashboards, and organized reports."
-  },
-  {
-    "objectID": "index.html#what-you-can-explore",
-    "href": "index.html#what-you-can-explore",
-    "title": "Home",
-    "section": "What you can explore",
-    "text": "What you can explore\nThis portfolio brings together a CEP planning dashboard, an applied guide to CSS and SCSS, and a searchable project listing. The dashboard presents the Kellogg Ranch research plan and proposed usability measures."
-  },
-  {
-    "objectID": "styling.html",
-    "href": "styling.html",
-    "title": "CSS & SCSS",
-    "section": "",
-    "text": "CSS controls the appearance of a webpage, including its colors, typography, spacing, and layout. SCSS extends CSS with variables and nesting; Quarto compiles it into CSS when the site is rendered.\nThis portfolio uses a deep green palette, warm accents, and a neutral background. Shared styles keep the home page, project summaries, and dashboard visually connected."
-  },
-  {
-    "objectID": "styling.html#styling-this-portfolio",
-    "href": "styling.html#styling-this-portfolio",
-    "title": "CSS & SCSS",
-    "section": "",
-    "text": "CSS controls the appearance of a webpage, including its colors, typography, spacing, and layout. SCSS extends CSS with variables and nesting; Quarto compiles it into CSS when the site is rendered.\nThis portfolio uses a deep green palette, warm accents, and a neutral background. Shared styles keep the home page, project summaries, and dashboard visually connected."
-  },
-  {
-    "objectID": "styling.html#a-shared-theme",
-    "href": "styling.html#a-shared-theme",
-    "title": "CSS & SCSS",
-    "section": "A shared theme",
-    "text": "A shared theme\nThe website configuration connects the built-in theme to my custom files:\nformat:\n  html:\n    theme: [cosmo, theme.scss]\n    css: styles.css\nIn theme.scss, variables such as $primary define consistent colors. The scss:defaults section sets theme variables, and scss:rules contains custom component styles. In styles.css, class selectors control elements such as the profile photo and project panels.\n\nConsistent design: This panel uses a reusable SCSS class for its accent border, background, and spacing."
-  },
-  {
-    "objectID": "styling.html#responsive-layout",
-    "href": "styling.html#responsive-layout",
-    "title": "CSS & SCSS",
-    "section": "Responsive layout",
-    "text": "Responsive layout\nThe home page’s skill panels appear in three columns on larger screens and stack on smaller screens:\n.feature-grid {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 1rem;\n}\n@media (max-width: 760px) {\n  .feature-grid { grid-template-columns: 1fr; }\n}\nReadable spacing, visible keyboard focus, and descriptive image text support an accessible experience. Reusable classes keep design changes consistent across pages.\nReference: Quarto HTML theming"
+    "objectID": "projects/lagree-storefront.html#what-i-would-evaluate-next",
+    "href": "projects/lagree-storefront.html#what-i-would-evaluate-next",
+    "title": "The Lagree Edit: ecommerce customer experience",
+    "section": "What I would evaluate next",
+    "text": "What I would evaluate next\nI would examine whether visitors can locate suitable products, understand the descriptions, and use the purchase controls on mobile. Observed difficulties would guide revisions to content and navigation.\nView the presentation"
   },
   {
     "objectID": "projects/cep-usability.html",
@@ -166,6 +152,307 @@
     "title": "Make dining information easier to find",
     "section": "Current evidence",
     "text": "Current evidence\nThe portfolio includes the documented plan and structured task definitions. Participant-level results were not supplied, so the dashboard does not present performance estimates.\nOpen the CEP dashboard"
+  },
+  {
+    "objectID": "listings.html",
+    "href": "listings.html",
+    "title": "Find a project",
+    "section": "",
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\nSQL\n\nMeasurement design\n\n\n\nA session-level SQL design for menu engagement and reservation-link activity.\n\n\n\n\n\n\n\n\n\n\n\nBigQuery\n\nVisualization\n\n\n\nCoursework on query design and communicating trends through visualizations.\n\n\n\n\n\n\n\n\n\n\n\nEcommerce\n\nDigital marketing\n\n\n\nA Shopify coursework project connecting storefront design to product discovery.\n\n\n\n\n\n\n\n\n\n\n\nSEO\n\nProfessional experience\n\n\n\nBacklink and competitor research from a digital marketing micro-internship.\n\n\n\n\n\n\n\n\n\n\n\nCEP\n\nCustomer research\n\n\n\nA CEP measurement plan for menus, hours, and the reservation journey.\n\n\n\nOct 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nQuarto\n\nCommunication\n\n\n\nA reproducible website with a dashboard, custom theme, and automatic listings.\n\n\n\nOct 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nSQL\n\nAnalytics\n\n\n\nSQL and BigQuery coursework focused on preparing useful evidence.\n\n\n\nOct 21, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "listings.html#quarto-listings-in-this-portfolio",
+    "href": "listings.html#quarto-listings-in-this-portfolio",
+    "title": "Find a project",
+    "section": "Quarto listings in this portfolio",
+    "text": "Quarto listings in this portfolio\nA Quarto listing automatically organizes documents into a collection of cards, a table, or a list. This page uses a grid to bring together my CEP, analytics, and communication projects.\nEach card draws its title, description, date, and categories from the project document’s metadata. Search, category filters, and sorting help readers find relevant work. When project documents are added or updated, the collection reflects those changes after the website is rendered.\nThe listing is connected to the projects/ folder:\nlisting:\n  contents: projects\n  type: grid\n  categories: true\n  filter-ui: true\n  sort-ui: true\nThis approach keeps the portfolio organized without manually maintaining every project link.\nReference: Quarto document listings"
+  },
+  {
+    "objectID": "traffic.html",
+    "href": "traffic.html",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "Portfolio tracking begins with the December 10, 2026 website update. The new property is dedicated to this portfolio. Earlier traffic is unavailable because the previous website had no Google tracking tag.\nStandard traffic reports need time to populate. Audience totals, acquisition comparisons, and engagement rates remain unreported until a usable reporting period is available. Installation tests will be identified separately from audience visits."
+  },
+  {
+    "objectID": "traffic.html#measurement-status",
+    "href": "traffic.html#measurement-status",
+    "title": "Website Traffic Analytics",
+    "section": "",
+    "text": "Portfolio tracking begins with the December 10, 2026 website update. The new property is dedicated to this portfolio. Earlier traffic is unavailable because the previous website had no Google tracking tag.\nStandard traffic reports need time to populate. Audience totals, acquisition comparisons, and engagement rates remain unreported until a usable reporting period is available. Installation tests will be identified separately from audience visits."
+  },
+  {
+    "objectID": "traffic.html#questions-for-the-analysis",
+    "href": "traffic.html#questions-for-the-analysis",
+    "title": "Website Traffic Analytics",
+    "section": "Questions for the analysis",
+    "text": "Questions for the analysis\n\nWhich sources bring visitors to the portfolio?\nWhich landing pages introduce the work?\nWhich project pages attract engagement?\nDo mobile visitors encounter different patterns from desktop visitors?"
+  },
+  {
+    "objectID": "traffic.html#measures-and-decisions",
+    "href": "traffic.html#measures-and-decisions",
+    "title": "Website Traffic Analytics",
+    "section": "Measures and decisions",
+    "text": "Measures and decisions\n\n\n\n\n\n\n\n\nMeasure\nInterpretation\nDecision supported\n\n\n\n\nUsers and sessions\nAudience size and visits during a defined period\nEstablish the observed scale of traffic\n\n\nAcquisition source and medium\nHow visits are attributed\nIdentify useful referral channels\n\n\nPage views by path\nRecorded views of portfolio content\nReview project prominence and navigation\n\n\nEngagement measures\nRecorded engagement using the property’s definitions\nIdentify pages for closer review\n\n\nVerified resume or project actions\nRecorded interactions with selected content\nAssess whether visitors reach portfolio evidence"
+  },
+  {
+    "objectID": "traffic.html#interpretation",
+    "href": "traffic.html#interpretation",
+    "title": "Website Traffic Analytics",
+    "section": "Interpretation",
+    "text": "Interpretation\nThe analysis will identify the date range, property, metric definitions, and any tracking gaps. Self-generated test visits and low traffic can affect comparisons. Visits and clicks alone do not establish hiring interest. The measurement codebook defines the planned fields."
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Experience & Education",
+    "section": "",
+    "text": "Download resume (PDF)"
+  },
+  {
+    "objectID": "resume.html#professional-profile",
+    "href": "resume.html#professional-profile",
+    "title": "Experience & Education",
+    "section": "Professional profile",
+    "text": "Professional profile\nDigital marketing professional experienced in social media strategy, content development, and audience engagement. My work includes content calendars, email campaigns, and coordination across teams. I am pursuing an MS in Digital Marketing at Cal Poly Pomona."
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Experience & Education",
+    "section": "Experience",
+    "text": "Experience\n\nCity of Los Angeles Department of Recreation and Parks\nAdministrative Intern II · August 2023–present\nSupport digital marketing for community programs and public events. Develop email campaigns, newsletters, and social media content, coordinate marketing materials with internal teams, and maintain digital assets. My resume documents social media content work contributing to Instagram audience growth from 2,400 to more than 3,400 followers.\n\n\nWellness Ranch Therapy\nSEO & Digital Marketing Micro-Intern · Spring 2026\nConducted an off-page SEO audit and competitor backlink research using SEMrush. Evaluated backlink quality and referring domains, then developed and presented recommendations for search visibility.\n\n\nMotivate Lagree Fitness Studios\nLagree Fitness Instructor · September 2025–present\nLead group classes, build client relationships, and support a positive studio experience through personalized instruction and professional communication.\n\n\nKimberly Metz Studio\nMarketing Project Assistant · June–September 2022\nSupported content planning, competitor research, and campaign coordination across marketing platforms.\n\n\nHappy Hour Kitchens\nSocial Media Marketing Intern · June–August 2020\nManaged engagement and scheduled content, monitored campaign analytics, and collaborated on website visibility and SEO improvements."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Experience & Education",
+    "section": "Education",
+    "text": "Education\nMS in Digital Marketing, in progress\nCalifornia State Polytechnic University, Pomona · January 2026–expected Fall 2027\nBS in Business Administration, Marketing\nCalifornia State University, Los Angeles · August 2018–May 2023"
+  },
+  {
+    "objectID": "resume.html#tools-and-skills",
+    "href": "resume.html#tools-and-skills",
+    "title": "Experience & Education",
+    "section": "Tools and skills",
+    "text": "Tools and skills\nSocial media strategy, content development, SEO, SEMrush, Mailchimp, Canva, Adobe Creative Suite, Google Workspace, Tableau, RStudio, and data visualization."
+  },
+  {
+    "objectID": "resume.html#languages-and-certifications",
+    "href": "resume.html#languages-and-certifications",
+    "title": "Experience & Education",
+    "section": "Languages and certifications",
+    "text": "Languages and certifications\nEnglish and Spanish. Lagree Fitness certification and CPR certification, as listed in my resume."
+  },
+  {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Digital Marketing",
+    "section": "",
+    "text": "My work connects audience needs to the content and information people encounter online. The projects below include ecommerce coursework, an SEO micro-internship, and a contribution to a group research project.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\nMake dining information easier to find\n\n\n\nCEP\n\nCustomer research\n\n\n\nA CEP measurement plan for menus, hours, and the reservation journey.\n\n\n\n\n\n\n\n\n\nThe Lagree Edit: ecommerce customer experience\n\n\n\nEcommerce\n\nDigital marketing\n\n\n\nA Shopify coursework project connecting storefront design to product discovery.\n\n\n\n\n\n\n\n\n\nWellness Ranch Therapy: off-page SEO\n\n\n\nSEO\n\nProfessional experience\n\n\n\nBacklink and competitor research from a digital marketing micro-internship.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Home",
+    "section": "About me",
+    "text": "About me\nI support digital communications for community programs and public events through my work with the City of Los Angeles Department of Recreation and Parks. My experience includes content planning, email campaigns, and collaboration across teams. An SEO micro-internship with Wellness Ranch Therapy also strengthened my approach to search visibility and competitor research."
+  },
+  {
+    "objectID": "index.html#career-direction",
+    "href": "index.html#career-direction",
+    "title": "Home",
+    "section": "Career direction",
+    "text": "Career direction\nI am pursuing digital marketing opportunities where I can develop relevant content, strengthen audience engagement, and use evidence to improve the customer journey. My portfolio is designed for marketing managers and recruiters evaluating my communication, ecommerce, and analytical skills."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Home",
+    "section": "Education",
+    "text": "Education\nMaster of Science in Digital Marketing, in progress\nCalifornia State Polytechnic University, Pomona · Expected Fall 2027\nBachelor of Science in Business Administration, Marketing\nCalifornia State University, Los Angeles · May 2023"
+  },
+  {
+    "objectID": "index.html#skills-in-practice",
+    "href": "index.html#skills-in-practice",
+    "title": "Home",
+    "section": "Skills in practice",
+    "text": "Skills in practice\nSocial media strategy Content development SEO & SEMrush Email marketing Canva & Adobe Marketing analytics\n\n\nContent & engagement\nDevelop social media content and email communications around audience needs.\n\n\nCustomer experience\nConnect website messaging, product information, and navigation to the customer journey.\n\n\nEvidence & insight\nUse research and analytical tools to explain what the available data can support."
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Home",
+    "section": "Selected work",
+    "text": "Selected work\nExplore my digital marketing projects, analytics work, and storefront presentation. Each project describes my contribution and the evidence available, with coursework distinguished from professional experience."
+  },
+  {
+    "objectID": "analytics.html",
+    "href": "analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "These projects show how I organize business questions, define metrics, and use analytical tools. Website traffic analytics and the Kellogg Ranch research dashboard provide additional measurement context.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\nBigQuery and Looker Studio\n\n\n\nBigQuery\n\nVisualization\n\n\n\nCoursework on query design and communicating trends through visualizations.\n\n\n\n\n\n\n\n\n\nKellogg Ranch: a GA4 analytics mart\n\n\n\nSQL\n\nMeasurement design\n\n\n\nA session-level SQL design for menu engagement and reservation-link activity.\n\n\n\n\n\n\n\n\n\nTurn customer questions into database queries\n\n\n\nSQL\n\nAnalytics\n\n\n\nSQL and BigQuery coursework focused on preparing useful evidence.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "presentation.html",
+    "href": "presentation.html",
+    "title": "A Clearer Path to Product Discovery",
+    "section": "",
+    "text": "This presentation examines the customer journey in my Shopify coursework, from first impression to product evaluation. It brings the storefront evidence together with a measurement plan for assessing the experience.\nOpen Revealjs presentation\nThe slides use a custom theme, a storefront image, a comparison table, and speaker notes. The project distinguishes completed design work from outcomes that require further measurement."
+  },
+  {
+    "objectID": "codebook.html",
+    "href": "codebook.html",
+    "title": "Measurement Codebook",
+    "section": "",
+    "text": "No observed portfolio traffic values are included in this version. The fields below define the intended analysis inputs rather than asserting that each field is already collected.\n\n\n\n\n\n\n\n\nField\nUnit or type\nDefinition\n\n\n\n\nreporting_start / reporting_end\nDate\nInclusive reporting window shown in the export\n\n\npage_path\nText\nPortfolio path, with query strings handled consistently\n\n\nsource / medium\nText\nAcquisition labels with session or user scope stated\n\n\ndevice_category\nCategory\nDevice grouping supplied by GA4\n\n\nusers\nCount\nUser metric exactly as labeled in the export\n\n\nsessions\nCount\nSessions within the specified scope and period\n\n\nviews\nCount\nRecorded page or screen views, according to the export\n\n\nengaged_sessions\nCount\nSessions meeting the property’s engagement definition\n\n\nengagement_rate\nProportion\nEngaged sessions divided by sessions, where compatible\n\n\nevent_name / event_count\nText / count\nVerified event and its recorded occurrences\n\n\n\nMissing values remain missing. A zero requires a valid observed zero. Rates with a zero denominator remain undefined. User metrics are not summed across pages as if people were mutually exclusive."
+  },
+  {
+    "objectID": "codebook.html#portfolio-traffic",
+    "href": "codebook.html#portfolio-traffic",
+    "title": "Measurement Codebook",
+    "section": "",
+    "text": "No observed portfolio traffic values are included in this version. The fields below define the intended analysis inputs rather than asserting that each field is already collected.\n\n\n\n\n\n\n\n\nField\nUnit or type\nDefinition\n\n\n\n\nreporting_start / reporting_end\nDate\nInclusive reporting window shown in the export\n\n\npage_path\nText\nPortfolio path, with query strings handled consistently\n\n\nsource / medium\nText\nAcquisition labels with session or user scope stated\n\n\ndevice_category\nCategory\nDevice grouping supplied by GA4\n\n\nusers\nCount\nUser metric exactly as labeled in the export\n\n\nsessions\nCount\nSessions within the specified scope and period\n\n\nviews\nCount\nRecorded page or screen views, according to the export\n\n\nengaged_sessions\nCount\nSessions meeting the property’s engagement definition\n\n\nengagement_rate\nProportion\nEngaged sessions divided by sessions, where compatible\n\n\nevent_name / event_count\nText / count\nVerified event and its recorded occurrences\n\n\n\nMissing values remain missing. A zero requires a valid observed zero. Rates with a zero denominator remain undefined. User metrics are not summed across pages as if people were mutually exclusive."
+  },
+  {
+    "objectID": "codebook.html#existing-cep-planning-inputs",
+    "href": "codebook.html#existing-cep-planning-inputs",
+    "title": "Measurement Codebook",
+    "section": "Existing CEP planning inputs",
+    "text": "Existing CEP planning inputs\ncep-objectives.csv documents five planned objectives. usability-tasks.csv documents three planned tasks and an 80% proposed benchmark. The observation template is header-only. These files describe research design and contain no collected task-performance results."
+  },
+  {
+    "objectID": "codebook.html#project-evidence",
+    "href": "codebook.html#project-evidence",
+    "title": "Measurement Codebook",
+    "section": "Project evidence",
+    "text": "Project evidence\nThe Lagree screenshots document completed coursework design. Resume experience summaries come from the resume available for this portfolio build. The GA4 mart project documents SQL design with pending data access. Those sources support different claims and do not substitute for portfolio traffic observations."
+  },
+  {
+    "objectID": "styling.html",
+    "href": "styling.html",
+    "title": "CSS & SCSS",
+    "section": "",
+    "text": "CSS controls the appearance of a webpage, including its colors, typography, spacing, and layout. SCSS extends CSS with variables and nesting; Quarto compiles it into CSS when the site is rendered.\nThis portfolio uses a deep green palette, warm accents, and a neutral background. Shared styles keep the home page, project summaries, and dashboard visually connected."
+  },
+  {
+    "objectID": "styling.html#styling-this-portfolio",
+    "href": "styling.html#styling-this-portfolio",
+    "title": "CSS & SCSS",
+    "section": "",
+    "text": "CSS controls the appearance of a webpage, including its colors, typography, spacing, and layout. SCSS extends CSS with variables and nesting; Quarto compiles it into CSS when the site is rendered.\nThis portfolio uses a deep green palette, warm accents, and a neutral background. Shared styles keep the home page, project summaries, and dashboard visually connected."
+  },
+  {
+    "objectID": "styling.html#a-shared-theme",
+    "href": "styling.html#a-shared-theme",
+    "title": "CSS & SCSS",
+    "section": "A shared theme",
+    "text": "A shared theme\nThe website configuration connects the built-in theme to my custom files:\nformat:\n  html:\n    theme: [cosmo, theme.scss]\n    css: styles.css\nIn theme.scss, variables such as $primary define consistent colors. The scss:defaults section sets theme variables, and scss:rules contains custom component styles. In styles.css, class selectors control elements such as the profile photo and project panels.\n\nConsistent design: This panel uses a reusable SCSS class for its accent border, background, and spacing."
+  },
+  {
+    "objectID": "styling.html#responsive-layout",
+    "href": "styling.html#responsive-layout",
+    "title": "CSS & SCSS",
+    "section": "Responsive layout",
+    "text": "Responsive layout\nThe home page’s skill panels appear in three columns on larger screens and stack on smaller screens:\n.feature-grid {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 1rem;\n}\n@media (max-width: 760px) {\n  .feature-grid { grid-template-columns: 1fr; }\n}\nReadable spacing, visible keyboard focus, and descriptive image text support an accessible experience. Reusable classes keep design changes consistent across pages.\nReference: Quarto HTML theming"
+  },
+  {
+    "objectID": "projects/analytics-mart.html",
+    "href": "projects/analytics-mart.html",
+    "title": "Kellogg Ranch: a GA4 analytics mart",
+    "section": "",
+    "text": "How can restaurant website activity become a consistent set of metrics for evaluating menu exploration and reservation-link use?"
+  },
+  {
+    "objectID": "projects/analytics-mart.html#the-business-question",
+    "href": "projects/analytics-mart.html#the-business-question",
+    "title": "Kellogg Ranch: a GA4 analytics mart",
+    "section": "",
+    "text": "How can restaurant website activity become a consistent set of metrics for evaluating menu exploration and reservation-link use?"
+  },
+  {
+    "objectID": "projects/analytics-mart.html#analytical-approach",
+    "href": "projects/analytics-mart.html#analytical-approach",
+    "title": "Kellogg Ranch: a GA4 analytics mart",
+    "section": "Analytical approach",
+    "text": "Analytical approach\nMy Milestone 5 coursework defines one row per identifiable GA4 session with an RKR event during the selected export window. The design separates repeat reservation clicks from the share of sessions with a reservation click. It also retains acquisition details for newsletter and social traffic comparisons."
+  },
+  {
+    "objectID": "projects/analytics-mart.html#why-the-distinction-matters",
+    "href": "projects/analytics-mart.html#why-the-distinction-matters",
+    "title": "Kellogg Ranch: a GA4 analytics mart",
+    "section": "Why the distinction matters",
+    "text": "Why the distinction matters\nClicks per session can exceed 100% because a session can include repeat clicks. A session-based click rate counts each session once. These measures answer different questions and need clear labels in a dashboard. A reservation-link click also measures a different action from a completed OpenTable booking."
+  },
+  {
+    "objectID": "projects/analytics-mart.html#scope",
+    "href": "projects/analytics-mart.html#scope",
+    "title": "Kellogg Ranch: a GA4 analytics mart",
+    "section": "Scope",
+    "text": "Scope\nThe SQL design uses dataset placeholders. The available coursework states that direct RKR export access was unavailable and that validation had not run against RKR data. This project demonstrates measurement and query design, with deployment and observed results still dependent on data access.\nRelated SQL coursework"
+  },
+  {
+    "objectID": "projects/cloud-analytics.html",
+    "href": "projects/cloud-analytics.html",
+    "title": "BigQuery and Looker Studio",
+    "section": "",
+    "text": "My Data Analytics with Google Cloud BigQuery and Looker Studio coursework examined how public temperature observations can be grouped over time and compared across countries. The analytical workflow connects SQL aggregation to line, column, and geographic charts."
+  },
+  {
+    "objectID": "projects/cloud-analytics.html#connecting-preparation-to-communication",
+    "href": "projects/cloud-analytics.html#connecting-preparation-to-communication",
+    "title": "BigQuery and Looker Studio",
+    "section": "",
+    "text": "My Data Analytics with Google Cloud BigQuery and Looker Studio coursework examined how public temperature observations can be grouped over time and compared across countries. The analytical workflow connects SQL aggregation to line, column, and geographic charts."
+  },
+  {
+    "objectID": "projects/cloud-analytics.html#skills-demonstrated",
+    "href": "projects/cloud-analytics.html#skills-demonstrated",
+    "title": "BigQuery and Looker Studio",
+    "section": "Skills demonstrated",
+    "text": "Skills demonstrated\nI considered how joins can duplicate records and distort averages, how to compare consistent periods, and how titles and units affect interpretation. These checks also matter in marketing analysis, where the observation unit and denominator determine what a metric means."
+  },
+  {
+    "objectID": "projects/cloud-analytics.html#coursework-evidence",
+    "href": "projects/cloud-analytics.html#coursework-evidence",
+    "title": "BigQuery and Looker Studio",
+    "section": "Coursework evidence",
+    "text": "Coursework evidence\nRead the completed coursework report\nView the Quarto source"
+  },
+  {
+    "objectID": "projects/quarto-communication.html",
+    "href": "projects/quarto-communication.html",
+    "title": "Share analysis through a Quarto portfolio",
+    "section": "",
+    "text": "How can an audience find the purpose, methods, and limitations of a project without reading raw code first?"
+  },
+  {
+    "objectID": "projects/quarto-communication.html#the-question",
+    "href": "projects/quarto-communication.html#the-question",
+    "title": "Share analysis through a Quarto portfolio",
+    "section": "",
+    "text": "How can an audience find the purpose, methods, and limitations of a project without reading raw code first?"
+  },
+  {
+    "objectID": "projects/quarto-communication.html#approach",
+    "href": "projects/quarto-communication.html#approach",
+    "title": "Share analysis through a Quarto portfolio",
+    "section": "Approach",
+    "text": "Approach\nThis M10 project combines a shared website configuration, QMD source documents, a static R-powered dashboard, a reusable SCSS theme, responsive CSS, and generated project listings. The main navigation offers four clear destinations. Downloadable CSV files make the dashboard’s planning inputs inspectable."
+  },
+  {
+    "objectID": "projects/quarto-communication.html#what-this-demonstrates",
+    "href": "projects/quarto-communication.html#what-this-demonstrates",
+    "title": "Share analysis through a Quarto portfolio",
+    "section": "What this demonstrates",
+    "text": "What this demonstrates\nA single source of truth reduces inconsistent numbers and duplicated presentation work. The dashboard derives its counts from local data, while the listing derives cards from document metadata. Readers can navigate the rendered output; source files remain available for review and reuse."
+  },
+  {
+    "objectID": "projects/quarto-communication.html#explore-the-implementation",
+    "href": "projects/quarto-communication.html#explore-the-implementation",
+    "title": "Share analysis through a Quarto portfolio",
+    "section": "Explore the implementation",
+    "text": "Explore the implementation\nHow the styling works · How the listing works"
   },
   {
     "objectID": "projects/sql-bigquery.html",

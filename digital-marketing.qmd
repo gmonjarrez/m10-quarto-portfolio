@@ -1,0 +1,13 @@
+---
+title: "Digital Marketing"
+subtitle: "Content, search visibility, and a clearer customer journey"
+listing:
+  contents: [projects/lagree-storefront.qmd, projects/seo.qmd, projects/cep-usability.qmd]
+  type: grid
+  fields: [title, description, categories]
+  categories: true
+  filter-ui: true
+toc: false
+---
+
+My work connects audience needs to the content and information people encounter online. The projects below include ecommerce coursework, an SEO micro-internship, and a contribution to a group research project.

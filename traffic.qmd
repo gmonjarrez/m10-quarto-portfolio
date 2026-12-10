@@ -1,0 +1,31 @@
+---
+title: "Website Traffic Analytics"
+subtitle: "Portfolio audience and engagement"
+---
+
+## Measurement status
+
+Portfolio tracking begins with the December 10, 2026 website update. The new property is dedicated to this portfolio. Earlier traffic is unavailable because the previous website had no Google tracking tag.
+
+Standard traffic reports need time to populate. Audience totals, acquisition comparisons, and engagement rates remain unreported until a usable reporting period is available. Installation tests will be identified separately from audience visits.
+
+## Questions for the analysis
+
+- Which sources bring visitors to the portfolio?
+- Which landing pages introduce the work?
+- Which project pages attract engagement?
+- Do mobile visitors encounter different patterns from desktop visitors?
+
+## Measures and decisions
+
+| Measure | Interpretation | Decision supported |
+|---|---|---|
+| Users and sessions | Audience size and visits during a defined period | Establish the observed scale of traffic |
+| Acquisition source and medium | How visits are attributed | Identify useful referral channels |
+| Page views by path | Recorded views of portfolio content | Review project prominence and navigation |
+| Engagement measures | Recorded engagement using the property's definitions | Identify pages for closer review |
+| Verified resume or project actions | Recorded interactions with selected content | Assess whether visitors reach portfolio evidence |
+
+## Interpretation
+
+The analysis will identify the date range, property, metric definitions, and any tracking gaps. Self-generated test visits and low traffic can affect comparisons. Visits and clicks alone do not establish hiring interest. The [measurement codebook](codebook.qmd) defines the planned fields.

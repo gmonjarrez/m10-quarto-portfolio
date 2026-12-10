@@ -1,0 +1,107 @@
+---
+title: "A Clearer Path to Product Discovery"
+subtitle: "The Lagree Edit storefront case"
+author: "Georgia Monjarrez"
+format:
+  revealjs:
+    theme: [default, slides.scss]
+    slide-number: c/t
+    transition: none
+    background-transition: none
+    controls: true
+    progress: true
+    center: false
+    width: 1280
+    height: 720
+    margin: 0.08
+    title-slide-attributes:
+      data-background-image: ../assets/lagree-homepage.png
+      data-background-opacity: "0.12"
+    footer: "Georgia Monjarrez"
+    embed-resources: true
+    toc: false
+execute:
+  echo: false
+---
+
+## Help visitors understand the store
+
+The audience is a retail marketing manager evaluating an online shopping experience.
+
+The customer needs to understand the offer, find relevant products, and evaluate an item before choosing a purchase action.
+
+::: {.notes}
+Introduce this as a coursework storefront case. The screenshots document design decisions. Explain that no conversion lift has been established.
+:::
+
+## Give customers a clear starting point
+
+::: {.columns}
+::: {.column width="65%"}
+![](../assets/lagree-homepage.png){fig-alt="The Lagree Edit homepage with fitness positioning, a Shop Apparel action, and featured products."}
+:::
+::: {.column width="35%"}
+The headline identifies the fitness focus.
+
+Shop Apparel gives visitors a next step.
+
+Collection navigation supports continued browsing.
+:::
+:::
+
+::: {.notes}
+Use the screenshot to point to the headline and primary shopping action. Source: Storefront Design and Customer Experience, Georgia Monjarrez, Assignment 5, July 18, 2026.
+:::
+
+## Make product evaluation easier
+
+::: {.columns}
+::: {.column width="60%"}
+![](../assets/lagree-product-grip-socks.png){fig-alt="Studio Grip Socks product page with image, price, description, and purchase controls."}
+:::
+::: {.column width="40%"}
+Product imagery shows the item.
+
+Benefits and details explain its use.
+
+Visible purchase controls support the next action.
+:::
+:::
+
+::: {.notes}
+Explain how content supports product evaluation. Keep any performance statement tied to measured evidence. Source: Assignment 5 product-page screenshot.
+:::
+
+## Evaluate design with observable behavior
+
+| Question | Evidence to collect |
+|---|---|
+| Can visitors find a suitable product? | Unassisted task success and navigation barriers |
+| Do descriptions answer their questions? | Task feedback and recurring information gaps |
+| Do visitors reach purchase actions? | Verified events and clearly defined denominators |
+
+::: {.notes}
+These measures are proposed. No user test or conversion analysis appears in the current coursework evidence. Distinguish a product click from a completed purchase.
+:::
+
+## Keep design evidence and outcomes separate
+
+**Established:** the screenshots show consistent imagery, organized collections, and a defined shopping path.
+
+**Still to measure:** task completion, visitor behavior, and any change in purchase outcomes.
+
+::: {.notes}
+Describe the limit directly. Design rationale is useful, but actual effects require observed data and an appropriate comparison.
+:::
+
+## Prioritize the next customer test
+
+Evaluate mobile product discovery and the clarity of product information.
+
+Use observed barriers to choose specific revisions.
+
+Compare the same tasks after changes, with a consistent method.
+
+::: {.notes}
+Close with the next decision for the marketing manager. Prioritize changes from observed barriers instead of assuming that aesthetic improvements produce revenue.
+:::

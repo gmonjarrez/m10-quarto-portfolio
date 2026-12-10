@@ -1,0 +1,23 @@
+---
+title: "Kellogg Ranch: a GA4 analytics mart"
+description: "A session-level SQL design for menu engagement and reservation-link activity."
+categories: [SQL, Measurement design]
+---
+
+## The business question
+
+How can restaurant website activity become a consistent set of metrics for evaluating menu exploration and reservation-link use?
+
+## Analytical approach
+
+My Milestone 5 coursework defines one row per identifiable GA4 session with an RKR event during the selected export window. The design separates repeat reservation clicks from the share of sessions with a reservation click. It also retains acquisition details for newsletter and social traffic comparisons.
+
+## Why the distinction matters
+
+Clicks per session can exceed 100% because a session can include repeat clicks. A session-based click rate counts each session once. These measures answer different questions and need clear labels in a dashboard. A reservation-link click also measures a different action from a completed OpenTable booking.
+
+## Scope
+
+The SQL design uses dataset placeholders. The available coursework states that direct RKR export access was unavailable and that validation had not run against RKR data. This project demonstrates measurement and query design, with deployment and observed results still dependent on data access.
+
+[Related SQL coursework](https://github.com/gmonjarrez/ibm-6500-sql-learning-portfolio)

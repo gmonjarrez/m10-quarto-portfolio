@@ -1,0 +1,31 @@
+---
+title: "Measurement Codebook"
+subtitle: "Portfolio traffic and project evidence"
+---
+
+## Portfolio traffic
+
+No observed portfolio traffic values are included in this version. The fields below define the intended analysis inputs rather than asserting that each field is already collected.
+
+| Field | Unit or type | Definition |
+|---|---|---|
+| reporting_start / reporting_end | Date | Inclusive reporting window shown in the export |
+| page_path | Text | Portfolio path, with query strings handled consistently |
+| source / medium | Text | Acquisition labels with session or user scope stated |
+| device_category | Category | Device grouping supplied by GA4 |
+| users | Count | User metric exactly as labeled in the export |
+| sessions | Count | Sessions within the specified scope and period |
+| views | Count | Recorded page or screen views, according to the export |
+| engaged_sessions | Count | Sessions meeting the property's engagement definition |
+| engagement_rate | Proportion | Engaged sessions divided by sessions, where compatible |
+| event_name / event_count | Text / count | Verified event and its recorded occurrences |
+
+Missing values remain missing. A zero requires a valid observed zero. Rates with a zero denominator remain undefined. User metrics are not summed across pages as if people were mutually exclusive.
+
+## Existing CEP planning inputs
+
+`cep-objectives.csv` documents five planned objectives. `usability-tasks.csv` documents three planned tasks and an 80% proposed benchmark. The observation template is header-only. These files describe research design and contain no collected task-performance results.
+
+## Project evidence
+
+The Lagree screenshots document completed coursework design. Resume experience summaries come from the resume available for this portfolio build. The GA4 mart project documents SQL design with pending data access. Those sources support different claims and do not substitute for portfolio traffic observations.

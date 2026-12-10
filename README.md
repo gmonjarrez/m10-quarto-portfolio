@@ -1,24 +1,7 @@
-# M10 — Georgia Monjarrez's Quarto Portfolio
+# Final portfolio working version
 
-## Build
+Digital marketing focus. Quarto website source and rendered output.
 
-Install Quarto and R with `knitr`, `rmarkdown`, and `ggplot2`.
+Render with `quarto render`. The site publishes at https://gmonjarrez.github.io/m10-quarto-portfolio/.
 
-```sh
-quarto render
-quarto preview
-```
-
-Open `M10.Rproj` to work in RStudio. The four main pages are `index.qmd`, `dashboard.qmd`, `styling.qmd`, and `listings.qmd`. Project entries live in `projects/`; source data and provenance notes live in `data/`. Rendering writes the complete static site to `docs/`.
-
-## Published portfolio
-
-- Website: https://gmonjarrez.github.io/m10-quarto-portfolio/
-- Repository: https://github.com/gmonjarrez/m10-quarto-portfolio
-- Submission report: `submission.qmd` and `docs/submission.html`
-
-GitHub Pages serves `docs/` from `main`. Render locally and push the updated source and output to update the website. The home page includes the personal photo supplied for this portfolio.
-
-## Data
-
-The dashboard uses documented CEP planning metadata, not observed outcomes. See `data/README.md`. The observation CSV is a blank template. Do not publish identifiable participant information.
+GA4 property and tracking tag created December 10, 2026 with user approval. Pending: collect a usable reporting period, complete the observed traffic analysis, and record the required presentation video. No traffic figures have been invented. Resume phone and personal email are omitted from the public-facing page.

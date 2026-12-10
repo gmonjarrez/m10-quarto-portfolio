@@ -1,0 +1,19 @@
+---
+title: "BigQuery and Looker Studio"
+description: "Coursework on query design and communicating trends through visualizations."
+categories: [BigQuery, Visualization]
+---
+
+## Connecting preparation to communication
+
+My Data Analytics with Google Cloud BigQuery and Looker Studio coursework examined how public temperature observations can be grouped over time and compared across countries. The analytical workflow connects SQL aggregation to line, column, and geographic charts.
+
+## Skills demonstrated
+
+I considered how joins can duplicate records and distort averages, how to compare consistent periods, and how titles and units affect interpretation. These checks also matter in marketing analysis, where the observation unit and denominator determine what a metric means.
+
+## Coursework evidence
+
+[Read the completed coursework report](https://gmonjarrez.github.io/ibm-6500-sql-learning-portfolio/M07-Data-Analytics.html)
+
+[View the Quarto source](https://github.com/gmonjarrez/ibm-6500-sql-learning-portfolio/blob/main/M07-Data-Analytics.qmd)

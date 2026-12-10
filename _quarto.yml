@@ -3,30 +3,41 @@ project:
   output-dir: docs
   render:
     - index.qmd
+    - digital-marketing.qmd
+    - analytics.qmd
+    - resume.qmd
+    - presentation.qmd
+    - traffic.qmd
+    - codebook.qmd
     - dashboard.qmd
     - styling.qmd
     - listings.qmd
     - projects/*.qmd
-    - submission.qmd
-  resources:
-    - data/*
-    - assets/*
+    - talks/*.qmd
+  resources: [assets/*, data/*]
 website:
+  site-url: "https://gmonjarrez.github.io/m10-quarto-portfolio/"
+  google-analytics: "G-MD29TLFZGT"
+  open-graph: true
   title: "Georgia Monjarrez"
-  description: "Marketing analytics, customer insights, and reproducible communication."
+  description: "Digital marketing portfolio featuring social media, SEO, ecommerce, and customer insights."
   navbar:
     background: primary
     left:
       - href: index.qmd
         text: Home
-      - href: dashboard.qmd
-        text: CEP Dashboard
-      - href: styling.qmd
-        text: CSS / SCSS
-      - href: listings.qmd
-        text: Project Listings
+      - href: digital-marketing.qmd
+        text: Digital Marketing
+      - href: analytics.qmd
+        text: Marketing Analytics
+      - href: resume.qmd
+        text: Resume
+      - href: presentation.qmd
+        text: Presentation
+      - href: traffic.qmd
+        text: Website Traffic
   page-footer:
-    left: "Georgia Monjarrez · M10 Learning Portfolio"
+    left: "Georgia Monjarrez · Digital Marketing"
     right: "Built with Quarto"
   search: true
 format:

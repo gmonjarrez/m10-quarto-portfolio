@@ -118,7 +118,8 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 
     const options = {
       valueNames: ['listing-title','listing-description','listing-date','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
+      page: 6,
+    pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
       searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description","listing-categories"],
     };
 
@@ -136,6 +137,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     }
   })
   </script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-MD29TLFZGT"></script>
+
+<script type="text/javascript">
+
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-MD29TLFZGT', { 'anonymize_ip': true});
+</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
@@ -169,6 +179,9 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="styles.css">
+<meta property="og:title" content="Find a project – Georgia Monjarrez">
+<meta property="og:description" content="An automatically generated portfolio with searchable, categorized work">
+<meta property="og:site_name" content="Georgia Monjarrez">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -193,16 +206,24 @@ window.Quarto = {
 <span class="menu-text">Home</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./dashboard.html"> 
-<span class="menu-text">CEP Dashboard</span></a>
+    <a class="nav-link" href="./digital-marketing.html"> 
+<span class="menu-text">Digital Marketing</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./styling.html"> 
-<span class="menu-text">CSS / SCSS</span></a>
+    <a class="nav-link" href="./analytics.html"> 
+<span class="menu-text">Marketing Analytics</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link active" href="./listings.html" aria-current="page"> 
-<span class="menu-text">Project Listings</span></a>
+    <a class="nav-link" href="./resume.html"> 
+<span class="menu-text">Resume</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./presentation.html"> 
+<span class="menu-text">Presentation</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./traffic.html"> 
+<span class="menu-text">Website Traffic</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -223,7 +244,7 @@ window.Quarto = {
   <li><a href="#quarto-listings-in-this-portfolio" id="toc-quarto-listings-in-this-portfolio" class="nav-link active" data-scroll-target="#quarto-listings-in-this-portfolio">Quarto listings in this portfolio</a></li>
   </ul>
 </nav>
-    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(3)</span></div><div class="category" data-category="QW5hbHl0aWNz">Analytics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q0VQ">CEP <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q29tbXVuaWNhdGlvbg==">Communication <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q3VzdG9tZXIlMjByZXNlYXJjaA==">Customer research <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UXVhcnRv">Quarto <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U1FM">SQL <span class="quarto-category-count">(1)</span></div></div></div>
+    <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">All <span class="quarto-category-count">(7)</span></div><div class="category" data-category="QW5hbHl0aWNz">Analytics <span class="quarto-category-count">(1)</span></div><div class="category" data-category="QmlnUXVlcnk=">BigQuery <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q0VQ">CEP <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q29tbXVuaWNhdGlvbg==">Communication <span class="quarto-category-count">(1)</span></div><div class="category" data-category="Q3VzdG9tZXIlMjByZXNlYXJjaA==">Customer research <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RGlnaXRhbCUyMG1hcmtldGluZw==">Digital marketing <span class="quarto-category-count">(1)</span></div><div class="category" data-category="RWNvbW1lcmNl">Ecommerce <span class="quarto-category-count">(1)</span></div><div class="category" data-category="TWVhc3VyZW1lbnQlMjBkZXNpZ24=">Measurement design <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UHJvZmVzc2lvbmFsJTIwZXhwZXJpZW5jZQ==">Professional experience <span class="quarto-category-count">(1)</span></div><div class="category" data-category="UXVhcnRv">Quarto <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U0VP">SEO <span class="quarto-category-count">(1)</span></div><div class="category" data-category="U1FM">SQL <span class="quarto-category-count">(2)</span></div><div class="category" data-category="VmlzdWFsaXphdGlvbg==">Visualization <span class="quarto-category-count">(1)</span></div></div></div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
 
@@ -271,7 +292,87 @@ window.Quarto = {
     </div>
 </div>
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="Q0VQJTJDQ3VzdG9tZXIlMjByZXNlYXJjaA==" data-listing-date-sort="1792825200000" data-listing-file-modified-sort="1792908209750" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="126">
+<div class="g-col-1" data-index="0" data-categories="U1FMJTJDTWVhc3VyZW1lbnQlMjBkZXNpZ24=" data-listing-file-modified-sort="1796945270684" data-listing-reading-time-sort="1" data-listing-word-count-sort="159">
+<a href="./projects/analytics-mart.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Kellogg Ranch: a GA4 analytics mart
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('U1FM'); return false;">SQL</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TWVhc3VyZW1lbnQlMjBkZXNpZ24='); return false;">Measurement design</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>A session-level SQL design for menu engagement and reservation-link activity.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="1" data-categories="QmlnUXVlcnklMkNWaXN1YWxpemF0aW9u" data-listing-file-modified-sort="1796945270684" data-listing-reading-time-sort="1" data-listing-word-count-sort="87">
+<a href="./projects/cloud-analytics.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+BigQuery and Looker Studio
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QmlnUXVlcnk='); return false;">BigQuery</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VmlzdWFsaXphdGlvbg=='); return false;">Visualization</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>Coursework on query design and communicating trends through visualizations.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="2" data-categories="RWNvbW1lcmNlJTJDRGlnaXRhbCUyMG1hcmtldGluZw==" data-listing-file-modified-sort="1796945270684" data-listing-reading-time-sort="2" data-listing-word-count-sort="201">
+<a href="./projects/lagree-storefront.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+The Lagree Edit: ecommerce customer experience
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('RWNvbW1lcmNl'); return false;">Ecommerce</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RGlnaXRhbCUyMG1hcmtldGluZw=='); return false;">Digital marketing</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>A Shopify coursework project connecting storefront design to product discovery.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="3" data-categories="U0VPJTJDUHJvZmVzc2lvbmFsJTIwZXhwZXJpZW5jZQ==" data-listing-file-modified-sort="1796945270684" data-listing-reading-time-sort="1" data-listing-word-count-sort="125">
+<a href="./projects/seo.html" class="quarto-grid-link">
+<div class="quarto-grid-item card h-100 card-left">
+<div class="card-body post-contents">
+<h5 class="no-anchor card-title listing-title">
+Wellness Ranch Therapy: off-page SEO
+</h5>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('U0VP'); return false;">SEO</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('UHJvZmVzc2lvbmFsJTIwZXhwZXJpZW5jZQ=='); return false;">Professional experience</div>
+
+</div>
+<div class="card-text listing-description delink">
+<p>Backlink and competitor research from a digital marketing micro-internship.</p>
+</div>
+</div>
+</div></a>
+</div>
+<div class="g-col-1" data-index="4" data-categories="Q0VQJTJDQ3VzdG9tZXIlMjByZXNlYXJjaA==" data-listing-date-sort="1792825200000" data-listing-file-modified-sort="1792908209750" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="126">
 <a href="./projects/cep-usability.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="card-body post-contents">
@@ -296,7 +397,7 @@ Oct 24, 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="UXVhcnRvJTJDQ29tbXVuaWNhdGlvbg==" data-listing-date-sort="1792825200000" data-listing-file-modified-sort="1792908209750" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="114">
+<div class="g-col-1" data-index="5" data-categories="UXVhcnRvJTJDQ29tbXVuaWNhdGlvbg==" data-listing-date-sort="1792825200000" data-listing-file-modified-sort="1792908209750" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="114">
 <a href="./projects/quarto-communication.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="card-body post-contents">
@@ -321,7 +422,7 @@ Oct 24, 2026
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="U1FMJTJDQW5hbHl0aWNz" data-listing-date-sort="1792566000000" data-listing-file-modified-sort="1792908209750" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="101">
+<div class="g-col-1" data-index="6" data-categories="U1FMJTJDQW5hbHl0aWNz" data-listing-date-sort="1792566000000" data-listing-file-modified-sort="1792908209750" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="101">
 <a href="./projects/sql-bigquery.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <div class="card-body post-contents">
@@ -348,6 +449,9 @@ Oct 21, 2026
 </div>
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
+<nav id="portfolio-pagination" class="listing-pagination" aria-label="Page Navigation">
+  <ul class="pagination"></ul>
+</nav>
 </div>
 <section id="quarto-listings-in-this-portfolio" class="level2">
 <h2 class="anchored" data-anchor-id="quarto-listings-in-this-portfolio">Quarto listings in this portfolio</h2>
@@ -441,7 +545,7 @@ Oct 21, 2026
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/gmonjarrez\.github\.io\/m10-quarto-portfolio\/");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -772,7 +876,7 @@ Oct 21, 2026
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Georgia Monjarrez · M10 Learning Portfolio</p>
+<p>Georgia Monjarrez · Digital Marketing</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

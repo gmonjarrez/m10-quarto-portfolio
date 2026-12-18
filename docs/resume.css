@@ -1,4 +1,4 @@
-.resume-page { background: #fff; color: #232323; }
+.resume-page { background: var(--bs-body-bg, #faf9f5); color: #232323; }
 .resume-page #title-block-header { display: none; }
 .resume-page main.content { max-width: 1080px; margin-inline: auto; }
 .resume-sheet { padding: 2rem clamp(.2rem, 2vw, 1.5rem) 3rem; font-family: Arial, sans-serif; font-size: 1rem; line-height: 1.6; }

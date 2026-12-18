@@ -1,66 +1,139 @@
 ---
-title: "Experience & Education"
-subtitle: "Georgia Monjarrez"
+title: "Resume"
+pagetitle: "Georgiamerica Monjarrez | Resume"
+toc: false
+page-layout: full
+body-classes: resume-page
+format:
+  html:
+    css: [styles.css, resume.css]
 ---
 
-[Download resume (PDF)](assets/Georgia-Monjarrez-Resume.pdf){.btn .btn-primary}
+::: {.resume-sheet}
+::: {.resume-header}
+::: {.resume-intro}
+# Georgiamerica Monjarrez {.unnumbered}
 
-## Professional profile
+Bilingual marketing professional with 3+ years of experience in digital communication, social media, email marketing, content strategy and campaign coordination. Currently pursuing an MS in Digital Marketing, with additional experience in SEO and marketing analytics.
 
-Bilingual marketing professional with 3+ years of experience in digital communication, social media, email marketing, content strategy, and campaign coordination. My experience connects community programming at the EXPO Center with email marketing, website content, and coordination across teams. Teaching Lagree has strengthened my public speaking, adaptability, and client relationship skills. I am pursuing an MS in Digital Marketing at Cal Poly Pomona.
+[Download resume (PDF)](assets/Georgia-Monjarrez-Resume.pdf){.btn .btn-outline-primary .resume-download}
+:::
+::: {.resume-contact}
+Los Angeles, CA
 
+[(323) 736-6609](tel:+13237366609)
+
+[gmonjarrez0820@gmail.com](mailto:gmonjarrez0820@gmail.com)
+
+[Portfolio website](index.qmd)
+:::
+:::
+
+::: {.resume-layout}
+::: {.resume-main}
 ## Experience
 
-### City of Los Angeles Department of Recreation and Parks — EXPO Center
+::: {.resume-job}
+### City of Los Angeles Department of Recreation and Parks, Los Angeles, CA
 
-**Marketing Coordinator · August 2023–present**
+*Marketing Coordinator*
 
-- Support childcare, youth activities, and community programs, helping create a welcoming and organized experience for children and families.
-- Develop email marketing, newsletters, and social media content that communicate program information and promote participation in community events.
-- Contribute to website building and content updates, capture photo and video assets, and translate program information into accessible, audience-focused digital communication.
-- Create bilingual communications and maintain content calendars that support coordinated outreach.
-- Curate informational and themed wall displays that highlight programs and events and make shared spaces engaging and useful for visitors.
-- Help coordinate community-facing activities and support neighboring partners, including USC, BMO Stadium, LAFC, Angel City FC, and the Natural History Museum.
-- Collaborate with internal teams on marketing materials, outreach, and digital assets. Managed social media content and campaigns, contributing to Instagram audience growth from 2,400 to 3,900+ followers, approximately 62.5%.
+[August 2023–present]{.resume-dates}
 
-### Wellness Ranch Therapy
+Manage social media content and campaigns, contributing to Instagram audience growth of approximately 62.5%, from 2,400 to 3,900+ followers.
 
-**SEO & Digital Marketing Micro-Intern · Spring 2026**
+Develop email campaigns, newsletters, promotional graphics and social media content to promote community programs and public events.
 
-Conducted an off-page SEO audit and competitor backlink research using SEMrush. Evaluated backlink quality and referring domains, then developed and presented recommendations for search visibility.
+Update website content, capture photo and video assets, and coordinate marketing materials with internal teams.
 
-### Motivate Lagree Fitness Studios
+Create bilingual communications and maintain content calendars and digital asset libraries.
+:::
 
-**Lagree Fitness Instructor · September 2025–present**
+::: {.resume-job}
+### Wellness Ranch Therapy, Remote
 
-Lead group classes with clear demonstrations and verbal cues, adapting instruction to clients with different experience levels. Build trust through attentive coaching and consistent communication. Strengthen client engagement and community connection while developing public speaking, group leadership, and the ability to respond calmly in a fast-paced setting.
+*SEO & Digital Marketing Micro-Intern*
 
-### Kimberly Metz Studio
+[Spring 2026]{.resume-dates}
 
-**Marketing Project Assistant · June–September 2022**
+Conducted an off-page SEO audit using SEMrush to assess backlink quality, referring domains and competitor visibility.
 
-Supported content planning, competitor research, and campaign coordination across marketing platforms.
+Presented actionable link-building and search visibility recommendations in a client-focused report and presentation.
+:::
 
-### Happy Hour Kitchens
+::: {.resume-job}
+### Motivate Lagree Fitness Studios, Los Angeles, CA
 
-**Social Media Marketing Intern · June–August 2020**
+*Lagree Fitness Instructor*
 
-Managed engagement and scheduled content, monitored campaign analytics, and collaborated on website visibility and SEO improvements.
+[September 2025–present]{.resume-dates}
+
+Represent the studio brand, lead group fitness classes and foster client engagement, relationships and retention.
+:::
+
+::: {.resume-job}
+### Kimberly Metz Studio, Los Angeles, CA
+
+*Marketing Project Assistant*
+
+[June 2022–September 2022]{.resume-dates}
+
+Supported social media planning, campaign coordination, content development and competitor research.
+:::
+
+::: {.resume-job}
+### Happy Hour Kitchens, Los Angeles, CA
+
+*Social Media Marketing Intern*
+
+[June 2020–August 2020]{.resume-dates}
+
+Scheduled social media content, monitored campaign analytics and collaborated with developers on SEO and website visibility.
+:::
 
 ## Education
 
-**MS in Digital Marketing, in progress**  
-California State Polytechnic University, Pomona · January 2026–expected end of summer 2027
+::: {.resume-job}
+### California State Polytechnic University, Pomona
 
-**BS in Business Administration, Marketing**  
-California State University, Los Angeles · August 2018–May 2023
+*Master of Science in Digital Marketing*
 
-## Tools and skills
+[January 2026–Summer 2027 (expected)]{.resume-dates}
+:::
 
-Social media strategy, content development, SEO, SEMrush, Mailchimp, Hootsuite, Canva, Adobe Creative Suite, Google Workspace, Tableau, RStudio, and data visualization.
+::: {.resume-job}
+### California State University, Los Angeles
 
-## Languages and certifications
+*Bachelor of Science in Business Administration, Marketing*
 
-English and Spanish. Lagree Fitness and CPR certifications.
+[August 2018–May 2023]{.resume-dates}
+:::
+:::
 
-Additional professional development includes Google Ads Search, Google Analytics, AI-Powered Shopping ads, and HubSpot Digital Advertising credentials, plus LinkedIn Learning courses in analytics, Excel, and AI. [View certificates](certificates.qmd).
+::: {.resume-sidebar}
+## Tools
+
+- Tableau
+- RStudio
+- SEMrush
+- Mailchimp
+- Canva
+- Hootsuite
+- Google Workspace
+
+## Certifications
+
+- Google Ads Search & Display
+- HubSpot Digital Advertising
+- Lagree Fitness Certified
+- CPR Certified
+
+[View certificates](certificates.qmd)
+
+## Languages
+
+- English
+- Spanish
+:::
+:::
+:::

@@ -1,0 +1,31 @@
+.resume-page { background: #fff; color: #232323; }
+.resume-page #title-block-header { display: none; }
+.resume-page main.content { max-width: 1080px; margin-inline: auto; }
+.resume-sheet { padding: 2rem clamp(.2rem, 2vw, 1.5rem) 3rem; font-family: Arial, sans-serif; font-size: 1rem; line-height: 1.6; }
+.resume-header, .resume-layout { display: grid; grid-template-columns: minmax(0, 3fr) minmax(220px, 1fr); gap: clamp(2rem, 5vw, 4rem); }
+.resume-header { margin-bottom: 2rem; }
+.resume-intro h1 { font-family: Georgia, serif; font-weight: 700; font-size: clamp(2rem, 4vw, 2.7rem); line-height: 1.15; color: #171717; margin: 0 0 .9rem; }
+.resume-contact { padding-top: .25rem; font-size: .95rem; overflow-wrap: anywhere; }
+.resume-contact p { margin: 0 0 .45rem; }
+.resume-sheet a { color: #0764a7; }
+.resume-sheet h2 { font: 700 .95rem/1.4 Arial, sans-serif; color: #0764a7; text-transform: uppercase; letter-spacing: .08em; border: 0; margin: 0 0 1.5rem; padding: 0; }
+.resume-main > h2:not(:first-child), .resume-sidebar > h2:not(:first-child) { margin-top: 2.6rem; }
+.resume-sheet h3 { font: 700 1.15rem/1.35 Georgia, serif; color: #171717; margin: 0 0 .25rem; }
+.resume-job { margin-bottom: 1.8rem; }
+.resume-job p { margin: 0 0 .6rem; }
+.resume-dates { font-size: .875rem; color: #5c5c5c; text-transform: uppercase; letter-spacing: .025em; }
+.resume-sidebar ul { list-style: none; padding: 0; margin: 0 0 1.2rem; }
+.resume-sidebar li { padding-bottom: .65rem; }
+.resume-download { margin-top: .5rem; border-color: #0764a7; color: #0764a7; }
+.resume-download:hover { background-color: #0764a7; color: white; }
+@media(max-width: 760px) {
+ .resume-header, .resume-layout { grid-template-columns: minmax(0, 1fr); gap: 1.7rem; }
+ .resume-sheet { padding-top: 1.2rem; }
+ .resume-sidebar { border-top: 1px solid #ddd; padding-top: 1.7rem; }
+}
+@media print {
+ .resume-page .navbar, .resume-page footer, .resume-download, .resume-page .anchorjs-link { display: none !important; }
+ .resume-sheet { padding: 0; font-size: 10pt; line-height: 1.4; }
+ .resume-header, .resume-layout { grid-template-columns: minmax(0, 3fr) minmax(150px, 1fr); gap: 2rem; }
+ .resume-job { break-inside: avoid; }
+}

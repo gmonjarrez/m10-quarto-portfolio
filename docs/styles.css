@@ -24,3 +24,5 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .contact-strip { border-top: 1px solid #ddd4c8; padding: 1.4rem 0; margin-top: 2.5rem; }
 #quarto-content main > h2 { margin-top: 2.5rem; }
 @media(max-width: 760px) { .home-intro { grid-template-columns: 1fr; gap: .5rem; } .home-intro .profile-photo { max-width: 200px; margin-bottom: 1.5rem; } }
+
+.home-page #title-block-header { display: none; }

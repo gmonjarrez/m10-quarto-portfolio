@@ -4,6 +4,7 @@ pagetitle: "Georgia Monjarrez | Digital Marketing Portfolio"
 description: "Bilingual digital marketing professional in Los Angeles, with experience in content, email marketing, and community engagement."
 title-block-style: none
 toc: false
+body-classes: home-page
 ---
 
 ::: {.home-intro}
@@ -29,6 +30,7 @@ I’m Georgiamerica Monjarrez, and I go by Georgia—a bilingual digital marketi
 ::: {.feature-grid}
 ::: {.feature}
 [Professional experience]{.eyebrow}
+
 ### Community marketing at EXPO Center
 Connecting families with community programs through social content, email, and bilingual communications.
 
@@ -36,6 +38,7 @@ Connecting families with community programs through social content, email, and b
 :::
 ::: {.feature}
 [SEO micro-internship]{.eyebrow}
+
 ### Wellness Ranch Therapy
 Backlink and competitor research translated into practical recommendations for search visibility.
 
@@ -43,6 +46,7 @@ Backlink and competitor research translated into practical recommendations for s
 :::
 ::: {.feature}
 [Ecommerce coursework]{.eyebrow}
+
 ### The Lagree Edit
 A Shopify storefront designed around clear messaging, product discovery, and the customer journey.
 

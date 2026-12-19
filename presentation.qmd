@@ -8,4 +8,4 @@ This presentation examines the customer journey in my Shopify coursework, from f
 
 [Open Revealjs presentation](talks/lagree.qmd){.btn .btn-primary}
 
-The slides use a custom theme, a storefront image, a comparison table, and speaker notes. The project distinguishes completed design work from outcomes that require further measurement.
+[Back to the storefront case study](projects/lagree-storefront.qmd)

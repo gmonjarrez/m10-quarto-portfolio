@@ -12,3 +12,15 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 @media(max-width: 760px) { .feature-grid { grid-template-columns: 1fr; } .hero { padding-top: 1rem; } }
 
 .profile-photo { display: block; width: 100%; max-width: 280px; height: auto; border-radius: 1rem; margin: 1.25rem auto; border: 1px solid #c9d8d0; }
+
+/* Portfolio overview and quieter project navigation */
+.home-intro { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 2.5rem; align-items: center; }
+.home-intro .hero { border-bottom: 0; }
+.home-intro .hero h1 { font-size: clamp(2.2rem, 4vw, 3.3rem); }
+.home-intro .profile-photo { max-width: 240px; margin: 0 auto; }
+.feature { background: transparent; box-shadow: none; border: 1px solid #ddd4c8; border-top: 3px solid #996b38; padding: 1.4rem; }
+.feature h3 { margin-top: .7rem; font-size: 1.3rem; }
+.feature .eyebrow { font-size: .68rem; letter-spacing: .08em; }
+.contact-strip { border-top: 1px solid #ddd4c8; padding: 1.4rem 0; margin-top: 2.5rem; }
+#quarto-content main > h2 { margin-top: 2.5rem; }
+@media(max-width: 760px) { .home-intro { grid-template-columns: 1fr; gap: .5rem; } .home-intro .profile-photo { max-width: 200px; margin-bottom: 1.5rem; } }

@@ -1,0 +1,23 @@
+---
+title: "Coursework & Presentations"
+description: "Supporting presentations, analytics, and Quarto coursework."
+toc: false
+---
+
+## Presentations & measurement
+
+- [The Lagree Edit presentation](presentation.qmd) — a storefront case study with styled Revealjs slides.
+- [Website traffic analytics](traffic.qmd) — GA4 measurement status, installation evidence, and analysis plan.
+- [Kellogg Ranch planning dashboard](dashboard.qmd) — the ongoing CEP research design.
+- [Measurement codebook](codebook.qmd) — field definitions and reporting considerations.
+
+## Website development
+
+- [CSS & SCSS](styling.qmd) — styling a Quarto website.
+- [Quarto listings](listings.qmd) — organizing projects into a portfolio.
+
+## Submission links
+
+- [Website submission](submission.qmd)
+- [Public portfolio](https://gmonjarrez.github.io/m10-quarto-portfolio/)
+- [GitHub repository](https://github.com/gmonjarrez/m10-quarto-portfolio)

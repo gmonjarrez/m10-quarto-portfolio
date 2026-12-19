@@ -126,60 +126,305 @@
     "text": "What I would evaluate next\nI would examine whether visitors can locate suitable products, understand the descriptions, and use the purchase controls on mobile. Observed difficulties would guide revisions to content and navigation.\nView the presentation"
   },
   {
-    "objectID": "projects/cep-usability.html",
-    "href": "projects/cep-usability.html",
-    "title": "Kellogg Ranch: an ongoing digital customer journey project",
+    "objectID": "projects/cloud-analytics.html",
+    "href": "projects/cloud-analytics.html",
+    "title": "BigQuery and Looker Studio",
     "section": "",
-    "text": "My Culminating Experience Project is an ongoing team engagement focused on The Restaurant at Kellogg Ranch at Cal Poly Pomona. The broader project examines how digital marketing and the guest experience can support awareness, reservation activity, and repeat visits while reflecting the restaurant’s educational mission.\nThe team considers newsletter communication, guest satisfaction, Facebook content, website usability, and Instagram engagement. My primary contribution is AO4: website content, navigation, and usability."
+    "text": "My Data Analytics with Google Cloud BigQuery and Looker Studio coursework examined how public temperature observations can be grouped over time and compared across countries. The analytical workflow connects SQL aggregation to line, column, and geographic charts."
   },
   {
-    "objectID": "projects/cep-usability.html#project-context",
-    "href": "projects/cep-usability.html#project-context",
-    "title": "Kellogg Ranch: an ongoing digital customer journey project",
+    "objectID": "projects/cloud-analytics.html#connecting-preparation-to-communication",
+    "href": "projects/cloud-analytics.html#connecting-preparation-to-communication",
+    "title": "BigQuery and Looker Studio",
     "section": "",
-    "text": "My Culminating Experience Project is an ongoing team engagement focused on The Restaurant at Kellogg Ranch at Cal Poly Pomona. The broader project examines how digital marketing and the guest experience can support awareness, reservation activity, and repeat visits while reflecting the restaurant’s educational mission.\nThe team considers newsletter communication, guest satisfaction, Facebook content, website usability, and Instagram engagement. My primary contribution is AO4: website content, navigation, and usability."
+    "text": "My Data Analytics with Google Cloud BigQuery and Looker Studio coursework examined how public temperature observations can be grouped over time and compared across countries. The analytical workflow connects SQL aggregation to line, column, and geographic charts."
   },
   {
-    "objectID": "projects/cep-usability.html#my-contribution",
-    "href": "projects/cep-usability.html#my-contribution",
-    "title": "Kellogg Ranch: an ongoing digital customer journey project",
-    "section": "My contribution",
-    "text": "My contribution\nI focus on the point where someone interested in the restaurant needs practical information to plan a visit. My work connects the restaurant’s digital communication with three specific tasks: finding the relevant menu, identifying operating hours, and reaching the reservation interface.\nI contribute to the research design and measurement plan, defining what successful task completion means and how to capture difficulties consistently. The work includes planning objective task measures alongside participants’ perceptions of the experience, so a successful click does not automatically become evidence that a task felt easy."
+    "objectID": "projects/cloud-analytics.html#skills-demonstrated",
+    "href": "projects/cloud-analytics.html#skills-demonstrated",
+    "title": "BigQuery and Looker Studio",
+    "section": "Skills demonstrated",
+    "text": "Skills demonstrated\nI considered how joins can duplicate records and distort averages, how to compare consistent periods, and how titles and units affect interpretation. These checks also matter in marketing analysis, where the observation unit and denominator determine what a metric means."
   },
   {
-    "objectID": "projects/cep-usability.html#research-and-measurement-plan",
-    "href": "projects/cep-usability.html#research-and-measurement-plan",
-    "title": "Kellogg Ranch: an ongoing digital customer journey project",
-    "section": "Research and measurement plan",
-    "text": "Research and measurement plan\n\n\n\n\n\n\n\n\nQuestion\nPlanned measure\nHow it supports a decision\n\n\n\n\nCan prospective guests find the information without help?\nUnassisted completion count and rate by task\nIdentify where the journey breaks down\n\n\nHow much effort does successful navigation require?\nMedian successful completion time and its spread\nIdentify slow or indirect routes\n\n\nHow easy does the experience feel?\nDistribution of five-point ease ratings\nExplain friction that success alone may miss\n\n\nWhich issues recur?\nObserved barriers and participant comments\nConnect recommendations to specific labels, content, or navigation choices\n\n\n\nThe proposed completion benchmark is 80% for each task. It is a project target. Planned reporting includes task denominators, missing values, and uncertainty around completion rates. Device type and prior familiarity provide context for descriptive comparisons."
+    "objectID": "projects/cloud-analytics.html#coursework-evidence",
+    "href": "projects/cloud-analytics.html#coursework-evidence",
+    "title": "BigQuery and Looker Studio",
+    "section": "Coursework evidence",
+    "text": "Coursework evidence\nRead the completed coursework report\nView the Quarto source"
   },
   {
-    "objectID": "projects/cep-usability.html#ongoing-development",
-    "href": "projects/cep-usability.html#ongoing-development",
-    "title": "Kellogg Ranch: an ongoing digital customer journey project",
-    "section": "Ongoing development",
-    "text": "Ongoing development\nThe project continues as the team refines its research, evaluates data access, and develops recommendations. The available report describes a plan for de-identified task observations and post-task ratings. Direct RKR GA4 access remains a separate data-access question, and secondary dashboard context cannot substitute for observed usability tasks.\nThe dashboard in this portfolio currently summarizes the research design. It does not present participant-performance estimates. As appropriate data become available, the next stage is to analyze task outcomes, identify recurring barriers, and prioritize changes for evaluation."
-  },
-  {
-    "objectID": "projects/cep-usability.html#marketing-relevance",
-    "href": "projects/cep-usability.html#marketing-relevance",
-    "title": "Kellogg Ranch: an ongoing digital customer journey project",
-    "section": "Marketing relevance",
-    "text": "Marketing relevance\nA promotional message can generate interest, but the website still needs to help a guest find the details required to act. This project is developing my ability to connect customer research with practical content and navigation decisions, document the reasoning behind recommendations, and collaborate within a broader marketing strategy.\nThe reservation task ends at the interface for beginning a booking. Completed reservations and business impact require their own evidence.\nExplore the CEP planning dashboard"
-  },
-  {
-    "objectID": "listings.html",
-    "href": "listings.html",
-    "title": "Find a project",
+    "objectID": "projects/analytics-mart.html",
+    "href": "projects/analytics-mart.html",
+    "title": "Kellogg Ranch: a GA4 analytics mart",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\nSQL\n\nMeasurement design\n\n\n\nA session-level SQL design for menu engagement and reservation-link activity.\n\n\n\n\n\n\n\n\n\n\n\nBigQuery\n\nVisualization\n\n\n\nCoursework on query design and communicating trends through visualizations.\n\n\n\n\n\n\n\n\n\n\n\nEcommerce\n\nDigital marketing\n\n\n\nA Shopify coursework project connecting storefront design to product discovery.\n\n\n\n\n\n\n\n\n\n\n\nSEO\n\nProfessional experience\n\n\n\nUsing backlink and competitor research to develop recommendations for search visibility.\n\n\n\n\n\n\n\n\n\n\n\nCEP\n\nCustomer research\n\n\n\nAn ongoing team project connecting restaurant marketing with website content, navigation, and usability.\n\n\n\nDec 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nQuarto\n\nCommunication\n\n\n\nA reproducible website with a dashboard, custom theme, and automatic listings.\n\n\n\nOct 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nSQL\n\nAnalytics\n\n\n\nSQL and BigQuery coursework focused on preparing useful evidence.\n\n\n\nOct 21, 2026\n\n\n\n\n\n\nNo matching items"
+    "text": "How can restaurant website activity become a consistent set of metrics for evaluating menu exploration and reservation-link use?"
   },
   {
-    "objectID": "listings.html#quarto-listings-in-this-portfolio",
-    "href": "listings.html#quarto-listings-in-this-portfolio",
-    "title": "Find a project",
-    "section": "Quarto listings in this portfolio",
-    "text": "Quarto listings in this portfolio\nA Quarto listing automatically organizes documents into a collection of cards, a table, or a list. This page uses a grid to bring together my CEP, analytics, and communication projects.\nEach card draws its title, description, date, and categories from the project document’s metadata. Search, category filters, and sorting help readers find relevant work. When project documents are added or updated, the collection reflects those changes after the website is rendered.\nThe listing is connected to the projects/ folder:\nlisting:\n  contents: projects\n  type: grid\n  categories: true\n  filter-ui: true\n  sort-ui: true\nThis approach keeps the portfolio organized without manually maintaining every project link.\nReference: Quarto document listings"
+    "objectID": "projects/analytics-mart.html#the-business-question",
+    "href": "projects/analytics-mart.html#the-business-question",
+    "title": "Kellogg Ranch: a GA4 analytics mart",
+    "section": "",
+    "text": "How can restaurant website activity become a consistent set of metrics for evaluating menu exploration and reservation-link use?"
+  },
+  {
+    "objectID": "projects/analytics-mart.html#analytical-approach",
+    "href": "projects/analytics-mart.html#analytical-approach",
+    "title": "Kellogg Ranch: a GA4 analytics mart",
+    "section": "Analytical approach",
+    "text": "Analytical approach\nMy Milestone 5 coursework defines one row per identifiable GA4 session with an RKR event during the selected export window. The design separates repeat reservation clicks from the share of sessions with a reservation click. It also retains acquisition details for newsletter and social traffic comparisons."
+  },
+  {
+    "objectID": "projects/analytics-mart.html#why-the-distinction-matters",
+    "href": "projects/analytics-mart.html#why-the-distinction-matters",
+    "title": "Kellogg Ranch: a GA4 analytics mart",
+    "section": "Why the distinction matters",
+    "text": "Why the distinction matters\nClicks per session can exceed 100% because a session can include repeat clicks. A session-based click rate counts each session once. These measures answer different questions and need clear labels in a dashboard. A reservation-link click also measures a different action from a completed OpenTable booking."
+  },
+  {
+    "objectID": "projects/analytics-mart.html#scope",
+    "href": "projects/analytics-mart.html#scope",
+    "title": "Kellogg Ranch: a GA4 analytics mart",
+    "section": "Scope",
+    "text": "Scope\nThe SQL design uses dataset placeholders. The available coursework states that direct RKR export access was unavailable and that validation had not run against RKR data. This project demonstrates measurement and query design, with deployment and observed results still dependent on data access.\nRelated SQL coursework"
+  },
+  {
+    "objectID": "styling.html",
+    "href": "styling.html",
+    "title": "CSS & SCSS",
+    "section": "",
+    "text": "CSS controls the appearance of a webpage, including its colors, typography, spacing, and layout. SCSS extends CSS with variables and nesting; Quarto compiles it into CSS when the site is rendered.\nThis portfolio uses a deep green palette, warm accents, and a neutral background. Shared styles keep the home page, project summaries, and dashboard visually connected."
+  },
+  {
+    "objectID": "styling.html#styling-this-portfolio",
+    "href": "styling.html#styling-this-portfolio",
+    "title": "CSS & SCSS",
+    "section": "",
+    "text": "CSS controls the appearance of a webpage, including its colors, typography, spacing, and layout. SCSS extends CSS with variables and nesting; Quarto compiles it into CSS when the site is rendered.\nThis portfolio uses a deep green palette, warm accents, and a neutral background. Shared styles keep the home page, project summaries, and dashboard visually connected."
+  },
+  {
+    "objectID": "styling.html#a-shared-theme",
+    "href": "styling.html#a-shared-theme",
+    "title": "CSS & SCSS",
+    "section": "A shared theme",
+    "text": "A shared theme\nThe website configuration connects the built-in theme to my custom files:\nformat:\n  html:\n    theme: [cosmo, theme.scss]\n    css: styles.css\nIn theme.scss, variables such as $primary define consistent colors. The scss:defaults section sets theme variables, and scss:rules contains custom component styles. In styles.css, class selectors control elements such as the profile photo and project panels.\n\nConsistent design: This panel uses a reusable SCSS class for its accent border, background, and spacing."
+  },
+  {
+    "objectID": "styling.html#responsive-layout",
+    "href": "styling.html#responsive-layout",
+    "title": "CSS & SCSS",
+    "section": "Responsive layout",
+    "text": "Responsive layout\nThe home page’s skill panels appear in three columns on larger screens and stack on smaller screens:\n.feature-grid {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 1rem;\n}\n@media (max-width: 760px) {\n  .feature-grid { grid-template-columns: 1fr; }\n}\nReadable spacing, visible keyboard focus, and descriptive image text support an accessible experience. Reusable classes keep design changes consistent across pages.\nReference: Quarto HTML theming"
+  },
+  {
+    "objectID": "codebook.html",
+    "href": "codebook.html",
+    "title": "Measurement Codebook",
+    "section": "",
+    "text": "The current version includes a small Realtime installation-check snapshot. Broader audience analysis still requires a defined collection period. The fields below define the intended analysis inputs rather than asserting that every field is already available.\n\n\n\n\n\n\n\n\nField\nUnit or type\nDefinition\n\n\n\n\nreporting_start / reporting_end\nDate\nInclusive reporting window shown in the export\n\n\npage_path\nText\nPortfolio path, with query strings handled consistently\n\n\nsource / medium\nText\nAcquisition labels with session or user scope stated\n\n\ndevice_category\nCategory\nDevice grouping supplied by GA4\n\n\nusers\nCount\nUser metric exactly as labeled in the export\n\n\nsessions\nCount\nSessions within the specified scope and period\n\n\nviews\nCount\nRecorded page or screen views, according to the export\n\n\nengaged_sessions\nCount\nSessions meeting the property’s engagement definition\n\n\nengagement_rate\nProportion\nEngaged sessions divided by sessions, where compatible\n\n\nevent_name / event_count\nText / count\nVerified event and its recorded occurrences\n\n\n\nMissing values remain missing. A zero requires a valid observed zero. Rates with a zero denominator remain undefined. User metrics are not summed across pages as if people were mutually exclusive."
+  },
+  {
+    "objectID": "codebook.html#portfolio-traffic",
+    "href": "codebook.html#portfolio-traffic",
+    "title": "Measurement Codebook",
+    "section": "",
+    "text": "The current version includes a small Realtime installation-check snapshot. Broader audience analysis still requires a defined collection period. The fields below define the intended analysis inputs rather than asserting that every field is already available.\n\n\n\n\n\n\n\n\nField\nUnit or type\nDefinition\n\n\n\n\nreporting_start / reporting_end\nDate\nInclusive reporting window shown in the export\n\n\npage_path\nText\nPortfolio path, with query strings handled consistently\n\n\nsource / medium\nText\nAcquisition labels with session or user scope stated\n\n\ndevice_category\nCategory\nDevice grouping supplied by GA4\n\n\nusers\nCount\nUser metric exactly as labeled in the export\n\n\nsessions\nCount\nSessions within the specified scope and period\n\n\nviews\nCount\nRecorded page or screen views, according to the export\n\n\nengaged_sessions\nCount\nSessions meeting the property’s engagement definition\n\n\nengagement_rate\nProportion\nEngaged sessions divided by sessions, where compatible\n\n\nevent_name / event_count\nText / count\nVerified event and its recorded occurrences\n\n\n\nMissing values remain missing. A zero requires a valid observed zero. Rates with a zero denominator remain undefined. User metrics are not summed across pages as if people were mutually exclusive."
+  },
+  {
+    "objectID": "codebook.html#existing-cep-planning-inputs",
+    "href": "codebook.html#existing-cep-planning-inputs",
+    "title": "Measurement Codebook",
+    "section": "Existing CEP planning inputs",
+    "text": "Existing CEP planning inputs\ncep-objectives.csv documents five planned objectives. usability-tasks.csv documents three planned tasks and an 80% proposed benchmark. The observation template is header-only. These files describe research design and contain no collected task-performance results."
+  },
+  {
+    "objectID": "codebook.html#project-evidence",
+    "href": "codebook.html#project-evidence",
+    "title": "Measurement Codebook",
+    "section": "Project evidence",
+    "text": "Project evidence\nThe Lagree screenshots document completed coursework design. Resume experience summaries come from the resume available for this portfolio build. The GA4 mart project documents SQL design with pending data access. Those sources support different claims and do not substitute for portfolio traffic observations."
+  },
+  {
+    "objectID": "codebook.html#installation-check-snapshot",
+    "href": "codebook.html#installation-check-snapshot",
+    "title": "Measurement Codebook",
+    "section": "Installation-check snapshot",
+    "text": "Installation-check snapshot\nga4-installation-check.csv transcribes the event counts visible in the dedicated portfolio property Realtime report on December 10, 2026. Its window is the preceding 30 minutes at observation. It records observed_date, window, event_name, and event_count. Counts are a point-in-time collection check and may include preview activity or self-visits. They do not describe a complete day or a representative audience sample."
+  },
+  {
+    "objectID": "presentation.html",
+    "href": "presentation.html",
+    "title": "A Clearer Path to Product Discovery",
+    "section": "",
+    "text": "This presentation examines the customer journey in my Shopify coursework, from first impression to product evaluation. It brings the storefront evidence together with a measurement plan for assessing the experience.\nOpen Revealjs presentation\nBack to the storefront case study"
+  },
+  {
+    "objectID": "coursework.html",
+    "href": "coursework.html",
+    "title": "Coursework & Presentations",
+    "section": "",
+    "text": "The Lagree Edit presentation — a storefront case study with styled Revealjs slides.\nWebsite traffic analytics — GA4 measurement status, installation evidence, and analysis plan.\nKellogg Ranch planning dashboard — the ongoing CEP research design.\nMeasurement codebook — field definitions and reporting considerations."
+  },
+  {
+    "objectID": "coursework.html#presentations-measurement",
+    "href": "coursework.html#presentations-measurement",
+    "title": "Coursework & Presentations",
+    "section": "",
+    "text": "The Lagree Edit presentation — a storefront case study with styled Revealjs slides.\nWebsite traffic analytics — GA4 measurement status, installation evidence, and analysis plan.\nKellogg Ranch planning dashboard — the ongoing CEP research design.\nMeasurement codebook — field definitions and reporting considerations."
+  },
+  {
+    "objectID": "coursework.html#website-development",
+    "href": "coursework.html#website-development",
+    "title": "Coursework & Presentations",
+    "section": "Website development",
+    "text": "Website development\n\nCSS & SCSS — styling a Quarto website.\nQuarto listings — organizing projects into a portfolio."
+  },
+  {
+    "objectID": "coursework.html#submission-links",
+    "href": "coursework.html#submission-links",
+    "title": "Coursework & Presentations",
+    "section": "Submission links",
+    "text": "Submission links\n\nWebsite submission\nPublic portfolio\nGitHub repository"
+  },
+  {
+    "objectID": "certificates.html",
+    "href": "certificates.html",
+    "title": "Certificates",
+    "section": "",
+    "text": "My coursework has included professional certifications and courses from Google, HubSpot Academy, and LinkedIn Learning. The documents below show the credential or course title and its completion details."
+  },
+  {
+    "objectID": "certificates.html#google",
+    "href": "certificates.html#google",
+    "title": "Certificates",
+    "section": "Google",
+    "text": "Google\n\n\n\nCredential\nIssued\nExpires\nCertificate\n\n\n\n\nGoogle Ads Search Certification\nMay 5, 2026\nMay 5, 2027\nView certificate\n\n\nGoogle Analytics Certification (2026)\nSeptember 12, 2026\nSeptember 12, 2027\nView certificate\n\n\nAI-Powered Shopping ads Certification\nJuly 28, 2026\nJuly 28, 2027\nView certificate\n\n\n\nThese credentials complement my work in search marketing, ecommerce, and website measurement."
+  },
+  {
+    "objectID": "certificates.html#hubspot-academy",
+    "href": "certificates.html#hubspot-academy",
+    "title": "Certificates",
+    "section": "HubSpot Academy",
+    "text": "HubSpot Academy\n\nDigital Advertising\nValid December 7, 2026–January 5, 2029\nProfessional certification in digital advertising, supporting my understanding of advertising content and campaign practices.\nView HubSpot certificate"
+  },
+  {
+    "objectID": "certificates.html#linkedin-learning",
+    "href": "certificates.html#linkedin-learning",
+    "title": "Certificates",
+    "section": "LinkedIn Learning",
+    "text": "LinkedIn Learning\nThe following documents are course-completion certificates.\n\n\n\nCourse\nCompletion date shown on certificate\nAreas of learning\nCertificate\n\n\n\n\nExcel PivotTables: Mastering PivotTables and PivotCharts\nSeptember 11, 2026\nSummarizing and exploring data with PivotTables and PivotCharts\nView certificate\n\n\nData Analytics with Google Cloud BigQuery and Looker Studio\nNovember 25, 2026\nSQL-based analysis and communicating data through reports\nView certificate\n\n\nEveryday AI Concepts\nSeptember 29, 2026\nAI literacy and responsible use of AI\nView certificate"
+  },
+  {
+    "objectID": "certificates.html#applying-the-learning",
+    "href": "certificates.html#applying-the-learning",
+    "title": "Certificates",
+    "section": "Applying the learning",
+    "text": "Applying the learning\nThese courses and credentials support the work shown in my digital marketing projects and marketing analytics projects. Together, they reflect continued development in campaign strategy, measurement, and communication."
+  },
+  {
+    "objectID": "analytics.html",
+    "href": "analytics.html",
+    "title": "Marketing Analytics",
+    "section": "",
+    "text": "These projects show how I organize business questions, define metrics, and use analytical tools. Website traffic analytics and the Kellogg Ranch research dashboard provide additional measurement context.\n\n\n\n\n\n\n\n\n\n\n\nBigQuery and Looker Studio\n\n\n\nBigQuery\n\nVisualization\n\n\n\nCoursework on query design and communicating trends through visualizations.\n\n\n\n\n\n\n\n\n\nKellogg Ranch: a GA4 analytics mart\n\n\n\nSQL\n\nMeasurement design\n\n\n\nA session-level SQL design for menu engagement and reservation-link activity.\n\n\n\n\n\n\n\n\n\nTurn customer questions into database queries\n\n\n\nSQL\n\nAnalytics\n\n\n\nSQL and BigQuery coursework focused on preparing useful evidence.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html#featured-work",
+    "href": "index.html#featured-work",
+    "title": "Home",
+    "section": "Featured work",
+    "text": "Featured work\n\n\nProfessional experience ### Community marketing at EXPO Center Connecting families with community programs through social content, email, and bilingual communications.\nExplore my work →\n\n\nSEO micro-internship ### Wellness Ranch Therapy Backlink and competitor research translated into practical recommendations for search visibility.\nView the SEO project →\n\n\nEcommerce coursework ### The Lagree Edit A Shopify storefront designed around clear messaging, product discovery, and the customer journey.\nView the storefront project →"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Home",
+    "section": "About me",
+    "text": "About me\nI’m a Los Angeles-based marketing professional with more than three years of experience connecting organizations with their audiences. In my marketing and communications work at the City of Los Angeles EXPO Center, I develop email campaigns, social content, promotional materials, and website updates. Working alongside community and youth programs has shaped my approach: make information useful, welcoming, and easy to act on. I communicate in English and Spanish and enjoy combining creative ideas with thoughtful organization.\nOutside of marketing, I teach Lagree at Motivate Lagree Fitness Studios. Leading classes has strengthened my confidence, adaptability, and ability to build relationships through clear communication. I’m also pursuing my MS in Digital Marketing at Cal Poly Pomona, with graduation expected at the end of summer 2027. Through SEO work and my ongoing Kellogg Ranch customer experience project, I’m developing the research and measurement skills that help turn audience understanding into better marketing decisions.\nMore about my experience"
+  },
+  {
+    "objectID": "index.html#lets-connect",
+    "href": "index.html#lets-connect",
+    "title": "Home",
+    "section": "Let’s connect",
+    "text": "Let’s connect\nInterested in content, email marketing, or community-focused digital marketing? I’d welcome the opportunity to discuss how I can contribute to your team.\nGet in touch"
+  },
+  {
+    "objectID": "digital-marketing.html",
+    "href": "digital-marketing.html",
+    "title": "Marketing Projects",
+    "section": "",
+    "text": "Selected work in community communications, search visibility, ecommerce, and customer experience. Each project highlights my role, approach, and contribution.\n\n\n\n\n\n\n\n\n\n\n\nEXPO Center: community marketing & communications\n\n\n\nProfessional experience\n\nContent\n\nEmail marketing\n\n\n\nSocial content, email, and bilingual communications supporting community programs in Los Angeles.\n\n\n\n\n\n\n\n\n\nKellogg Ranch: an ongoing digital customer journey project\n\n\n\nCEP\n\nCustomer research\n\n\n\nAn ongoing team project connecting restaurant marketing with website content, navigation, and usability.\n\n\n\n\n\n\n\n\n\nThe Lagree Edit: ecommerce customer experience\n\n\n\nEcommerce\n\nDigital marketing\n\n\n\nA Shopify coursework project connecting storefront design to product discovery.\n\n\n\n\n\n\n\n\n\nWellness Ranch Therapy: off-page SEO\n\n\n\nSEO\n\nProfessional experience\n\n\n\nUsing backlink and competitor research to develop recommendations for search visibility.\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Bilingual marketing professional with 3+ years of experience in digital communication, social media, email marketing, content strategy and campaign coordination. Currently pursuing an MS in Digital Marketing, with additional experience in SEO and marketing analytics.\nDownload resume (PDF)\n\n\nLos Angeles, CA\n(323) 736-6609\ngmonjarrez0820@gmail.com\nPortfolio website\n\n\n\n\n\n\n\n\nMarketing & Communications\nAugust 2023–present\nManage social media content and campaigns, contributing to Instagram audience growth of approximately 62.5%, from 2,400 to 3,900+ followers.\nDevelop email campaigns, newsletters, promotional graphics and social media content to promote community programs and public events.\nUpdate website content, capture photo and video assets, and coordinate marketing materials with internal teams.\nCreate bilingual communications and maintain content calendars and digital asset libraries.\n\n\n\nSEO & Digital Marketing Micro-Intern\nSpring 2026\nConducted an off-page SEO audit using SEMrush to assess backlink quality, referring domains and competitor visibility.\nPresented actionable link-building and search visibility recommendations in a client-focused report and presentation.\n\n\n\nLagree Fitness Instructor\nSeptember 2025–present\nRepresent the studio brand, lead group fitness classes and foster client engagement, relationships and retention.\n\n\n\nMarketing Project Assistant\nJune 2022–September 2022\nSupported social media planning, campaign coordination, content development and competitor research.\n\n\n\nSocial Media Marketing Intern\nJune 2020–August 2020\nScheduled social media content, monitored campaign analytics and collaborated with developers on SEO and website visibility.\n\n\n\n\n\n\nMaster of Science in Digital Marketing\nJanuary 2026–Summer 2027 (expected)\n\n\n\nBachelor of Science in Business Administration, Marketing\nAugust 2018–May 2023\n\n\n\n\n\n\n\nTableau\nRStudio\nSEMrush\nMailchimp\nCanva\nHootsuite\nGoogle Workspace\n\n\n\n\n\nGoogle Ads Search & Display\nHubSpot Digital Advertising\nLagree Fitness Certified\nCPR Certified\n\nView certificates\n\n\n\n\nEnglish\nSpanish"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Resume",
+    "section": "",
+    "text": "Marketing & Communications\nAugust 2023–present\nManage social media content and campaigns, contributing to Instagram audience growth of approximately 62.5%, from 2,400 to 3,900+ followers.\nDevelop email campaigns, newsletters, promotional graphics and social media content to promote community programs and public events.\nUpdate website content, capture photo and video assets, and coordinate marketing materials with internal teams.\nCreate bilingual communications and maintain content calendars and digital asset libraries.\n\n\n\nSEO & Digital Marketing Micro-Intern\nSpring 2026\nConducted an off-page SEO audit using SEMrush to assess backlink quality, referring domains and competitor visibility.\nPresented actionable link-building and search visibility recommendations in a client-focused report and presentation.\n\n\n\nLagree Fitness Instructor\nSeptember 2025–present\nRepresent the studio brand, lead group fitness classes and foster client engagement, relationships and retention.\n\n\n\nMarketing Project Assistant\nJune 2022–September 2022\nSupported social media planning, campaign coordination, content development and competitor research.\n\n\n\nSocial Media Marketing Intern\nJune 2020–August 2020\nScheduled social media content, monitored campaign analytics and collaborated with developers on SEO and website visibility."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Resume",
+    "section": "",
+    "text": "Master of Science in Digital Marketing\nJanuary 2026–Summer 2027 (expected)\n\n\n\nBachelor of Science in Business Administration, Marketing\nAugust 2018–May 2023"
+  },
+  {
+    "objectID": "resume.html#tools",
+    "href": "resume.html#tools",
+    "title": "Resume",
+    "section": "",
+    "text": "Tableau\nRStudio\nSEMrush\nMailchimp\nCanva\nHootsuite\nGoogle Workspace"
+  },
+  {
+    "objectID": "resume.html#certifications",
+    "href": "resume.html#certifications",
+    "title": "Resume",
+    "section": "",
+    "text": "Google Ads Search & Display\nHubSpot Digital Advertising\nLagree Fitness Certified\nCPR Certified\n\nView certificates"
+  },
+  {
+    "objectID": "resume.html#languages",
+    "href": "resume.html#languages",
+    "title": "Resume",
+    "section": "",
+    "text": "English\nSpanish"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Let’s Connect",
+    "section": "",
+    "text": "I’m interested in digital marketing opportunities that bring together creative content, email marketing, and audience engagement.\nBased in Los Angeles, California, I bring bilingual communication in English and Spanish, community-focused marketing experience, and a growing foundation in SEO and analytics.\nEmail Georgia Download resume\ngmonjarrez0820@gmail.com"
+  },
+  {
+    "objectID": "submission.html",
+    "href": "submission.html",
+    "title": "M10 — Sharing Outputs with the Audience",
+    "section": "",
+    "text": "Published portfolio: View the published website.\nGitHub repository: View the source repository."
+  },
+  {
+    "objectID": "submission.html#assignment-links",
+    "href": "submission.html#assignment-links",
+    "title": "M10 — Sharing Outputs with the Audience",
+    "section": "",
+    "text": "Published portfolio: View the published website.\nGitHub repository: View the source repository."
+  },
+  {
+    "objectID": "submission.html#portfolio-contents",
+    "href": "submission.html#portfolio-contents",
+    "title": "M10 — Sharing Outputs with the Audience",
+    "section": "Portfolio contents",
+    "text": "Portfolio contents\nThe website contains a home page, a Quarto CEP dashboard, a CSS/SCSS explanation with applied examples, and a working Quarto project listing. QMD source, configuration, styles, and planning data are included in the repository.\nThe CEP dashboard summarizes the Kellogg Ranch research plan and my website-usability objective. It distinguishes planning targets from observed results; no participant data or performance results were supplied."
   },
   {
     "objectID": "traffic.html",
@@ -224,263 +469,95 @@
     "text": "Interpretation\nThe analysis will identify the date range, property, metric definitions, and any tracking gaps. Self-generated test visits and low traffic can affect comparisons. Visits and clicks alone do not establish hiring interest. The measurement codebook defines the planned fields."
   },
   {
-    "objectID": "certificates.html",
-    "href": "certificates.html",
-    "title": "Certificates",
+    "objectID": "listings.html",
+    "href": "listings.html",
+    "title": "Find a project",
     "section": "",
-    "text": "My coursework has included professional certifications and courses from Google, HubSpot Academy, and LinkedIn Learning. The documents below show the credential or course title and its completion details."
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\nSQL\n\nMeasurement design\n\n\n\nA session-level SQL design for menu engagement and reservation-link activity.\n\n\n\n\n\n\n\n\n\n\n\nBigQuery\n\nVisualization\n\n\n\nCoursework on query design and communicating trends through visualizations.\n\n\n\n\n\n\n\n\n\n\n\nProfessional experience\n\nContent\n\nEmail marketing\n\n\n\nSocial content, email, and bilingual communications supporting community programs in Los Angeles.\n\n\n\n\n\n\n\n\n\n\n\nEcommerce\n\nDigital marketing\n\n\n\nA Shopify coursework project connecting storefront design to product discovery.\n\n\n\n\n\n\n\n\n\n\n\nSEO\n\nProfessional experience\n\n\n\nUsing backlink and competitor research to develop recommendations for search visibility.\n\n\n\n\n\n\n\n\n\n\n\nCEP\n\nCustomer research\n\n\n\nAn ongoing team project connecting restaurant marketing with website content, navigation, and usability.\n\n\n\nDec 10, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nQuarto\n\nCommunication\n\n\n\nA reproducible website with a dashboard, custom theme, and automatic listings.\n\n\n\nOct 24, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nSQL\n\nAnalytics\n\n\n\nSQL and BigQuery coursework focused on preparing useful evidence.\n\n\n\nOct 21, 2026\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "certificates.html#google",
-    "href": "certificates.html#google",
-    "title": "Certificates",
-    "section": "Google",
-    "text": "Google\n\n\n\nCredential\nIssued\nExpires\nCertificate\n\n\n\n\nGoogle Ads Search Certification\nMay 5, 2026\nMay 5, 2027\nView certificate\n\n\nGoogle Analytics Certification (2026)\nSeptember 12, 2026\nSeptember 12, 2027\nView certificate\n\n\nAI-Powered Shopping ads Certification\nJuly 28, 2026\nJuly 28, 2027\nView certificate\n\n\n\nThese credentials complement my work in search marketing, ecommerce, and website measurement."
+    "objectID": "listings.html#quarto-listings-in-this-portfolio",
+    "href": "listings.html#quarto-listings-in-this-portfolio",
+    "title": "Find a project",
+    "section": "Quarto listings in this portfolio",
+    "text": "Quarto listings in this portfolio\nA Quarto listing automatically organizes documents into a collection of cards, a table, or a list. This page uses a grid to bring together my CEP, analytics, and communication projects.\nEach card draws its title, description, date, and categories from the project document’s metadata. Search, category filters, and sorting help readers find relevant work. When project documents are added or updated, the collection reflects those changes after the website is rendered.\nThe listing is connected to the projects/ folder:\nlisting:\n  contents: projects\n  type: grid\n  categories: true\n  filter-ui: true\n  sort-ui: true\nThis approach keeps the portfolio organized without manually maintaining every project link.\nReference: Quarto document listings"
   },
   {
-    "objectID": "certificates.html#hubspot-academy",
-    "href": "certificates.html#hubspot-academy",
-    "title": "Certificates",
-    "section": "HubSpot Academy",
-    "text": "HubSpot Academy\n\nDigital Advertising\nValid December 7, 2026–January 5, 2029\nProfessional certification in digital advertising, supporting my understanding of advertising content and campaign practices.\nView HubSpot certificate"
-  },
-  {
-    "objectID": "certificates.html#linkedin-learning",
-    "href": "certificates.html#linkedin-learning",
-    "title": "Certificates",
-    "section": "LinkedIn Learning",
-    "text": "LinkedIn Learning\nThe following documents are course-completion certificates.\n\n\n\nCourse\nCompletion date shown on certificate\nAreas of learning\nCertificate\n\n\n\n\nExcel PivotTables: Mastering PivotTables and PivotCharts\nSeptember 11, 2026\nSummarizing and exploring data with PivotTables and PivotCharts\nView certificate\n\n\nData Analytics with Google Cloud BigQuery and Looker Studio\nNovember 25, 2026\nSQL-based analysis and communicating data through reports\nView certificate\n\n\nEveryday AI Concepts\nSeptember 29, 2026\nAI literacy and responsible use of AI\nView certificate"
-  },
-  {
-    "objectID": "certificates.html#applying-the-learning",
-    "href": "certificates.html#applying-the-learning",
-    "title": "Certificates",
-    "section": "Applying the learning",
-    "text": "Applying the learning\nThese courses and credentials support the work shown in my digital marketing projects and marketing analytics projects. Together, they reflect continued development in campaign strategy, measurement, and communication."
-  },
-  {
-    "objectID": "analytics.html",
-    "href": "analytics.html",
-    "title": "Marketing Analytics",
+    "objectID": "projects/cep-usability.html",
+    "href": "projects/cep-usability.html",
+    "title": "Kellogg Ranch: an ongoing digital customer journey project",
     "section": "",
-    "text": "These projects show how I organize business questions, define metrics, and use analytical tools. Website traffic analytics and the Kellogg Ranch research dashboard provide additional measurement context.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\nBigQuery and Looker Studio\n\n\n\nBigQuery\n\nVisualization\n\n\n\nCoursework on query design and communicating trends through visualizations.\n\n\n\n\n\n\n\n\n\nKellogg Ranch: a GA4 analytics mart\n\n\n\nSQL\n\nMeasurement design\n\n\n\nA session-level SQL design for menu engagement and reservation-link activity.\n\n\n\n\n\n\n\n\n\nTurn customer questions into database queries\n\n\n\nSQL\n\nAnalytics\n\n\n\nSQL and BigQuery coursework focused on preparing useful evidence.\n\n\n\n\n\nNo matching items"
+    "text": "Status: In progress · Team Culminating Experience Project"
   },
   {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Home",
-    "section": "About me",
-    "text": "About me\nI’m a Los Angeles-based marketing professional with more than three years of experience in digital communication, social media, email marketing, and campaign coordination. I enjoy work that brings people and information together: helping someone discover a program, understand a service, or feel more connected to a community. Being bilingual in English and Spanish also shapes how I think about clear, welcoming communication and the different audiences a message needs to reach.\nIn my marketing and communications work for the City of Los Angeles Department of Recreation and Parks at the EXPO Center, I combine digital marketing with hands-on community support. I develop email campaigns, newsletters, promotional graphics, and social content, contribute to website building and updates, and capture photo and video assets. My work also includes supporting childcare and youth programming and curating informational wall displays. Moving between digital channels and in-person spaces has taught me to think about the entire experience a family or visitor has with an organization.\nI create bilingual communications and help keep content calendars, marketing materials, and digital assets organized across teams. My social media work has contributed to Instagram audience growth from 2,400 to more than 3,900 followers. I also support community-facing activities involving neighboring partners, including USC, BMO Stadium, LAFC, Angel City FC, and the Natural History Museum. These experiences have strengthened my attention to detail, collaboration, and ability to adapt communication to different settings.\nOutside of the EXPO Center, I teach Lagree at Motivate Lagree Fitness Studios. Leading a class requires clear cues, confidence, and the ability to respond to people with different experience levels. It has helped me become a more attentive communicator and build relationships through consistency and encouragement. Those skills carry into my marketing work: listening to an audience, understanding what people need, and creating an experience that makes them want to stay engaged.\nI’m continuing to develop the analytical side of my work through my MS in Digital Marketing at Cal Poly Pomona. My SEO micro-internship with Wellness Ranch Therapy gave me experience with SEMrush, backlink analysis, and client-facing recommendations. My ongoing Kellogg Ranch Culminating Experience Project connects customer research with website content and usability. Together, these experiences are helping me connect creative ideas with thoughtful research and practical marketing decisions."
+    "objectID": "projects/cep-usability.html#project-context",
+    "href": "projects/cep-usability.html#project-context",
+    "title": "Kellogg Ranch: an ongoing digital customer journey project",
+    "section": "Project context",
+    "text": "Project context\nMy Culminating Experience Project is an ongoing team engagement focused on The Restaurant at Kellogg Ranch at Cal Poly Pomona. The broader project examines how digital marketing and the guest experience can support awareness, reservation activity, and repeat visits while reflecting the restaurant’s educational mission.\nThe team considers newsletter communication, guest satisfaction, Facebook content, website usability, and Instagram engagement. My primary contribution is AO4: website content, navigation, and usability."
   },
   {
-    "objectID": "index.html#career-direction",
-    "href": "index.html#career-direction",
-    "title": "Home",
-    "section": "Career direction",
-    "text": "Career direction\nI am pursuing digital marketing opportunities where I can develop relevant content, strengthen audience engagement, and use evidence to improve the customer journey. My portfolio is designed for marketing managers and recruiters evaluating my communication, ecommerce, and analytical skills."
+    "objectID": "projects/cep-usability.html#my-contribution",
+    "href": "projects/cep-usability.html#my-contribution",
+    "title": "Kellogg Ranch: an ongoing digital customer journey project",
+    "section": "My contribution",
+    "text": "My contribution\nI focus on the point where someone interested in the restaurant needs practical information to plan a visit. My work connects the restaurant’s digital communication with three specific tasks: finding the relevant menu, identifying operating hours, and reaching the reservation interface.\nI contribute to the research design and measurement plan, defining what successful task completion means and how to capture difficulties consistently. The work includes planning objective task measures alongside participants’ perceptions of the experience, so a successful click does not automatically become evidence that a task felt easy."
   },
   {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Home",
-    "section": "Education",
-    "text": "Education\nMaster of Science in Digital Marketing, in progress\nCalifornia State Polytechnic University, Pomona · Expected end of summer 2027\nBachelor of Science in Business Administration, Marketing\nCalifornia State University, Los Angeles · May 2023"
+    "objectID": "projects/cep-usability.html#research-and-measurement-plan",
+    "href": "projects/cep-usability.html#research-and-measurement-plan",
+    "title": "Kellogg Ranch: an ongoing digital customer journey project",
+    "section": "Research and measurement plan",
+    "text": "Research and measurement plan\n\n\n\n\n\n\n\n\nQuestion\nPlanned measure\nHow it supports a decision\n\n\n\n\nCan prospective guests find the information without help?\nUnassisted completion count and rate by task\nIdentify where the journey breaks down\n\n\nHow much effort does successful navigation require?\nMedian successful completion time and its spread\nIdentify slow or indirect routes\n\n\nHow easy does the experience feel?\nDistribution of five-point ease ratings\nExplain friction that success alone may miss\n\n\nWhich issues recur?\nObserved barriers and participant comments\nConnect recommendations to specific labels, content, or navigation choices\n\n\n\nThe proposed completion benchmark is 80% for each task. It is a project target. Planned reporting includes task denominators, missing values, and uncertainty around completion rates. Device type and prior familiarity provide context for descriptive comparisons."
   },
   {
-    "objectID": "index.html#skills-in-practice",
-    "href": "index.html#skills-in-practice",
-    "title": "Home",
-    "section": "Skills in practice",
-    "text": "Skills in practice\nSocial media strategy Content development SEO & SEMrush Email marketing Canva & Adobe Marketing analytics\n\n\nContent & engagement\nDevelop social media content and email communications around audience needs.\n\n\nCustomer experience\nConnect website messaging, product information, and navigation to the customer journey.\n\n\nEvidence & insight\nUse research and analytical tools to explain what the available data can support."
+    "objectID": "projects/cep-usability.html#ongoing-development",
+    "href": "projects/cep-usability.html#ongoing-development",
+    "title": "Kellogg Ranch: an ongoing digital customer journey project",
+    "section": "Ongoing development",
+    "text": "Ongoing development\nThe project continues as the team refines its research, evaluates data access, and develops recommendations. The available report describes a plan for de-identified task observations and post-task ratings. Direct RKR GA4 access remains a separate data-access question, and secondary dashboard context cannot substitute for observed usability tasks.\nThe dashboard in this portfolio currently summarizes the research design. It does not present participant-performance estimates. As appropriate data become available, the next stage is to analyze task outcomes, identify recurring barriers, and prioritize changes for evaluation."
   },
   {
-    "objectID": "index.html#selected-work",
-    "href": "index.html#selected-work",
-    "title": "Home",
-    "section": "Selected work",
-    "text": "Selected work\nExplore my digital marketing projects, analytics work, and storefront presentation. Each project describes my contribution and the evidence available, with coursework distinguished from professional experience."
+    "objectID": "projects/cep-usability.html#marketing-relevance",
+    "href": "projects/cep-usability.html#marketing-relevance",
+    "title": "Kellogg Ranch: an ongoing digital customer journey project",
+    "section": "Marketing relevance",
+    "text": "Marketing relevance\nA promotional message can generate interest, but the website still needs to help a guest find the details required to act. This project is developing my ability to connect customer research with practical content and navigation decisions, document the reasoning behind recommendations, and collaborate within a broader marketing strategy.\nThe reservation task ends at the interface for beginning a booking. Completed reservations and business impact require their own evidence.\nExplore the CEP planning dashboard"
   },
   {
-    "objectID": "digital-marketing.html",
-    "href": "digital-marketing.html",
-    "title": "Digital Marketing",
+    "objectID": "projects/expo-center.html",
+    "href": "projects/expo-center.html",
+    "title": "EXPO Center: community marketing & communications",
     "section": "",
-    "text": "My work connects audience needs to the content and information people encounter online. The projects below include ecommerce coursework, an SEO micro-internship, and a contribution to a group research project.\n\n\n\n\n\n\n    \n      \n      \n    \n\n\n\n\n\n\n\nKellogg Ranch: an ongoing digital customer journey project\n\n\n\nCEP\n\nCustomer research\n\n\n\nAn ongoing team project connecting restaurant marketing with website content, navigation, and usability.\n\n\n\n\n\n\n\n\n\nThe Lagree Edit: ecommerce customer experience\n\n\n\nEcommerce\n\nDigital marketing\n\n\n\nA Shopify coursework project connecting storefront design to product discovery.\n\n\n\n\n\n\n\n\n\nWellness Ranch Therapy: off-page SEO\n\n\n\nSEO\n\nProfessional experience\n\n\n\nUsing backlink and competitor research to develop recommendations for search visibility.\n\n\n\n\n\nNo matching items"
+    "text": "City of Los Angeles Department of Recreation and Parks · August 2023–present"
   },
   {
-    "objectID": "resume.html",
-    "href": "resume.html",
-    "title": "Resume",
-    "section": "",
-    "text": "Bilingual marketing professional with 3+ years of experience in digital communication, social media, email marketing, content strategy and campaign coordination. Currently pursuing an MS in Digital Marketing, with additional experience in SEO and marketing analytics.\nDownload resume (PDF)\n\n\nLos Angeles, CA\n(323) 736-6609\ngmonjarrez0820@gmail.com\nPortfolio website\n\n\n\n\n\n\n\n\nMarketing & Communications\nAugust 2023–present\nManage social media content and campaigns, contributing to Instagram audience growth of approximately 62.5%, from 2,400 to 3,900+ followers.\nDevelop email campaigns, newsletters, promotional graphics and social media content to promote community programs and public events.\nUpdate website content, capture photo and video assets, and coordinate marketing materials with internal teams.\nCreate bilingual communications and maintain content calendars and digital asset libraries.\n\n\n\nSEO & Digital Marketing Micro-Intern\nSpring 2026\nConducted an off-page SEO audit using SEMrush to assess backlink quality, referring domains and competitor visibility.\nPresented actionable link-building and search visibility recommendations in a client-focused report and presentation.\n\n\n\nLagree Fitness Instructor\nSeptember 2025–present\nRepresent the studio brand, lead group fitness classes and foster client engagement, relationships and retention.\n\n\n\nMarketing Project Assistant\nJune 2022–September 2022\nSupported social media planning, campaign coordination, content development and competitor research.\n\n\n\nSocial Media Marketing Intern\nJune 2020–August 2020\nScheduled social media content, monitored campaign analytics and collaborated with developers on SEO and website visibility.\n\n\n\n\n\n\nMaster of Science in Digital Marketing\nJanuary 2026–Summer 2027 (expected)\n\n\n\nBachelor of Science in Business Administration, Marketing\nAugust 2018–May 2023\n\n\n\n\n\n\n\nTableau\nRStudio\nSEMrush\nMailchimp\nCanva\nHootsuite\nGoogle Workspace\n\n\n\n\n\nGoogle Ads Search & Display\nHubSpot Digital Advertising\nLagree Fitness Certified\nCPR Certified\n\nView certificates\n\n\n\n\nEnglish\nSpanish"
+    "objectID": "projects/expo-center.html#the-goal",
+    "href": "projects/expo-center.html#the-goal",
+    "title": "EXPO Center: community marketing & communications",
+    "section": "The goal",
+    "text": "The goal\nHelp families and community members discover programs, understand available services, and stay informed about events at the EXPO Center. Communication needs to work across digital channels and the spaces people visit in person."
   },
   {
-    "objectID": "resume.html#professional-profile",
-    "href": "resume.html#professional-profile",
-    "title": "Experience & Education",
-    "section": "Professional profile",
-    "text": "Professional profile\nBilingual marketing professional with 3+ years of experience in digital communication, social media, email marketing, content strategy, and campaign coordination. My experience connects community programming at the EXPO Center with email marketing, website content, and coordination across teams. Teaching Lagree has strengthened my public speaking, adaptability, and client relationship skills. I am pursuing an MS in Digital Marketing at Cal Poly Pomona."
+    "objectID": "projects/expo-center.html#my-role",
+    "href": "projects/expo-center.html#my-role",
+    "title": "EXPO Center: community marketing & communications",
+    "section": "My role",
+    "text": "My role\nMy marketing and communications work brings together content creation, coordination, and hands-on community support:\n\nDevelop email campaigns, newsletters, promotional graphics, and social media content.\nUpdate website content and capture photo and video assets.\nCreate bilingual communications in English and Spanish.\nOrganize content calendars, marketing materials, and digital asset libraries across teams.\nCurate informational wall displays and support childcare and youth programming.\n\nI also support community-facing activities involving neighboring partners, including USC, BMO Stadium, LAFC, Angel City FC, and the Natural History Museum."
   },
   {
-    "objectID": "resume.html#experience",
-    "href": "resume.html#experience",
-    "title": "Resume",
-    "section": "",
-    "text": "Marketing & Communications\nAugust 2023–present\nManage social media content and campaigns, contributing to Instagram audience growth of approximately 62.5%, from 2,400 to 3,900+ followers.\nDevelop email campaigns, newsletters, promotional graphics and social media content to promote community programs and public events.\nUpdate website content, capture photo and video assets, and coordinate marketing materials with internal teams.\nCreate bilingual communications and maintain content calendars and digital asset libraries.\n\n\n\nSEO & Digital Marketing Micro-Intern\nSpring 2026\nConducted an off-page SEO audit using SEMrush to assess backlink quality, referring domains and competitor visibility.\nPresented actionable link-building and search visibility recommendations in a client-focused report and presentation.\n\n\n\nLagree Fitness Instructor\nSeptember 2025–present\nRepresent the studio brand, lead group fitness classes and foster client engagement, relationships and retention.\n\n\n\nMarketing Project Assistant\nJune 2022–September 2022\nSupported social media planning, campaign coordination, content development and competitor research.\n\n\n\nSocial Media Marketing Intern\nJune 2020–August 2020\nScheduled social media content, monitored campaign analytics and collaborated with developers on SEO and website visibility."
+    "objectID": "projects/expo-center.html#how-i-approach-the-work",
+    "href": "projects/expo-center.html#how-i-approach-the-work",
+    "title": "EXPO Center: community marketing & communications",
+    "section": "How I approach the work",
+    "text": "How I approach the work\nI focus on the information a family or visitor needs to take the next step: what a program offers, who it serves, and where to find further details. Coordinating messages across email, social media, the website, and physical displays helps create a more consistent experience."
   },
   {
-    "objectID": "resume.html#education",
-    "href": "resume.html#education",
-    "title": "Resume",
-    "section": "",
-    "text": "Master of Science in Digital Marketing\nJanuary 2026–Summer 2027 (expected)\n\n\n\nBachelor of Science in Business Administration, Marketing\nAugust 2018–May 2023"
-  },
-  {
-    "objectID": "resume.html#tools-and-skills",
-    "href": "resume.html#tools-and-skills",
-    "title": "Experience & Education",
-    "section": "Tools and skills",
-    "text": "Tools and skills\nSocial media strategy, content development, SEO, SEMrush, Mailchimp, Hootsuite, Canva, Adobe Creative Suite, Google Workspace, Tableau, RStudio, and data visualization."
-  },
-  {
-    "objectID": "resume.html#languages-and-certifications",
-    "href": "resume.html#languages-and-certifications",
-    "title": "Experience & Education",
-    "section": "Languages and certifications",
-    "text": "Languages and certifications\nEnglish and Spanish. Lagree Fitness and CPR certifications.\nAdditional professional development includes Google Ads Search, Google Analytics, AI-Powered Shopping ads, and HubSpot Digital Advertising credentials, plus LinkedIn Learning courses in analytics, Excel, and AI. View certificates."
-  },
-  {
-    "objectID": "presentation.html",
-    "href": "presentation.html",
-    "title": "A Clearer Path to Product Discovery",
-    "section": "",
-    "text": "This presentation examines the customer journey in my Shopify coursework, from first impression to product evaluation. It brings the storefront evidence together with a measurement plan for assessing the experience.\nOpen Revealjs presentation\nThe slides use a custom theme, a storefront image, a comparison table, and speaker notes. The project distinguishes completed design work from outcomes that require further measurement."
-  },
-  {
-    "objectID": "codebook.html",
-    "href": "codebook.html",
-    "title": "Measurement Codebook",
-    "section": "",
-    "text": "The current version includes a small Realtime installation-check snapshot. Broader audience analysis still requires a defined collection period. The fields below define the intended analysis inputs rather than asserting that every field is already available.\n\n\n\n\n\n\n\n\nField\nUnit or type\nDefinition\n\n\n\n\nreporting_start / reporting_end\nDate\nInclusive reporting window shown in the export\n\n\npage_path\nText\nPortfolio path, with query strings handled consistently\n\n\nsource / medium\nText\nAcquisition labels with session or user scope stated\n\n\ndevice_category\nCategory\nDevice grouping supplied by GA4\n\n\nusers\nCount\nUser metric exactly as labeled in the export\n\n\nsessions\nCount\nSessions within the specified scope and period\n\n\nviews\nCount\nRecorded page or screen views, according to the export\n\n\nengaged_sessions\nCount\nSessions meeting the property’s engagement definition\n\n\nengagement_rate\nProportion\nEngaged sessions divided by sessions, where compatible\n\n\nevent_name / event_count\nText / count\nVerified event and its recorded occurrences\n\n\n\nMissing values remain missing. A zero requires a valid observed zero. Rates with a zero denominator remain undefined. User metrics are not summed across pages as if people were mutually exclusive."
-  },
-  {
-    "objectID": "codebook.html#portfolio-traffic",
-    "href": "codebook.html#portfolio-traffic",
-    "title": "Measurement Codebook",
-    "section": "",
-    "text": "The current version includes a small Realtime installation-check snapshot. Broader audience analysis still requires a defined collection period. The fields below define the intended analysis inputs rather than asserting that every field is already available.\n\n\n\n\n\n\n\n\nField\nUnit or type\nDefinition\n\n\n\n\nreporting_start / reporting_end\nDate\nInclusive reporting window shown in the export\n\n\npage_path\nText\nPortfolio path, with query strings handled consistently\n\n\nsource / medium\nText\nAcquisition labels with session or user scope stated\n\n\ndevice_category\nCategory\nDevice grouping supplied by GA4\n\n\nusers\nCount\nUser metric exactly as labeled in the export\n\n\nsessions\nCount\nSessions within the specified scope and period\n\n\nviews\nCount\nRecorded page or screen views, according to the export\n\n\nengaged_sessions\nCount\nSessions meeting the property’s engagement definition\n\n\nengagement_rate\nProportion\nEngaged sessions divided by sessions, where compatible\n\n\nevent_name / event_count\nText / count\nVerified event and its recorded occurrences\n\n\n\nMissing values remain missing. A zero requires a valid observed zero. Rates with a zero denominator remain undefined. User metrics are not summed across pages as if people were mutually exclusive."
-  },
-  {
-    "objectID": "codebook.html#existing-cep-planning-inputs",
-    "href": "codebook.html#existing-cep-planning-inputs",
-    "title": "Measurement Codebook",
-    "section": "Existing CEP planning inputs",
-    "text": "Existing CEP planning inputs\ncep-objectives.csv documents five planned objectives. usability-tasks.csv documents three planned tasks and an 80% proposed benchmark. The observation template is header-only. These files describe research design and contain no collected task-performance results."
-  },
-  {
-    "objectID": "codebook.html#project-evidence",
-    "href": "codebook.html#project-evidence",
-    "title": "Measurement Codebook",
-    "section": "Project evidence",
-    "text": "Project evidence\nThe Lagree screenshots document completed coursework design. Resume experience summaries come from the resume available for this portfolio build. The GA4 mart project documents SQL design with pending data access. Those sources support different claims and do not substitute for portfolio traffic observations."
-  },
-  {
-    "objectID": "codebook.html#installation-check-snapshot",
-    "href": "codebook.html#installation-check-snapshot",
-    "title": "Measurement Codebook",
-    "section": "Installation-check snapshot",
-    "text": "Installation-check snapshot\nga4-installation-check.csv transcribes the event counts visible in the dedicated portfolio property Realtime report on December 10, 2026. Its window is the preceding 30 minutes at observation. It records observed_date, window, event_name, and event_count. Counts are a point-in-time collection check and may include preview activity or self-visits. They do not describe a complete day or a representative audience sample."
-  },
-  {
-    "objectID": "styling.html",
-    "href": "styling.html",
-    "title": "CSS & SCSS",
-    "section": "",
-    "text": "CSS controls the appearance of a webpage, including its colors, typography, spacing, and layout. SCSS extends CSS with variables and nesting; Quarto compiles it into CSS when the site is rendered.\nThis portfolio uses a deep green palette, warm accents, and a neutral background. Shared styles keep the home page, project summaries, and dashboard visually connected."
-  },
-  {
-    "objectID": "styling.html#styling-this-portfolio",
-    "href": "styling.html#styling-this-portfolio",
-    "title": "CSS & SCSS",
-    "section": "",
-    "text": "CSS controls the appearance of a webpage, including its colors, typography, spacing, and layout. SCSS extends CSS with variables and nesting; Quarto compiles it into CSS when the site is rendered.\nThis portfolio uses a deep green palette, warm accents, and a neutral background. Shared styles keep the home page, project summaries, and dashboard visually connected."
-  },
-  {
-    "objectID": "styling.html#a-shared-theme",
-    "href": "styling.html#a-shared-theme",
-    "title": "CSS & SCSS",
-    "section": "A shared theme",
-    "text": "A shared theme\nThe website configuration connects the built-in theme to my custom files:\nformat:\n  html:\n    theme: [cosmo, theme.scss]\n    css: styles.css\nIn theme.scss, variables such as $primary define consistent colors. The scss:defaults section sets theme variables, and scss:rules contains custom component styles. In styles.css, class selectors control elements such as the profile photo and project panels.\n\nConsistent design: This panel uses a reusable SCSS class for its accent border, background, and spacing."
-  },
-  {
-    "objectID": "styling.html#responsive-layout",
-    "href": "styling.html#responsive-layout",
-    "title": "CSS & SCSS",
-    "section": "Responsive layout",
-    "text": "Responsive layout\nThe home page’s skill panels appear in three columns on larger screens and stack on smaller screens:\n.feature-grid {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 1rem;\n}\n@media (max-width: 760px) {\n  .feature-grid { grid-template-columns: 1fr; }\n}\nReadable spacing, visible keyboard focus, and descriptive image text support an accessible experience. Reusable classes keep design changes consistent across pages.\nReference: Quarto HTML theming"
-  },
-  {
-    "objectID": "projects/analytics-mart.html",
-    "href": "projects/analytics-mart.html",
-    "title": "Kellogg Ranch: a GA4 analytics mart",
-    "section": "",
-    "text": "How can restaurant website activity become a consistent set of metrics for evaluating menu exploration and reservation-link use?"
-  },
-  {
-    "objectID": "projects/analytics-mart.html#the-business-question",
-    "href": "projects/analytics-mart.html#the-business-question",
-    "title": "Kellogg Ranch: a GA4 analytics mart",
-    "section": "",
-    "text": "How can restaurant website activity become a consistent set of metrics for evaluating menu exploration and reservation-link use?"
-  },
-  {
-    "objectID": "projects/analytics-mart.html#analytical-approach",
-    "href": "projects/analytics-mart.html#analytical-approach",
-    "title": "Kellogg Ranch: a GA4 analytics mart",
-    "section": "Analytical approach",
-    "text": "Analytical approach\nMy Milestone 5 coursework defines one row per identifiable GA4 session with an RKR event during the selected export window. The design separates repeat reservation clicks from the share of sessions with a reservation click. It also retains acquisition details for newsletter and social traffic comparisons."
-  },
-  {
-    "objectID": "projects/analytics-mart.html#why-the-distinction-matters",
-    "href": "projects/analytics-mart.html#why-the-distinction-matters",
-    "title": "Kellogg Ranch: a GA4 analytics mart",
-    "section": "Why the distinction matters",
-    "text": "Why the distinction matters\nClicks per session can exceed 100% because a session can include repeat clicks. A session-based click rate counts each session once. These measures answer different questions and need clear labels in a dashboard. A reservation-link click also measures a different action from a completed OpenTable booking."
-  },
-  {
-    "objectID": "projects/analytics-mart.html#scope",
-    "href": "projects/analytics-mart.html#scope",
-    "title": "Kellogg Ranch: a GA4 analytics mart",
-    "section": "Scope",
-    "text": "Scope\nThe SQL design uses dataset placeholders. The available coursework states that direct RKR export access was unavailable and that validation had not run against RKR data. This project demonstrates measurement and query design, with deployment and observed results still dependent on data access.\nRelated SQL coursework"
-  },
-  {
-    "objectID": "projects/cloud-analytics.html",
-    "href": "projects/cloud-analytics.html",
-    "title": "BigQuery and Looker Studio",
-    "section": "",
-    "text": "My Data Analytics with Google Cloud BigQuery and Looker Studio coursework examined how public temperature observations can be grouped over time and compared across countries. The analytical workflow connects SQL aggregation to line, column, and geographic charts."
-  },
-  {
-    "objectID": "projects/cloud-analytics.html#connecting-preparation-to-communication",
-    "href": "projects/cloud-analytics.html#connecting-preparation-to-communication",
-    "title": "BigQuery and Looker Studio",
-    "section": "",
-    "text": "My Data Analytics with Google Cloud BigQuery and Looker Studio coursework examined how public temperature observations can be grouped over time and compared across countries. The analytical workflow connects SQL aggregation to line, column, and geographic charts."
-  },
-  {
-    "objectID": "projects/cloud-analytics.html#skills-demonstrated",
-    "href": "projects/cloud-analytics.html#skills-demonstrated",
-    "title": "BigQuery and Looker Studio",
-    "section": "Skills demonstrated",
-    "text": "Skills demonstrated\nI considered how joins can duplicate records and distort averages, how to compare consistent periods, and how titles and units affect interpretation. These checks also matter in marketing analysis, where the observation unit and denominator determine what a metric means."
-  },
-  {
-    "objectID": "projects/cloud-analytics.html#coursework-evidence",
-    "href": "projects/cloud-analytics.html#coursework-evidence",
-    "title": "BigQuery and Looker Studio",
-    "section": "Coursework evidence",
-    "text": "Coursework evidence\nRead the completed coursework report\nView the Quarto source"
+    "objectID": "projects/expo-center.html#contribution-growth",
+    "href": "projects/expo-center.html#contribution-growth",
+    "title": "EXPO Center: community marketing & communications",
+    "section": "Contribution & growth",
+    "text": "Contribution & growth\nMy social media work has contributed to Instagram audience growth from approximately 2,400 to more than 3,900 followers. That change reflects the account’s audience growth during my work, rather than a result attributed to an individual campaign.\nThis ongoing role has strengthened my ability to adapt messages for different audiences, coordinate materials across teams, and connect digital marketing with day-to-day community needs.\nView my resume"
   },
   {
     "objectID": "projects/quarto-communication.html",
@@ -551,47 +628,5 @@
     "title": "Turn customer questions into database queries",
     "section": "Explore the source",
     "text": "Explore the source\nSQL and BigQuery learning repository"
-  },
-  {
-    "objectID": "submission.html",
-    "href": "submission.html",
-    "title": "M10 — Sharing Outputs with the Audience",
-    "section": "",
-    "text": "Published portfolio: View the published website.\nGitHub repository: View the source repository."
-  },
-  {
-    "objectID": "submission.html#assignment-links",
-    "href": "submission.html#assignment-links",
-    "title": "M10 — Sharing Outputs with the Audience",
-    "section": "",
-    "text": "Published portfolio: View the published website.\nGitHub repository: View the source repository."
-  },
-  {
-    "objectID": "submission.html#portfolio-contents",
-    "href": "submission.html#portfolio-contents",
-    "title": "M10 — Sharing Outputs with the Audience",
-    "section": "Portfolio contents",
-    "text": "Portfolio contents\nThe website contains a home page, a Quarto CEP dashboard, a CSS/SCSS explanation with applied examples, and a working Quarto project listing. QMD source, configuration, styles, and planning data are included in the repository.\nThe CEP dashboard summarizes the Kellogg Ranch research plan and my website-usability objective. It distinguishes planning targets from observed results; no participant data or performance results were supplied."
-  },
-  {
-    "objectID": "resume.html#tools",
-    "href": "resume.html#tools",
-    "title": "Resume",
-    "section": "",
-    "text": "Tableau\nRStudio\nSEMrush\nMailchimp\nCanva\nHootsuite\nGoogle Workspace"
-  },
-  {
-    "objectID": "resume.html#certifications",
-    "href": "resume.html#certifications",
-    "title": "Resume",
-    "section": "",
-    "text": "Google Ads Search & Display\nHubSpot Digital Advertising\nLagree Fitness Certified\nCPR Certified\n\nView certificates"
-  },
-  {
-    "objectID": "resume.html#languages",
-    "href": "resume.html#languages",
-    "title": "Resume",
-    "section": "",
-    "text": "English\nSpanish"
   }
 ]

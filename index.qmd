@@ -1,75 +1,67 @@
 ---
 title: "Home"
 pagetitle: "Georgia Monjarrez | Digital Marketing Portfolio"
-title-block-banner: false
+description: "Bilingual digital marketing professional in Los Angeles, with experience in content, email marketing, and community engagement."
 title-block-style: none
 toc: false
 ---
 
+::: {.home-intro}
 ::: {.hero}
 ::: {.eyebrow}
-Digital marketing · Content & customer experience
+Los Angeles · Digital marketing
 :::
 
-# Marketing that connects with people {.unnumbered}
+# Creative content. Clear communication. Community connection. {.unnumbered}
 
 ::: {.lede}
-My name is Georgiamerica Monjarrez, and I go by Georgia. I’m a bilingual digital marketing professional who connects creative content, community engagement, and customer insight.
+I’m Georgiamerica Monjarrez, and I go by Georgia—a bilingual digital marketing professional specializing in content, email marketing, and community engagement.
 :::
 
-[Explore my marketing work](digital-marketing.qmd){.btn .btn-primary} [View my experience](resume.qmd){.btn .btn-outline-primary}
+[Explore my work](digital-marketing.qmd){.btn .btn-primary} [Download resume](assets/Georgia-Monjarrez-Resume.pdf){.btn .btn-outline-primary}
 :::
 
-::: {.columns}
-::: {.column width="72%"}
-## About me
-
-I’m a Los Angeles-based marketing professional with more than three years of experience in digital communication, social media, email marketing, and campaign coordination. I enjoy work that brings people and information together: helping someone discover a program, understand a service, or feel more connected to a community. Being bilingual in English and Spanish also shapes how I think about clear, welcoming communication and the different audiences a message needs to reach.
-
-In my marketing and communications work for the City of Los Angeles Department of Recreation and Parks at the EXPO Center, I combine digital marketing with hands-on community support. I develop email campaigns, newsletters, promotional graphics, and social content, contribute to website building and updates, and capture photo and video assets. My work also includes supporting childcare and youth programming and curating informational wall displays. Moving between digital channels and in-person spaces has taught me to think about the entire experience a family or visitor has with an organization.
-
-I create bilingual communications and help keep content calendars, marketing materials, and digital assets organized across teams. My social media work has contributed to Instagram audience growth from 2,400 to more than 3,900 followers. I also support community-facing activities involving neighboring partners, including USC, BMO Stadium, LAFC, Angel City FC, and the Natural History Museum. These experiences have strengthened my attention to detail, collaboration, and ability to adapt communication to different settings.
-
-Outside of the EXPO Center, I teach Lagree at Motivate Lagree Fitness Studios. Leading a class requires clear cues, confidence, and the ability to respond to people with different experience levels. It has helped me become a more attentive communicator and build relationships through consistency and encouragement. Those skills carry into my marketing work: listening to an audience, understanding what people need, and creating an experience that makes them want to stay engaged.
-
-I’m continuing to develop the analytical side of my work through my MS in Digital Marketing at Cal Poly Pomona. My SEO micro-internship with Wellness Ranch Therapy gave me experience with SEMrush, backlink analysis, and client-facing recommendations. My ongoing Kellogg Ranch Culminating Experience Project connects customer research with website content and usability. Together, these experiences are helping me connect creative ideas with thoughtful research and practical marketing decisions.
-
-## Career direction
-
-I am pursuing digital marketing opportunities where I can develop relevant content, strengthen audience engagement, and use evidence to improve the customer journey. My portfolio is designed for marketing managers and recruiters evaluating my communication, ecommerce, and analytical skills.
-
-## Education
-
-**Master of Science in Digital Marketing, in progress**  
-California State Polytechnic University, Pomona · Expected end of summer 2027
-
-**Bachelor of Science in Business Administration, Marketing**  
-California State University, Los Angeles · May 2023
-:::
-::: {.column width="28%"}
-![Portrait of Georgia Monjarrez](assets/georgia-monjarrez.jpg){.profile-photo}
-:::
+![Georgia Monjarrez](assets/georgia-monjarrez.jpg){.profile-photo}
 :::
 
-## Skills in practice
-
-[Social media strategy]{.skill} [Content development]{.skill} [SEO & SEMrush]{.skill} [Email marketing]{.skill} [Canva & Adobe]{.skill} [Marketing analytics]{.skill}
+## Featured work
 
 ::: {.feature-grid}
 ::: {.feature}
-### Content & engagement
-Develop social media content and email communications around audience needs.
+[Professional experience]{.eyebrow}
+### Community marketing at EXPO Center
+Connecting families with community programs through social content, email, and bilingual communications.
+
+[Explore my work →](projects/expo-center.qmd)
 :::
 ::: {.feature}
-### Customer experience
-Connect website messaging, product information, and navigation to the customer journey.
+[SEO micro-internship]{.eyebrow}
+### Wellness Ranch Therapy
+Backlink and competitor research translated into practical recommendations for search visibility.
+
+[View the SEO project →](projects/seo.qmd)
 :::
 ::: {.feature}
-### Evidence & insight
-Use research and analytical tools to explain what the available data can support.
+[Ecommerce coursework]{.eyebrow}
+### The Lagree Edit
+A Shopify storefront designed around clear messaging, product discovery, and the customer journey.
+
+[View the storefront project →](projects/lagree-storefront.qmd)
 :::
 :::
 
-## Selected work
+## About me
 
-Explore my [digital marketing projects](digital-marketing.qmd), [analytics work](analytics.qmd), and [storefront presentation](presentation.qmd). Each project describes my contribution and the evidence available, with coursework distinguished from professional experience.
+I’m a Los Angeles-based marketing professional with more than three years of experience connecting organizations with their audiences. In my marketing and communications work at the City of Los Angeles EXPO Center, I develop email campaigns, social content, promotional materials, and website updates. Working alongside community and youth programs has shaped my approach: make information useful, welcoming, and easy to act on. I communicate in English and Spanish and enjoy combining creative ideas with thoughtful organization.
+
+Outside of marketing, I teach Lagree at Motivate Lagree Fitness Studios. Leading classes has strengthened my confidence, adaptability, and ability to build relationships through clear communication. I’m also pursuing my MS in Digital Marketing at Cal Poly Pomona, with graduation expected at the end of summer 2027. Through SEO work and my [ongoing Kellogg Ranch customer experience project](projects/cep-usability.qmd), I’m developing the research and measurement skills that help turn audience understanding into better marketing decisions.
+
+[More about my experience](resume.qmd)
+
+::: {.contact-strip}
+## Let’s connect
+
+Interested in content, email marketing, or community-focused digital marketing? I’d welcome the opportunity to discuss how I can contribute to your team.
+
+[Get in touch](contact.qmd){.btn .btn-primary}
+:::

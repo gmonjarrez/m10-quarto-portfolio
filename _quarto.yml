@@ -7,6 +7,8 @@ project:
     - analytics.qmd
     - resume.qmd
     - certificates.qmd
+    - contact.qmd
+    - coursework.qmd
     - submission.qmd
     - presentation.qmd
     - traffic.qmd
@@ -29,20 +31,20 @@ website:
       - href: index.qmd
         text: Home
       - href: digital-marketing.qmd
-        text: Digital Marketing
+        text: Marketing Projects
       - href: analytics.qmd
-        text: Marketing Analytics
+        text: Analytics
       - href: resume.qmd
         text: Resume
-      - href: certificates.qmd
-        text: Certificates
-      - href: presentation.qmd
-        text: Presentation
-      - href: traffic.qmd
-        text: Website Traffic
+      - href: contact.qmd
+        text: Contact
   page-footer:
     left: "Georgia Monjarrez · Digital Marketing"
-    right: "Built with Quarto"
+    right:
+      - text: Certificates
+        href: certificates.qmd
+      - text: Coursework & presentations
+        href: coursework.qmd
   search: true
 format:
   html:

@@ -5,6 +5,8 @@ date: 2026-12-10
 categories: [CEP, Customer research]
 ---
 
+**Status: In progress · Team Culminating Experience Project**
+
 ## Project context
 
 My Culminating Experience Project is an ongoing team engagement focused on The Restaurant at Kellogg Ranch at Cal Poly Pomona. The broader project examines how digital marketing and the guest experience can support awareness, reservation activity, and repeat visits while reflecting the restaurant's educational mission.

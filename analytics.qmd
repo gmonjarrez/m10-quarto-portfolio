@@ -5,8 +5,8 @@ listing:
   contents: [projects/sql-bigquery.qmd, projects/analytics-mart.qmd, projects/cloud-analytics.qmd]
   type: grid
   fields: [title, description, categories]
-  categories: true
-  filter-ui: true
+  categories: false
+  filter-ui: false
 toc: false
 ---
 

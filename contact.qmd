@@ -1,6 +1,5 @@
 ---
 title: "Let’s Connect"
-description: "Like my work? Let’s work together."
 toc: false
 ---
 

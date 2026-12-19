@@ -124,6 +124,7 @@ Scheduled social media content, monitored campaign analytics and collaborated wi
 
 - Google Ads Search & Display
 - HubSpot Digital Advertising
+- [Semrush — SEO & Content Marketing](certificates.qmd#semrush)
 - [Lagree Fitness — Level 1](assets/certificates/lagree-level-1.pdf)
 - [CPR, AED & First Aid](assets/certificates/cpr-aed-first-aid.pdf)
 

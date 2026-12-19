@@ -1,9 +1,9 @@
 ---
 title: "Certificates"
-subtitle: "Professional development in digital marketing, analytics, and business tools"
+subtitle: "Digital marketing, analytics, and fitness credentials"
 ---
 
-My coursework has included professional certifications and courses from Google, HubSpot Academy, and LinkedIn Learning. The documents below show the credential or course title and its completion details.
+Certifications and completed training in marketing, analytics, fitness, and first aid.
 
 ## Google
 
@@ -35,6 +35,18 @@ The following documents are **course-completion certificates**.
 | Data Analytics with Google Cloud BigQuery and Looker Studio | November 25, 2026 | SQL-based analysis and communicating data through reports | [View certificate](assets/certificates/linkedin-bigquery-looker.pdf) |
 | Everyday AI Concepts | September 29, 2026 | AI literacy and responsible use of AI | [View certificate](assets/certificates/linkedin-everyday-ai.pdf) |
 
-## Applying the learning
+## Fitness & First Aid
 
-These courses and credentials support the work shown in my [digital marketing projects](digital-marketing.qmd) and [marketing analytics projects](analytics.qmd). Together, they reflect continued development in campaign strategy, measurement, and communication.
+### Lagree Fitness — Level 1
+
+**Basic Training completed March 22, 2025** · Motivate Montrose
+
+[View Lagree certificate](assets/certificates/lagree-level-1.pdf){.btn .btn-outline-primary}
+
+### CPR, AED & First Aid
+
+**Adult / Child / Infant** · CPR and First Aid Training School
+
+Issued October 25, 2025 · Renew by October 25, 2027
+
+[View CPR certificate](assets/certificates/cpr-aed-first-aid.pdf){.btn .btn-outline-primary}

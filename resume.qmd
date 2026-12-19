@@ -12,7 +12,7 @@ format:
 ::: {.resume-sheet}
 ::: {.resume-header}
 ::: {.resume-intro}
-# Georgiamerica Monjarrez {.unnumbered}
+# Georgiamerica Monjarrez {.unnumbered style="color: #164a46;"}
 
 Bilingual marketing professional with 3+ years of experience in digital communication, social media, email marketing, content strategy and campaign coordination. Currently pursuing an MS in Digital Marketing, with additional experience in SEO and marketing analytics.
 

@@ -13,7 +13,7 @@ body-classes: home-page
 Los Angeles · Digital marketing
 :::
 
-# [Creative content.]{.headline-phrase} [Clear communication.]{.headline-phrase} [Community connection.]{.headline-phrase} {.unnumbered}
+# [Creative Content.]{.headline-phrase} [Clear Communication.]{.headline-phrase} [Community Connection.]{.headline-phrase} {.unnumbered}
 
 ::: {.lede}
 I’m Georgiamerica Monjarrez, and I go by Georgia—a bilingual digital marketing professional specializing in content, email marketing, and community engagement.

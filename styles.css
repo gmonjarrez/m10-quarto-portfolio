@@ -27,7 +27,8 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 
 .home-page #title-block-header { display: none; }
 
-.headline-phrase { display: inline-block; }
+.headline-phrase { display: block; white-space: nowrap; }
+.home-intro .hero h1 { font-size: clamp(1.75rem, 3.5vw, 2.8rem); line-height: 1.18; }
 .contact-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 3rem; margin-top: 2rem; align-items: start; }
 .message-panel { padding: 1.7rem; border: 1px solid #ddd4c8; border-radius: .7rem; background: #f3efe7; }
 .message-panel h2, .contact-details h2 { margin-top: 0; }
@@ -40,3 +41,15 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .form-note:empty { display: none; }
 @media(max-width: 760px) { .contact-layout { grid-template-columns: 1fr; gap: 1.5rem; } .message-panel { padding: 1.2rem; } }
 @media(max-width: 380px) { .home-intro .hero h1 { font-size: 1.85rem; } }
+
+.contact-details { padding: 1.5rem 0; }
+.contact-details h2 { font-size: clamp(2rem, 3vw, 2.7rem); line-height: 1.15; max-width: 330px; margin: .8rem 0 1.2rem; }
+.contact-link { display: inline-block; font-weight: 600; font-size: 1.08rem; padding: .4rem 0; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+.message-panel { background: #eaece4; border: 1px solid #d2d9cb; border-top: 4px solid #996b38; padding: 2rem; border-radius: 1rem; box-shadow: 0 12px 32px #164a460b; }
+.message-panel h2 { font-size: 1.7rem; margin-bottom: 1.4rem; }
+.contact-form { gap: .5rem; }
+.contact-form label { font-size: .9rem; margin-top: .7rem; }
+.contact-form input, .contact-form textarea { border-color: #d2d7cc; border-radius: .5rem; padding: .9rem 1rem; }
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid #996b38; outline-offset: 2px; }
+.contact-form .btn { margin-top: .8rem; padding: .75rem 1.35rem; border-radius: 2rem; }
+@media(max-width: 380px) { .home-intro .hero h1 { font-size: 1.65rem; } }

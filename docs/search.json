@@ -403,7 +403,7 @@
     "href": "contact.html",
     "title": "Let’s Connect",
     "section": "",
-    "text": "I’d love to hear about your team, a new opportunity, or a project we could work on together."
+    "text": "Get in touch\n\n\n\nSend me a note or connect on LinkedIn.\nEmail me ↗\nLinkedIn ↗\n\n\n\n\n\n  Name *\n  \n  Email address *\n  \n  Message *\n  \n  Open in email ↗"
   },
   {
     "objectID": "submission.html",
@@ -642,5 +642,19 @@
     "title": "Let’s Connect",
     "section": "Leave a message",
     "text": "Leave a message\n\n  Name *\n  \n  Email address *\n  \n  Message *\n  \n  Opens your email app with your message ready to send. Your message is sent only when you send the email.\n  Prepare email →"
+  },
+  {
+    "objectID": "contact.html#have-something-in-mind",
+    "href": "contact.html#have-something-in-mind",
+    "title": "Let’s Connect",
+    "section": "",
+    "text": "Send me a note or connect on LinkedIn.\nEmail me ↗\nLinkedIn ↗"
+  },
+  {
+    "objectID": "contact.html#write-a-message",
+    "href": "contact.html#write-a-message",
+    "title": "Let’s Connect",
+    "section": "",
+    "text": "Name *\n  \n  Email address *\n  \n  Message *\n  \n  Open in email ↗"
   }
 ]

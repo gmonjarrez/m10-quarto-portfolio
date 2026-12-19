@@ -10,6 +10,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const subject = "Portfolio inquiry from " + name;
     const body = "Name: " + name + "\nEmail: " + email + "\n\n" + message;
     window.location.href = "mailto:gmonjarrez0820@gmail.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
-    document.getElementById("contact-status").textContent = "If your email app didn’t open, email me directly at gmonjarrez0820@gmail.com. Your message has not been sent by this website.";
+    document.getElementById("contact-status").textContent = "Finish sending in your email app. If it didn’t open, use the Email me link.";
   });
 });

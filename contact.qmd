@@ -4,28 +4,23 @@ description: "Contact Georgia Monjarrez about digital marketing opportunities."
 toc: false
 ---
 
-I’d love to hear about your team, a new opportunity, or a project we could work on together.
-
 ::: {.contact-layout}
 ::: {.contact-details}
-## Say hello
+::: {.eyebrow}
+Get in touch
+:::
 
-**Georgia Monjarrez**  
-Digital marketing · Los Angeles
+## Have Something in Mind?
 
-Bilingual in English and Spanish, with experience in content, email marketing, and community engagement.
+Send me a note or connect on LinkedIn.
 
-[Email Georgia](mailto:gmonjarrez0820@gmail.com){.btn .btn-outline-primary}
+[Email me ↗](mailto:gmonjarrez0820@gmail.com){.contact-link}
 
-[Connect on LinkedIn](https://www.linkedin.com/in/georgiamerica-monjarrez-573897207/){.btn .btn-outline-primary}
-
-[Download resume](assets/Georgia-Monjarrez-Resume.pdf)
-
-[gmonjarrez0820@gmail.com](mailto:gmonjarrez0820@gmail.com)
+[LinkedIn ↗](https://www.linkedin.com/in/georgiamerica-monjarrez-573897207/){.contact-link}
 :::
 
 ::: {.message-panel}
-## Leave a message
+## Write a Message
 
 ```{=html}
 <form id="contact-message" class="contact-form">
@@ -34,9 +29,8 @@ Bilingual in English and Spanish, with experience in content, email marketing, a
   <label for="contact-email">Email address <span aria-hidden="true">*</span></label>
   <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="254" required>
   <label for="contact-body">Message <span aria-hidden="true">*</span></label>
-  <textarea id="contact-body" name="message" rows="6" placeholder="Tell me a little about your opportunity or project…" maxlength="5000" required></textarea>
-  <p class="form-note" id="contact-help">Opens your email app with your message ready to send. Your message is sent only when you send the email.</p>
-  <button type="submit" class="btn btn-primary" aria-describedby="contact-help">Prepare email →</button>
+  <textarea id="contact-body" name="message" rows="6" placeholder="Your message…" maxlength="5000" required></textarea>
+  <button type="submit" class="btn btn-primary" >Open in email ↗</button>
   <p id="contact-status" role="status" class="form-note"></p>
 </form>
 <script src="contact.js" defer></script>

@@ -5245,6 +5245,66 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 .contact-strip { border-top: 1px solid #ddd4c8; padding: 1.4rem 0; margin-top: 2.5rem; }
 #quarto-content main > h2 { margin-top: 2.5rem; }
 @media(max-width: 760px) { .home-intro { grid-template-columns: 1fr; gap: .5rem; } .home-intro .profile-photo { max-width: 200px; margin-bottom: 1.5rem; } }
+.home-page #title-block-header { display: none; }
+.headline-phrase { display: block; white-space: nowrap; }
+.home-intro .hero h1 { font-size: clamp(1.75rem, 3.5vw, 2.8rem); line-height: 1.18; }
+.contact-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 3rem; margin-top: 2rem; align-items: start; }
+.message-panel { padding: 1.7rem; border: 1px solid #ddd4c8; border-radius: .7rem; background: #f3efe7; }
+.message-panel h2, .contact-details h2 { margin-top: 0; }
+.contact-form { display: grid; gap: .65rem; }
+.contact-form label { font-weight: 600; margin-top: .45rem; }
+.contact-form input, .contact-form textarea { width: 100%; border: 1px solid #b9c7bf; border-radius: .35rem; padding: .8rem 1rem; background: #fffdfa; color: #233633; font: inherit; }
+.contact-form textarea { resize: vertical; min-height: 150px; }
+.contact-form .btn { justify-self: start; }
+.form-note { font-size: .85rem; color: #52615b; margin: .35rem 0; }
+.form-note:empty { display: none; }
+@media(max-width: 760px) { .contact-layout { grid-template-columns: 1fr; gap: 1.5rem; } .message-panel { padding: 1.2rem; } }
+@media(max-width: 380px) { .home-intro .hero h1 { font-size: 1.85rem; } }
+.contact-details { padding: 1.5rem 0; }
+.contact-details h2 { font-size: clamp(2rem, 3vw, 2.7rem); line-height: 1.15; max-width: 330px; margin: .8rem 0 1.2rem; }
+.contact-link { display: inline-block; font-weight: 600; font-size: 1.08rem; padding: .4rem 0; text-decoration-thickness: 1px; text-underline-offset: 6px; }
+.message-panel { background: #eaece4; border: 1px solid #d2d9cb; border-top: 4px solid #996b38; padding: 2rem; border-radius: 1rem; box-shadow: 0 12px 32px #164a460b; }
+.message-panel h2 { font-size: 1.7rem; margin-bottom: 1.4rem; }
+.contact-form { gap: .5rem; }
+.contact-form label { font-size: .9rem; margin-top: .7rem; }
+.contact-form input, .contact-form textarea { border-color: #d2d7cc; border-radius: .5rem; padding: .9rem 1rem; }
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid #996b38; outline-offset: 2px; }
+.contact-form .btn { margin-top: .8rem; padding: .75rem 1.35rem; border-radius: 2rem; }
+@media(max-width: 380px) { .home-intro .hero h1 { font-size: 1.65rem; } }
+
+.home-intro { grid-template-columns: minmax(0, 1fr) 200px; gap: 3rem; }
+.home-intro > * { min-width: 0; }
+.home-intro .hero { container-type: inline-size; }
+.home-intro .hero h1 { font-size: clamp(1rem, 6.8cqi, 2.8rem); }
+.home-intro .profile-photo { width: 100%; max-width: 200px; }
+.home-intro figure { margin: 0; }
+.home-intro figcaption { display: none; }
+@media(max-width: 760px) {
+.home-intro { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+.home-intro .hero h1 { font-size: clamp(1rem, 6.8cqi, 2.8rem); }
+}
+</style>
+<style type="text/css">
+@media(max-width: 760px) {
+.navbar .navbar-brand { font-size: 1rem; letter-spacing: 0; max-width: none; }
+.navbar .navbar-brand-container { flex: 1 1 auto; min-width: 0; max-width: none; }
+.home-intro .hero { padding-bottom: .5rem; }
+.home-intro .lede { font-size: 1.08rem; line-height: 1.6; }
+.home-intro .hero .btn { margin-bottom: .5rem; min-height: 44px; }
+.home-intro .profile-photo { margin-top: .25rem; margin-bottom: .5rem; }
+.contact-layout { margin-top: 1.25rem; gap: .75rem; }
+.contact-details { padding: .5rem 0; }
+.contact-details h2 { font-size: 1.8rem; }
+.message-panel { padding: 1.2rem; }
+.message-panel h2 { font-size: 1.45rem; margin-bottom: 1rem; border-bottom: 0; padding-bottom: 0; }
+.contact-form input, .contact-form textarea { font-size: 1rem; }
+.contact-link { min-height: 44px; }
+.quarto-listing .listing-category { white-space: normal; }
+}
+@media(max-width: 360px) {
+.navbar .navbar-brand { font-size: .88rem; }
+.home-intro .hero .btn { display: block; width: 100%; }
+}
 </style>
 <meta property="og:title" content="M10 — Sharing Outputs with the Audience – Georgia Monjarrez">
 <meta property="og:description" content="Digital marketing portfolio featuring social media, SEO, ecommerce, and customer insights.">

@@ -1,0 +1,21 @@
+/* Phone spacing and readable navigation. */
+@media(max-width: 760px) {
+ .navbar .navbar-brand { font-size: 1rem; letter-spacing: 0; max-width: none; }
+ .navbar .navbar-brand-container { flex: 1 1 auto; min-width: 0; max-width: none; }
+ .home-intro .hero { padding-bottom: .5rem; }
+ .home-intro .lede { font-size: 1.08rem; line-height: 1.6; }
+ .home-intro .hero .btn { margin-bottom: .5rem; min-height: 44px; }
+ .home-intro .profile-photo { margin-top: .25rem; margin-bottom: .5rem; }
+ .contact-layout { margin-top: 1.25rem; gap: .75rem; }
+ .contact-details { padding: .5rem 0; }
+ .contact-details h2 { font-size: 1.8rem; }
+ .message-panel { padding: 1.2rem; }
+ .message-panel h2 { font-size: 1.45rem; margin-bottom: 1rem; border-bottom: 0; padding-bottom: 0; }
+ .contact-form input, .contact-form textarea { font-size: 1rem; }
+ .contact-link { min-height: 44px; }
+ .quarto-listing .listing-category { white-space: normal; }
+}
+@media(max-width: 360px) {
+ .navbar .navbar-brand { font-size: .88rem; }
+ .home-intro .hero .btn { display: block; width: 100%; }
+}

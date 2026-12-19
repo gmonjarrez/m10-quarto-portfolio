@@ -6,7 +6,7 @@ page-layout: full
 body-classes: resume-page
 format:
   html:
-    css: [styles.css, resume.css]
+    css: [styles.css, resume.css, mobile.css]
 ---
 
 ::: {.resume-sheet}

@@ -406,6 +406,20 @@
     "text": "Get in touch\n\n\n\nSend me a note or connect on LinkedIn.\nEmail me ↗\nLinkedIn ↗\n\n\n\n\n\n  Name *\n  \n  Email address *\n  \n  Message *\n  \n  Open in email ↗"
   },
   {
+    "objectID": "contact.html#have-something-in-mind",
+    "href": "contact.html#have-something-in-mind",
+    "title": "Let’s Connect",
+    "section": "",
+    "text": "Send me a note or connect on LinkedIn.\nEmail me ↗\nLinkedIn ↗"
+  },
+  {
+    "objectID": "contact.html#write-a-message",
+    "href": "contact.html#write-a-message",
+    "title": "Let’s Connect",
+    "section": "",
+    "text": "Name *\n  \n  Email address *\n  \n  Message *\n  \n  Open in email ↗"
+  },
+  {
     "objectID": "submission.html",
     "href": "submission.html",
     "title": "M10 — Sharing Outputs with the Audience",
@@ -628,33 +642,5 @@
     "title": "Turn customer questions into database queries",
     "section": "Explore the source",
     "text": "Explore the source\nSQL and BigQuery learning repository"
-  },
-  {
-    "objectID": "contact.html#say-hello",
-    "href": "contact.html#say-hello",
-    "title": "Let’s Connect",
-    "section": "Say hello",
-    "text": "Say hello\nGeorgia Monjarrez\nDigital marketing · Los Angeles\nBilingual in English and Spanish, with experience in content, email marketing, and community engagement.\nEmail Georgia\nConnect on LinkedIn\nDownload resume\ngmonjarrez0820@gmail.com"
-  },
-  {
-    "objectID": "contact.html#leave-a-message",
-    "href": "contact.html#leave-a-message",
-    "title": "Let’s Connect",
-    "section": "Leave a message",
-    "text": "Leave a message\n\n  Name *\n  \n  Email address *\n  \n  Message *\n  \n  Opens your email app with your message ready to send. Your message is sent only when you send the email.\n  Prepare email →"
-  },
-  {
-    "objectID": "contact.html#have-something-in-mind",
-    "href": "contact.html#have-something-in-mind",
-    "title": "Let’s Connect",
-    "section": "",
-    "text": "Send me a note or connect on LinkedIn.\nEmail me ↗\nLinkedIn ↗"
-  },
-  {
-    "objectID": "contact.html#write-a-message",
-    "href": "contact.html#write-a-message",
-    "title": "Let’s Connect",
-    "section": "",
-    "text": "Name *\n  \n  Email address *\n  \n  Message *\n  \n  Open in email ↗"
   }
 ]

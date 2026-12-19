@@ -26,3 +26,17 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 @media(max-width: 760px) { .home-intro { grid-template-columns: 1fr; gap: .5rem; } .home-intro .profile-photo { max-width: 200px; margin-bottom: 1.5rem; } }
 
 .home-page #title-block-header { display: none; }
+
+.headline-phrase { display: inline-block; }
+.contact-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 3rem; margin-top: 2rem; align-items: start; }
+.message-panel { padding: 1.7rem; border: 1px solid #ddd4c8; border-radius: .7rem; background: #f3efe7; }
+.message-panel h2, .contact-details h2 { margin-top: 0; }
+.contact-form { display: grid; gap: .65rem; }
+.contact-form label { font-weight: 600; margin-top: .45rem; }
+.contact-form input, .contact-form textarea { width: 100%; border: 1px solid #b9c7bf; border-radius: .35rem; padding: .8rem 1rem; background: #fffdfa; color: #233633; font: inherit; }
+.contact-form textarea { resize: vertical; min-height: 150px; }
+.contact-form .btn { justify-self: start; }
+.form-note { font-size: .85rem; color: #52615b; margin: .35rem 0; }
+.form-note:empty { display: none; }
+@media(max-width: 760px) { .contact-layout { grid-template-columns: 1fr; gap: 1.5rem; } .message-panel { padding: 1.2rem; } }
+@media(max-width: 380px) { .home-intro .hero h1 { font-size: 1.85rem; } }

@@ -403,7 +403,7 @@
     "href": "contact.html",
     "title": "Let’s Connect",
     "section": "",
-    "text": "I’m interested in digital marketing opportunities that bring together creative content, email marketing, and audience engagement.\nBased in Los Angeles, California, I bring bilingual communication in English and Spanish, community-focused marketing experience, and a growing foundation in SEO and analytics.\nEmail Georgia Download resume\ngmonjarrez0820@gmail.com"
+    "text": "I’d love to hear about your team, a new opportunity, or a project we could work on together."
   },
   {
     "objectID": "submission.html",
@@ -628,5 +628,19 @@
     "title": "Turn customer questions into database queries",
     "section": "Explore the source",
     "text": "Explore the source\nSQL and BigQuery learning repository"
+  },
+  {
+    "objectID": "contact.html#say-hello",
+    "href": "contact.html#say-hello",
+    "title": "Let’s Connect",
+    "section": "Say hello",
+    "text": "Say hello\nGeorgia Monjarrez\nDigital marketing · Los Angeles\nBilingual in English and Spanish, with experience in content, email marketing, and community engagement.\nEmail Georgia\nConnect on LinkedIn\nDownload resume\ngmonjarrez0820@gmail.com"
+  },
+  {
+    "objectID": "contact.html#leave-a-message",
+    "href": "contact.html#leave-a-message",
+    "title": "Let’s Connect",
+    "section": "Leave a message",
+    "text": "Leave a message\n\n  Name *\n  \n  Email address *\n  \n  Message *\n  \n  Opens your email app with your message ready to send. Your message is sent only when you send the email.\n  Prepare email →"
   }
 ]

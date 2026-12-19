@@ -1,6 +1,6 @@
 ---
 title: "Let’s Connect"
-description: "Contact Georgia Monjarrez about digital marketing opportunities."
+description: "Like my work? Let’s work together."
 toc: false
 ---
 

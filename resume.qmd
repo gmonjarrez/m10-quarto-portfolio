@@ -120,15 +120,15 @@ Scheduled social media content, monitored campaign analytics and collaborated wi
 - Hootsuite
 - Google Workspace
 
-## Certifications
+## Certifications & Training
 
-- Google Ads Search & Display
-- HubSpot Digital Advertising
-- [Semrush — SEO & Content Marketing](certificates.qmd#semrush)
-- [Lagree Fitness — Level 1](assets/certificates/lagree-level-1.pdf)
-- [CPR, AED & First Aid](assets/certificates/cpr-aed-first-aid.pdf)
+- **Google:** Ads Search, Shopping ads & Analytics
+- **Semrush:** SEO, AI Search & Content Marketing · 5 certificates
+- **HubSpot Academy:** Digital Advertising
+- **LinkedIn Learning:** Excel, BigQuery & Looker Studio, AI concepts · 3 courses
+- **Fitness & First Aid:** Lagree Level 1; CPR, AED & First Aid
 
-[View certificates](certificates.qmd)
+[View all certificates & dates](certificates.qmd)
 
 ## Languages
 

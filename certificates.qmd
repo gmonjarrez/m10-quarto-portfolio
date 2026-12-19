@@ -1,62 +1,70 @@
 ---
-title: "Certificates"
-subtitle: "Digital marketing, analytics, and fitness credentials"
+title: "Certificates & Professional Development"
+subtitle: "Marketing · Analytics · Fitness & First Aid"
+toc: false
+format:
+  html:
+    css: [styles.css, mobile.css, credentials.css]
 ---
 
-Certifications and completed training in marketing, analytics, fitness, and first aid.
+```{=html}
+<nav class="credential-nav" aria-label="Certificate providers">
+<a href="#google">Google</a>
+<a href="#semrush">Semrush</a>
+<a href="#hubspot-academy">HubSpot Academy</a>
+<a href="#linkedin-learning">LinkedIn Learning</a>
+<a href="#fitness-first-aid">Fitness &amp; First Aid</a>
+</nav>
+```
 
-## Google
+## Google {#google}
 
-| Credential | Issued | Expires | Certificate |
-|---|---|---|---|
-| Google Ads Search Certification | May 5, 2026 | May 5, 2027 | [View certificate](assets/certificates/google-ads-search.png) |
-| Google Analytics Certification (2026) | September 12, 2026 | September 12, 2027 | [View certificate](assets/certificates/google-analytics.png) |
-| AI-Powered Shopping ads Certification | July 28, 2026 | July 28, 2027 | [View certificate](assets/certificates/google-shopping-ads.png) |
+```{=html}
+<div class="credential-grid">
+<article class="credential-card"><h3>Google Ads Search Certification</h3><p>Issued May 5, 2026 · Expires May 5, 2027</p><a href="assets/certificates/google-ads-search.png" aria-label="View certificate: Google Ads Search Certification">View certificate <span aria-hidden="true">↗</span></a></article>
+<article class="credential-card"><h3>Google Analytics Certification (2026)</h3><p>Issued September 12, 2026 · Expires September 12, 2027</p><a href="assets/certificates/google-analytics.png" aria-label="View certificate: Google Analytics Certification (2026)">View certificate <span aria-hidden="true">↗</span></a></article>
+<article class="credential-card"><h3>AI-Powered Shopping ads Certification</h3><p>Issued July 28, 2026 · Expires July 28, 2027</p><a href="assets/certificates/google-shopping-ads.png" aria-label="View certificate: AI-Powered Shopping ads Certification">View certificate <span aria-hidden="true">↗</span></a></article>
+</div>
+```
 
-These credentials complement my work in search marketing, ecommerce, and website measurement.
+## Semrush {#semrush}
 
-## Semrush
+```{=html}
+<div class="credential-grid">
+<article class="credential-card"><h3>Off-Page SEO and AI Search Essentials with Semrush</h3><p>Issued April 2026 · Expires April 2027</p><a href="https://static.semrush.com/academy/certificates/19a33be462/georgiamerica-monjarrez_25.pdf" aria-label="View certificate: Off-Page SEO and AI Search Essentials with Semrush">View certificate <span aria-hidden="true">↗</span></a></article>
+<article class="credential-card"><h3>Content Marketing Essentials for SEO and AI Search with Semrush</h3><p>Issued April 2026 · Expires April 2027</p><a href="https://static.semrush.com/academy/certificates/e644495b0f/georgiamerica-monjarrez_25.pdf" aria-label="View certificate: Content Marketing Essentials for SEO and AI Search with Semrush">View certificate <span aria-hidden="true">↗</span></a></article>
+<article class="credential-card"><h3>On-Page SEO and AI Search Essentials with Semrush</h3><p>Issued March 2026 · Expires March 2027</p><a href="https://static.semrush.com/academy/certificates/d3e34ad646/georgiamerica-monjarrez_25.pdf" aria-label="View certificate: On-Page SEO and AI Search Essentials with Semrush">View certificate <span aria-hidden="true">↗</span></a></article>
+<article class="credential-card"><h3>Technical SEO and AI Search Essentials with Semrush</h3><p>Issued March 2026 · Expires March 2027</p><a href="https://static.semrush.com/academy/certificates/fc670a72d0/georgiamerica-monjarrez_25.pdf" aria-label="View certificate: Technical SEO and AI Search Essentials with Semrush">View certificate <span aria-hidden="true">↗</span></a></article>
+<article class="credential-card"><h3>Getting Started with Semrush</h3><p>Issued February 2026 · Expires February 2027</p><a href="https://static.semrush.com/academy/certificates/b6407e8b82/georgiamerica-monjarrez_25.pdf" aria-label="View certificate: Getting Started with Semrush">View certificate <span aria-hidden="true">↗</span></a></article>
+</div>
+```
 
-| Certificate | Issued | Expires | Credential |
-|---|---|---|---|
-| Off-Page SEO and AI Search Essentials with Semrush | April 2026 | April 2027 | [View certificate](https://static.semrush.com/academy/certificates/19a33be462/georgiamerica-monjarrez_25.pdf) |
-| Content Marketing Essentials for SEO and AI Search with Semrush | April 2026 | April 2027 | [View certificate](https://static.semrush.com/academy/certificates/e644495b0f/georgiamerica-monjarrez_25.pdf) |
-| On-Page SEO and AI Search Essentials with Semrush | March 2026 | March 2027 | [View certificate](https://static.semrush.com/academy/certificates/d3e34ad646/georgiamerica-monjarrez_25.pdf) |
-| Technical SEO and AI Search Essentials with Semrush | March 2026 | March 2027 | [View certificate](https://static.semrush.com/academy/certificates/fc670a72d0/georgiamerica-monjarrez_25.pdf) |
-| Getting Started with Semrush | February 2026 | February 2027 | [View certificate](https://static.semrush.com/academy/certificates/b6407e8b82/georgiamerica-monjarrez_25.pdf) |
+## HubSpot Academy {#hubspot-academy}
 
-## HubSpot Academy
+```{=html}
+<div class="credential-grid">
+<article class="credential-card"><h3>Digital Advertising</h3><p>Valid December 7, 2026–January 5, 2029</p><a href="assets/certificates/hubspot-digital-advertising.png" aria-label="View certificate: Digital Advertising">View certificate <span aria-hidden="true">↗</span></a></article>
+</div>
+```
 
-### Digital Advertising
+## LinkedIn Learning {#linkedin-learning}
 
-**Valid December 7, 2026–January 5, 2029**
+Course-completion certificates.
 
-Professional certification in digital advertising, supporting my understanding of advertising content and campaign practices.
+```{=html}
+<div class="credential-grid">
+<article class="credential-card"><h3>Excel PivotTables: Mastering PivotTables and PivotCharts</h3><p>Course completed September 11, 2026</p><a href="assets/certificates/linkedin-excel-pivottables.pdf" aria-label="View certificate: Excel PivotTables: Mastering PivotTables and PivotCharts">View certificate <span aria-hidden="true">↗</span></a></article>
+<article class="credential-card"><h3>Data Analytics with Google Cloud BigQuery and Looker Studio</h3><p>Course completed November 25, 2026</p><a href="assets/certificates/linkedin-bigquery-looker.pdf" aria-label="View certificate: Data Analytics with Google Cloud BigQuery and Looker Studio">View certificate <span aria-hidden="true">↗</span></a></article>
+<article class="credential-card"><h3>Everyday AI Concepts</h3><p>Course completed September 29, 2026</p><a href="assets/certificates/linkedin-everyday-ai.pdf" aria-label="View certificate: Everyday AI Concepts">View certificate <span aria-hidden="true">↗</span></a></article>
+</div>
+```
 
-[View HubSpot certificate](assets/certificates/hubspot-digital-advertising.png){.btn .btn-outline-primary}
+## Fitness & First Aid {#fitness-first-aid}
 
-## LinkedIn Learning
+```{=html}
+<div class="credential-grid">
+<article class="credential-card"><h3>Lagree Fitness — Level 1</h3><p>Basic Training completed March 22, 2025 · Motivate Montrose</p><a href="assets/certificates/lagree-level-1.pdf" aria-label="View certificate: Lagree Fitness — Level 1">View certificate <span aria-hidden="true">↗</span></a></article>
+<article class="credential-card"><h3>CPR, AED &amp; First Aid — Adult / Child / Infant</h3><p>Issued October 25, 2025 · Renew by October 25, 2027</p><a href="assets/certificates/cpr-aed-first-aid.pdf" aria-label="View certificate: CPR, AED &amp; First Aid — Adult / Child / Infant">View certificate <span aria-hidden="true">↗</span></a></article>
+</div>
+```
 
-The following documents are **course-completion certificates**.
-
-| Course | Completion date shown on certificate | Areas of learning | Certificate |
-|---|---|---|---|
-| Excel PivotTables: Mastering PivotTables and PivotCharts | September 11, 2026 | Summarizing and exploring data with PivotTables and PivotCharts | [View certificate](assets/certificates/linkedin-excel-pivottables.pdf) |
-| Data Analytics with Google Cloud BigQuery and Looker Studio | November 25, 2026 | SQL-based analysis and communicating data through reports | [View certificate](assets/certificates/linkedin-bigquery-looker.pdf) |
-| Everyday AI Concepts | September 29, 2026 | AI literacy and responsible use of AI | [View certificate](assets/certificates/linkedin-everyday-ai.pdf) |
-
-## Fitness & First Aid
-
-### Lagree Fitness — Level 1
-
-**Basic Training completed March 22, 2025** · Motivate Montrose
-
-[View Lagree certificate](assets/certificates/lagree-level-1.pdf){.btn .btn-outline-primary}
-
-### CPR, AED & First Aid
-
-**Adult / Child / Infant** · CPR and First Aid Training School
-
-Issued October 25, 2025 · Renew by October 25, 2027
-
-[View CPR certificate](assets/certificates/cpr-aed-first-aid.pdf){.btn .btn-outline-primary}
